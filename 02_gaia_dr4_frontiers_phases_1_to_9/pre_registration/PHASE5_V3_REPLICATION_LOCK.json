@@ -1,0 +1,26 @@
+{
+  "method_id": "gaia_dr4_aenfree_eccentric_epoch_search_v3",
+  "replication_stage": "6th disjoint holdout \u2014 untouched frozen confirmatory replication of v3 (ZERO changes to thr=16.0, k_sys=1.33, or scope G in [8.5, 16.0])",
+  "locked_utc_before_execution": "2026-12-07T20:23:52Z",
+  "prior_v3_audit_status": "OpenAI Codex ruled Q1=YES (QUALIFIED, 1084/1084 offline replay verified); Claude Opus ruled Q1=NO pending untouched 6th-holdout confirmatory replication at frozen v3 settings and closure of the G 11.00-11.64 sampling gap.",
+  "frozen_script_sha256": {
+    "scripts/dr4_lib.py": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+    "scripts/p3_epoch_engine.py": "42f12af788ed56a78df231500619519f8f5d0369846c2fbff5b80d7429b7e7e2",
+    "scripts/42_p5_v3_untouched_frozen_replication.py": "d55362649003b1401278ced3aa8168403e91bb0f7b7071180fde162f15d1344a"
+  },
+  "zero_parameter_change_declaration": {
+    "k_sys": 1.33,
+    "thr_dbic_ecc": 16.0,
+    "G_scope": [
+      8.5,
+      16.0
+    ],
+    "ipd_ha_lt": 0.15,
+    "ipd_mp_le": 2,
+    "ruwe_lt": 1.2,
+    "P_scope": [
+      10.0,
+      400.0
+    ]
+  }
+}

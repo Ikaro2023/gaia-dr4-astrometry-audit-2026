@@ -1,0 +1,30 @@
+{
+  "run_utc": "2026-12-07T19:38:26Z",
+  "git_lock_commits": {
+    "p4_initial": "139cd55a9d39908dc0128910bc1192e3c3ee7eb8",
+    "p4_io_sampling_amendment": "0c7d56ba9ddbab5e863a575996d56db4c145feb9",
+    "p4_script30_shard_amendment": "8a0d1aa05c8107086835a2f8a74d182b2b149a6e",
+    "p4_v2_prospective_lock": "3fbdf2e00533ac7bffec561ff20633927209512b"
+  },
+  "manifest_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\pre_registration\\MANIFEST_P4.sha256",
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\council\\PHASE4_DUAL_AUDIT_BUNDLE_20261207.md",
+  "audit_bundle_sha256": "57d6083a203d90e2420c4edae95c45ae21fc4d72447d52fb7a2734e4b4430c80",
+  "prev_ledger_seq": 98,
+  "prev_ledger_head": "cd1cf30199f08c243091c47bdd7c535cf6e8e5ee2c99a2cdc7354bd87b31c7a3",
+  "new_ledger_seq": 103,
+  "new_ledger_head": "66f8f568ee977722acc69e170b78d9362c39f9e155e5e7a7d0f30f6e7c81d5a9",
+  "total_entries": 103,
+  "entries_added_seq": [
+    99,
+    100,
+    101,
+    102,
+    103
+  ],
+  "methods_registered_provisional": [
+    "gaia_dr4_aenfree_eccentric_epoch_search_v2",
+    "gaia_dr4_bright_red_zp_chain_v1"
+  ],
+  "methods_promoted_qualified": [],
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 103,\n  \"chain_head\": \"66f8f568ee977722acc69e170b78d9362c39f9e155e5e7a7d0f30f6e7c81d5a9\",\n  \"issues\": []\n}"
+}

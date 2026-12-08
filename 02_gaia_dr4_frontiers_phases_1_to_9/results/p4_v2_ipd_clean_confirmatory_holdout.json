@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "run_utc": "2026-12-07T19:17:02Z",
+    "method_id": "gaia_dr4_aenfree_eccentric_epoch_search_v2",
+    "locked_envelope": {
+      "G": [
+        5.0,
+        16.0
+      ],
+      "ruwe_lt": 1.2,
+      "ipd_ha_lt": 0.15,
+      "ipd_mp_le": 2,
+      "k_sys": 1.33,
+      "thr": 10.0,
+      "P_scope": [
+        10.0,
+        400.0
+      ]
+    },
+    "blacklist_size": 555,
+    "zero_overlap_verified": true
+  },
+  "confirmatory_real_star_fpr": {
+    "N_total": 302,
+    "n_base_pixels": 12,
+    "clean_k_n": [
+      2,
+      237
+    ],
+    "clean_in_scope_k": 1,
+    "bright_k_n": [
+      0,
+      65
+    ],
+    "bright_in_scope_k": 0,
+    "all_period_k": 2,
+    "all_period_fpr": 0.006622516556291391,
+    "all_period_wilson95": [
+      0.0018180198035843628,
+      0.02382089662158825
+    ],
+    "in_scope_10_400_k": 1,
+    "in_scope_10_400_fpr": 0.0033112582781456954,
+    "in_scope_10_400_wilson95": [
+      0.0005847593939950629,
+      0.018514820899802872
+    ],
+    "PASS_all_period_fpr_le2p5_and_u95_le5p0": true,
+    "PASS_in_scope_fpr_le2p5_and_u95_le5p0": true,
+    "triggered_stars": [
+      {
+        "source_id": 522219648980974336,
+        "regime": "clean_single_ipd",
+        "g_mag": 14.786392,
+        "ruwe": 1.0787257,
+        "ipd_ha": 0.06309319,
+        "ipd_mp": 0,
+        "n_tr": 102,
+        "dbic_circ": 25.357164472328904,
+        "dbic_ecc": 17.87682205636458,
+        "P_ecc_best": 1800.0,
+        "e_ecc_best": 0.5
+      },
+      {
+        "source_id": 6520372340925079680,
+        "regime": "clean_single_ipd",
+        "g_mag": 13.280413,
+        "ruwe": 1.1436262,
+        "ipd_ha": 0.031047137,
+        "ipd_mp": 0,
+        "n_tr": 73,
+        "dbic_circ": 146.3530957612742,
+        "dbic_ecc": 139.45751362182585,
+        "P_ecc_best": 47.368421052631575,
+        "e_ecc_best": 0.25
+      }
+    ]
+  },
+  "confirmatory_known_nss_orbits": {
+    "all_N": 22,
+    "all_det": 22,
+    "all_recall": 1.0,
+    "all_p_rec_5pct_exact": 0.9545454545454546,
+    "ipd_clean_N": 0,
+    "ipd_clean_det": 0,
+    "ipd_clean_recall": NaN,
+    "ipd_clean_p_rec_5pct_exact": NaN
+  }
+}

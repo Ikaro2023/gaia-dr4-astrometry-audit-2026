@@ -1,0 +1,9 @@
+{
+  "method_id": "gaia_dr4_aenfree_eccentric_epoch_search_v2",
+  "locked_utc_before_execution": "2026-12-07T19:10:46Z",
+  "script": "scripts/30b_p4_v2_ipd_clean_confirmatory_holdout.py",
+  "script_sha256": "3241b0545951a1a125ba534042be82fbd3d0d483b92b0b8d43ee270554ac6b2f",
+  "prospective_hypothesis": "Refining v1 applicability envelope to IPD-clean single stars (5.0 <= G <= 16.0, RUWE < 1.20, ipd_gof_harmonic_amplitude < 0.15, ipd_frac_multi_peak <= 2) eliminates the unresolved-blend & bright-convective-giant tail found in v1 (9/295 = 3.05% FAIL -> 0/229 post-hoc) while preserving known-orbit recall.",
+  "zero_overlap_enforcement": "Blacklists ALL 238 Phase-3 stars AND ALL 316 Phase-4 v1 stars (554 stars) and selects 24 completely disjoint Golden Sample shards across 12/12 base pixels.",
+  "pre_registered_pass_bound": "Fresh confirmatory real-star empirical FPR <= 2.5% AND upper-95% Wilson CI <= 5.0% at locked k_sys=1.33, thr=10.0."
+}

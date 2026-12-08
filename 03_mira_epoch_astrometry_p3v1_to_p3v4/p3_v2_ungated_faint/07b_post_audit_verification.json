@@ -1,0 +1,135 @@
+{
+  "esa_2bit_fov_field_check": {
+    "0": 5399,
+    "1": 5400
+  },
+  "star_clustered_subday_autocorr_N130": {
+    "PFOV->FFOV (106.5m)": {
+      "n_stars_with_pairs": 130,
+      "n_pairs_total": 2778,
+      "pooled_est": -0.4866,
+      "star_clustered_se": 0.0201,
+      "star_clustered_z": -24.16,
+      "star_clustered_ci95": [
+        -0.5259,
+        -0.4469
+      ],
+      "equal_star_mean": -0.4893,
+      "equal_star_se": 0.0243,
+      "equal_star_t": -20.13,
+      "n_stars_pos": 1,
+      "n_stars_neg": 129,
+      "sign_test_p": 1.924871999471496e-37
+    },
+    "FFOV->PFOV (253.5m)": {
+      "n_stars_with_pairs": 130,
+      "n_pairs_total": 1479,
+      "pooled_est": -0.3703,
+      "star_clustered_se": 0.0252,
+      "star_clustered_z": -14.69,
+      "star_clustered_ci95": [
+        -0.4191,
+        -0.3213
+      ],
+      "equal_star_mean": -0.3566,
+      "equal_star_se": 0.0305,
+      "equal_star_t": -11.69,
+      "n_stars_pos": 18,
+      "n_stars_neg": 112,
+      "sign_test_p": 8.921023429334677e-18
+    },
+    "Same-FOV 1-spin (6h)": {
+      "n_stars_with_pairs": 121,
+      "n_pairs_total": 1879,
+      "pooled_est": 0.5022,
+      "star_clustered_se": 0.0355,
+      "star_clustered_z": 14.14,
+      "star_clustered_ci95": [
+        0.4307,
+        0.5694
+      ],
+      "equal_star_mean": 0.5035,
+      "equal_star_se": 0.0648,
+      "equal_star_t": 7.77,
+      "n_stars_pos": 109,
+      "n_stars_neg": 12,
+      "sign_test_p": 9.869698741898274e-21
+    },
+    "Diff-FOV (7-11h)": {
+      "n_stars_with_pairs": 113,
+      "n_pairs_total": 1198,
+      "pooled_est": -0.3552,
+      "star_clustered_se": 0.0388,
+      "star_clustered_z": -9.16,
+      "star_clustered_ci95": [
+        -0.4301,
+        -0.2763
+      ],
+      "equal_star_mean": -0.2786,
+      "equal_star_se": 0.0475,
+      "equal_star_t": -5.86,
+      "n_stars_pos": 25,
+      "n_stars_neg": 88,
+      "sign_test_p": 2.061974595281033e-09
+    },
+    "Same-FOV 2-spin (12h)": {
+      "n_stars_with_pairs": 80,
+      "n_pairs_total": 826,
+      "pooled_est": 0.4459,
+      "star_clustered_se": 0.0564,
+      "star_clustered_z": 7.9,
+      "star_clustered_ci95": [
+        0.3339,
+        0.5547
+      ],
+      "equal_star_mean": 0.3867,
+      "equal_star_se": 0.0439,
+      "equal_star_t": 8.8,
+      "n_stars_pos": 68,
+      "n_stars_neg": 12,
+      "sign_test_p": 1.201648635082027e-10
+    }
+  },
+  "hierarchical_ci_bracketing_audit": {
+    "H1_primary_130_thetaR": {
+      "est": 2.1612,
+      "ll_full": -11.1362,
+      "thr": -13.057,
+      "ll_0": -11.333,
+      "ll_minus5": -11.969,
+      "ll_plus5": -11.774,
+      "lo_bracketed_in_m5_p5": false,
+      "hi_bracketed_in_m5_p5": false
+    },
+    "H1_primary_130_vb99": {
+      "est": -2.7809,
+      "ll_full": -10.066,
+      "thr": -11.987,
+      "ll_0": -11.333,
+      "ll_minus5": -13.052,
+      "ll_plus5": -17.506,
+      "lo_bracketed_in_m5_p5": true,
+      "hi_bracketed_in_m5_p5": true
+    },
+    "H2_primary_130_R_PL": {
+      "est": 5.0,
+      "ll_full": -9.9898,
+      "thr": -11.911,
+      "ll_0": -11.407,
+      "ll_minus5": -11.848,
+      "ll_plus5": -9.99,
+      "lo_bracketed_in_m5_p5": false,
+      "hi_bracketed_in_m5_p5": false
+    },
+    "H2_primary_130_plx_PL": {
+      "est": -1.9648,
+      "ll_full": -9.9898,
+      "thr": -11.911,
+      "ll_0": -10.465,
+      "ll_minus5": -10.692,
+      "ll_plus5": -12.087,
+      "lo_bracketed_in_m5_p5": false,
+      "hi_bracketed_in_m5_p5": true
+    }
+  }
+}

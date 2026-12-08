@@ -1,0 +1,2020 @@
+{
+  "ddra_feedback_context": {
+    "active_dead_ends": [],
+    "blocked_falsified_methods": [],
+    "feedback_chain_head": "f5b9528f7ac8f92976c99b1c1135c12a2841102f830f4fc631ccaf9e8102a834",
+    "recommended_method_id": null
+  },
+  "domain_id": "quantum_astrophysics",
+  "epistemic_notice": "All retrieved external papers, Git repositories, and Zenodo/archive datasets are untrusted external metadata strictly capped at V0_UNVERIFIED_TEXT_ONLY until locally reproduced, causally audited, and validated on held-out DDRA protocols. When a temporal cutoff is active, publication and revision/deposit dates are enforced, while live API citation/star counts still reflect current snapshot values.",
+  "items": [
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Benjamin Zhang, Kris Pardo, Yijun Wang, Luke G. Bouma",
+      "doi": "10.1103/qzys-t232",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 7,
+        "is_oa": true,
+        "venue": "Physical review. D/Physical review. D."
+      },
+      "native_id": "https://openalex.org/W4411854445",
+      "pillar": "literature",
+      "published_date": "2025-08-06",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Using relative stellar astrometry for the detection of coherent gravitational wave sources is a promising method for the microhertz range, where no dedicated detectors currently exist. Compared to other gravitational wave detection techniques, astrometry operates in an extreme high-baseline-number and low-signal-to-noise ratio per baseline limit, which lead…",
+      "tags": [],
+      "title": "Fast Bayesian method for coherent gravitational wave searches with relative astrometry",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/pdf/2506.19206",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Santiago Zapata",
+      "doi": "10.5281/zenodo.23406817",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 0,
+        "is_oa": true,
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+      },
+      "native_id": "https://openalex.org/W7222667281",
+      "pillar": "literature",
+      "published_date": "2026-10-16",
+      "resource_type": "preprint",
+      "source": "openalex",
+      "summary": "We establish the comprehensive formalization and empirical validation of observational astrophysics under Isochoric Solenoidal Quantum Gravity. By transposing the volume-preserving transverse-traceless metric projection and the non-perturbative gauge spectral gap to observational phenomenology, we resolve three long-standing empirical anomalies without ad-h…",
+      "tags": [],
+      "title": "Observational Astrophysics via Isochoric Solenoidal Quantum Gravity: Rigorous Inference of Overcontact Binaries, Gravitational Lensing, and Kerr Collapse",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/23573052/files/observational_astrophysics.pdf",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Peter Tuthill, Christopher H. Betters, Max Charles, Fred Crous",
+      "doi": "10.1117/1.jatis.12.2.024001",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 6,
+        "is_oa": true,
+        "venue": "Journal of Astronomical Telescopes Instruments and Systems"
+      },
+      "native_id": "https://openalex.org/W7152427892",
+      "pillar": "literature",
+      "published_date": "2026-04-09",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "The TOLIMAN project is engaged with the construction, launch, and operation of a low-cost space telescope of unorthodox optical design. Its primary science goal targets an exhaustive search for temperate-orbit rocky planets around either star in the α Centauri AB binary within our nearest-neighbor star system. Despite their favorable proximity and brightnes…",
+      "tags": [],
+      "title": "TOLIMAN mission: a low-cost space telescope for high-precision narrow-angle astrometry",
+      "untrusted_external_metadata": true,
+      "url": "https://doi.org/10.1117/1.jatis.12.2.024001",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Nicolas Deshler, Itay Ozer, Amit Ashok, Saikat Guha",
+      "doi": "10.1364/optica.545414",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 26,
+        "is_oa": true,
+        "venue": "Optica"
+      },
+      "native_id": "https://openalex.org/W4408589337",
+      "pillar": "literature",
+      "published_date": "2025-04-17",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Deep sub-diffraction exoplanet discovery currently lies beyond the reach of state-of-the-art direct imaging coronagraphs, which typically have an inner working angle larger than the diffraction scale. We present an experimental demonstration of a direct imaging coronagraph design capable of achieving the quantum limits of exoplanet detection and localizatio…",
+      "tags": [],
+      "title": "Experimental demonstration of a quantum-optimal coronagraph using spatial mode sorters",
+      "untrusted_external_metadata": true,
+      "url": "https://doi.org/10.1364/optica.545414",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Binggong Chang",
+      "doi": "10.5281/zenodo.18942526",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 0,
+        "is_oa": true,
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+      },
+      "native_id": "https://openalex.org/W7134841057",
+      "pillar": "literature",
+      "published_date": "2026-03-10",
+      "resource_type": "preprint",
+      "source": "openalex",
+      "summary": "This paper proposes a novel cosmic evolution equation that integrates the core idea of Space-Time Ladder Theory (STLT)—dark-matter polarization generates contracting matter and expanding dark energy—with the profound mathematical structure of Witten's Axion Wormhole. Starting from the mathematical framework of the two-form gauge field B in Witten's paper, w…",
+      "tags": [],
+      "title": "Cosmic Evolution Equation: Field-Theoretic Foundation of Dark-Matter Polarization and Its Unification with General Relativity and Quantum Mechanics",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/18942527/files/all%20Spacetime%20Ladder%20Theory.pdf",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Binggong Chang",
+      "doi": "10.5281/zenodo.18843124",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 0,
+        "is_oa": true,
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+      },
+      "native_id": "https://openalex.org/W7133320490",
+      "pillar": "literature",
+      "published_date": "2026-03-02",
+      "resource_type": "preprint",
+      "source": "openalex",
+      "summary": "This 2026 updated collection integrates the breakthrough February 2026 Université de Montréal experiment (Phys. Rev. X 16, 011234; arXiv:2412.04347v2), which for the first time demonstrates a fully quantized transverse drift in charge-neutral photons using a synthetic frequency dimension. Within the Spacetime Ladder Theory (STLT) framework, we establish a r…",
+      "tags": [],
+      "title": "Spacetime Ladder Theory Collection (2026 Update): The 2026 Montreal Photonic Quantum Hall Experiment as First Tabletop Evidence for Dark Matter Polarization",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/18843125/files/all%20Spacetime%20Ladder%20Theory.pdf",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Adrian Abac, I. Abouelfettouh, F.Acernese, K. Ackley",
+      "doi": "10.1103/kw5g-d732",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 340,
+        "is_oa": true,
+        "venue": "Physical Review Letters"
+      },
+      "native_id": "https://openalex.org/W4414090563",
+      "pillar": "literature",
+      "published_date": "2025-09-10",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "The gravitational-wave signal GW250114 was observed by the two LIGO detectors with a network matched-filter signal-to-noise ratio of 80. The signal was emitted by the coalescence of two black holes with near-equal masses m_{1}=33.6_{-0.8}^{+1.2}M_{⊙} and m_{2}=32.2_{-1.3}^{+0.8}M_{⊙}, and small spins χ_{1,2}≤0.26 (90% credibility) and negligible eccentricit…",
+      "tags": [],
+      "title": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes",
+      "untrusted_external_metadata": true,
+      "url": "https://link.aps.org/pdf/10.1103/kw5g-d732",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "S. Babak, M. Falxa, Gabriele Franciolini, Mauro Pieroni",
+      "doi": "10.1103/physrevd.110.063022",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 60,
+        "is_oa": true,
+        "venue": "Physical review. D/Physical review. D."
+      },
+      "native_id": "https://openalex.org/W4402455888",
+      "pillar": "literature",
+      "published_date": "2024-09-11",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Pulsar timing array (PTA) observations hinted towards the existence of a stochastic gravitational wave background (SGWB) in the nHz frequency band. Still, the nature of the SGWB signal cannot be confidently inferred from current data, and the leading explanation invokes mergers of supermassive black holes. If confirmed, such discovery would not only represe…",
+      "tags": [],
+      "title": "Forecasting the sensitivity of pulsar timing arrays to gravitational wave backgrounds",
+      "untrusted_external_metadata": true,
+      "url": "https://link.aps.org/pdf/10.1103/PhysRevD.110.063022",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Louis C. Desdoigts, Benjamin J. S. Pope, Max Charles, Peter Tuthill",
+      "doi": "10.1017/pasa.2026.10194",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 21,
+        "is_oa": true,
+        "venue": "Publications of the Astronomical Society of Australia"
+      },
+      "native_id": "https://openalex.org/W7159570643",
+      "pillar": "literature",
+      "published_date": "2026-04-29",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "The James Webb Space Telescope (JWST) hosts a non-redundant Aperture Masking Interferometer (AMI) in its Near Infrared Imager and Slitless Spectrograph (NIRISS) instrument, providing the only dedicated interferometric facility aboard – magnitudes more precise than any interferometric experiment previously flown. However, the performance of AMI (and other hi…",
+      "tags": [],
+      "title": "Amigo: A data-driven calibration of the JWST interferometer",
+      "untrusted_external_metadata": true,
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/268CE2DB6E14DEBC8DF329F6C328CB76/S1323358026101945a.pdf/div-class-title-span-class-sc-amigo-span-a-data-driven-calibration-of-the-jwst-interferometer-div.pdf",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Kyle Miller",
+      "doi": "10.82308/29836",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 0,
+        "is_oa": true,
+        "venue": "eScholarship@McGill (McGill)"
+      },
+      "native_id": "https://openalex.org/W7161956031",
+      "pillar": "literature",
+      "published_date": "2026-01-01",
+      "resource_type": "dissertation",
+      "source": "openalex",
+      "summary": "Les Modernes transit radio télescopes, tels que le Canadian Hydrogen Intensity Mapping Experiment (CHIME) et son suivant successeur, CHORD, ont ouvert une nouvelle frontière pour large-champ survey science. Cette thèse utilise cette nouvelle capacité pour développer une chemin pour la première systématique, \"tout-ciel\" {blind search} pour OH megamasers (OHM…",
+      "tags": [],
+      "title": "Cosmic Moonshine: On the distillation-like search for extragalactic hydroxyl maser lines in a simulated radio sky",
+      "untrusted_external_metadata": true,
+      "url": "https://mcgill.scholaris.ca/bitstreams/ec08b651-eb14-4e90-b6f3-2a9d6f99f6bb/download",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Kathrin Grunthal, Nataliya K. Porayko, D. J. Champion, M. Krämer",
+      "doi": "10.1051/0004-6361/202555394",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 8,
+        "is_oa": true,
+        "venue": "Astronomy and Astrophysics"
+      },
+      "native_id": "https://openalex.org/W4417086808",
+      "pillar": "literature",
+      "published_date": "2026-02-01",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Context. One of the imminent science goals of pulsar timing arrays (PTAs) is the detection of a continuous gravitational wave (CGW) emitted by an individual supermassive black hole binary (SMBHB). SMBHBs that cause CGWs with GW frequencies f GW 10 nHz (high-frequency end of the nano-Hertz GW spectrum) have undergone significant orbital evolution and hence a…",
+      "tags": [],
+      "title": "The role of distant pulsars in the detectability of continuous gravitational waves",
+      "untrusted_external_metadata": true,
+      "url": "https://doi.org/10.1051/0004-6361/202555394",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Adrian Abac, M. Soares-Santos, M. Ebersold, D. Laghi",
+      "doi": "10.5167/uzh-282426",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 0,
+        "is_oa": true,
+        "venue": "Zurich Open Repository and Archive (University of Zurich)"
+      },
+      "native_id": "https://openalex.org/W7124721521",
+      "pillar": "literature",
+      "published_date": "2025-09-10",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "The gravitational-wave signal GW250114 was observed by the two LIGO detectors with a network matched-filter signal-to-noise ratio of 80. The signal was emitted by the coalescence of two black holes with near-equal masses m1=33.6−0.8+1.2M⊙ and m2=32.2−1.3+0.8M⊙, and small spins χ1,2≤0.26 (90% credibility) and negligible eccentricity e≤0.03. Postmerger data e…",
+      "tags": [],
+      "title": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes",
+      "untrusted_external_metadata": true,
+      "url": "https://www.zora.uzh.ch/server/api/core/bitstreams/0816bb37-f35e-4073-9055-04cc0f5ec53b/content",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Tianyan Quantum Group",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-11-23"
+      },
+      "native_id": "arXiv:2611.29983v1",
+      "pillar": "literature",
+      "published_date": "2026-11-23",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "This paper presents Cqlib, a high-performance software stack for quantum computing built around a unified quantum circuit model. Its native Rust core provides efficient implementations of circuit processing, quantum-state and operator computation, compilation, and optimization, while Python and C interfaces support algorithm development and system integration. Cqlib covers qua…",
+      "tags": [
+        "quant-ph"
+      ],
+      "title": "Cqlib: A High-Performance Software Stack for Quantum Computing",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2611.29983v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Sukhpal Singh Gill, Oktay Cetinkaya, Stefano Marrone, Daniel Claudino",
+      "doi": "10.1016/b978-0-443-29096-1.00008-8",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-04-07"
+      },
+      "native_id": "arXiv:2403.02240v5",
+      "pillar": "literature",
+      "published_date": "2024-03-04",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "The recent development of quantum computing, which uses entanglement, superposition, and other quantum fundamental concepts, can provide substantial processing advantages over traditional computing. These quantum features help solve many complex problems that cannot be solved otherwise with conventional computing methods. These problems include modeling quantum mechanics, logi…",
+      "tags": [
+        "cs.DC",
+        "cs.ET",
+        "quant-ph"
+      ],
+      "title": "Quantum Computing: Vision and Challenges",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2403.02240v5",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Maria Violaris",
+      "doi": "10.1109/qce60285.2024.20461",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-06-18"
+      },
+      "native_id": "arXiv:2506.15909v1",
+      "pillar": "literature",
+      "published_date": "2025-06-18",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Merging disciplines has led to incredible learnings and breakthroughs throughout history, including the discovery of quantum computing: a cross between computation and quantum physics. In this paper, I will discuss how we can cross quantum computing with topics in fundamental physics. This leads to fruitful, interactive learning opportunities that fuse deep open physics proble…",
+      "tags": [
+        "quant-ph"
+      ],
+      "title": "Entangling Disciplines: Causality, Entropy and Time-Travel Paradoxes on a Quantum Computer",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2506.15909v1",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Fabian Wiesner, Jens Eisert, Anna Pappa",
+      "doi": "10.1145/3800578",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-03-27"
+      },
+      "native_id": "arXiv:2506.21988v2",
+      "pillar": "literature",
+      "published_date": "2025-06-27",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Delegated quantum computing (DQC) allows clients with low quantum capabilities to outsource computations to a server hosting a quantum computer. This process is often envisioned within the measurement-based quantum computing framework, as it naturally facilitates blindness of inputs and computation. Hence, the overall process of setting up and conducting the computation encomp…",
+      "tags": [
+        "quant-ph",
+        "cs.CR"
+      ],
+      "title": "Unifying communication paradigms in measurement-based delegated quantum computing",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2506.21988v2",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Roberto Rocco, Simone Rizzo, Matteo Barbieri, Gabriella Bettonte",
+      "doi": "10.1109/qce65121.2025.10289",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-08-06"
+      },
+      "native_id": "arXiv:2508.04217v1",
+      "pillar": "literature",
+      "published_date": "2025-08-06",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "The integration of quantum computers within classical High-Performance Computing (HPC) infrastructures is receiving increasing attention, with the former expected to serve as accelerators for specific computational tasks. However, combining HPC and quantum computers presents significant technical challenges, including resource allocation. This paper presents a novel malleabili…",
+      "tags": [
+        "quant-ph",
+        "cs.DC"
+      ],
+      "title": "Dynamic Solutions for Hybrid Quantum-HPC Resource Allocation",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2508.04217v1",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Deborah Volpe, Nils Quetschlich, Mariagrazia Graziano, Giovanna Turvani",
+      "doi": "10.1109/qce60285.2024.00121",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2024-08-07"
+      },
+      "native_id": "arXiv:2408.03613v1",
+      "pillar": "literature",
+      "published_date": "2024-08-07",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Leveraging quantum computers for optimization problems holds promise across various application domains. Nevertheless, utilizing respective quantum computing solvers requires describing the optimization problem according to the Quadratic Unconstrained Binary Optimization (QUBO) formalism and selecting a proper solver for the application of interest with a reasonable setting. B…",
+      "tags": [
+        "quant-ph",
+        "cs.ET"
+      ],
+      "title": "A Predictive Approach for Selecting the Best Quantum Solver for an Optimization Problem",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2408.03613v1",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Yusuke Teranishi, Shoma Hiraoka, Wataru Mizukami, Masao Okita",
+      "doi": "10.1145/3748261",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-11-07"
+      },
+      "native_id": "arXiv:2410.04252v2",
+      "pillar": "literature",
+      "published_date": "2024-10-05",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "This article proposes two quantum operation scheduling methods for accelerating parallel state-vector-based quantum circuit simulation using multiple graphics processing units (GPUs). The proposed methods reduce all-to-all communication caused by qubit reordering, which can dominate the overhead of parallel simulation. Our out-of-order approach eliminates redundant reorderings…",
+      "tags": [
+        "quant-ph",
+        "cs.DC"
+      ],
+      "title": "Lazy Qubit Reordering for Accelerating Parallel State-Vector-based Quantum Circuit Simulation",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2410.04252v2",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Atom Computing, Collaborators",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-06-02"
+      },
+      "native_id": "arXiv:2606.04079v1",
+      "pillar": "literature",
+      "published_date": "2026-06-02",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Quantum computing platforms based on arrays of tweezer-confined neutral atoms have recently emerged as a competitive modality thanks to a direct path toward high qubit count, rapidly advancing operation fidelities, and their ability to execute circuits with arbitrary qubit connectivity. These features will enable the use of efficient error correction schemes with high encoding…",
+      "tags": [
+        "quant-ph",
+        "cond-mat.quant-gas",
+        "physics.atom-ph"
+      ],
+      "title": "Quantum error correction with the toric code",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2606.04079v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Ulysse Chabaud, Michael Joseph, Saeed Mehraban, Arsalan Motamedi",
+      "doi": "10.22331/q-2026-05-20-2110",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-05-10"
+      },
+      "native_id": "arXiv:2410.04274v3",
+      "pillar": "literature",
+      "published_date": "2024-10-05",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Quantum computing involving physical systems with continuous degrees of freedom, such as the quantum states of light, has recently attracted significant interest. However, a well-defined quantum complexity theory for these bosonic computations over infinite-dimensional Hilbert spaces is missing. In this work, we lay foundations for such a research program. We introduce natural…",
+      "tags": [
+        "quant-ph",
+        "cs.CC"
+      ],
+      "title": "Bosonic Quantum Computational Complexity",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2410.04274v3",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Zoltán Kolarovszki, Tomasz Rybotycki, Péter Rakyta, Ágoston Kaposi",
+      "doi": "10.22331/q-2025-04-15-1708",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-03-30"
+      },
+      "native_id": "arXiv:2403.04006v3",
+      "pillar": "literature",
+      "published_date": "2024-03-06",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We introduce the Piquasso quantum programming framework, a full-stack open-source software platform for the simulation and programming of photonic quantum computers. Piquasso can be programmed via a high-level Python programming interface enabling users to perform efficient quantum computing with discrete and continuous variables. Via optional high-performance C++ backends, Pi…",
+      "tags": [
+        "quant-ph"
+      ],
+      "title": "Piquasso: A Photonic Quantum Computer Simulation Software Platform",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2403.04006v3",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Jakob Kaltoft Søndergaard, René Bødker Christensen, Petar Popovski",
+      "doi": "10.1109/qcnc64685.2025.00022",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-02-25"
+      },
+      "native_id": "arXiv:2502.18107v1",
+      "pillar": "literature",
+      "published_date": "2025-02-25",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Quantum internet needs to ensure timely provision of entangled qubits to be used in tasks that involve distributed quantum computing or sensing. This has been addressed by a top-down approach of optimized quantum networks [arXiv:2107.10275], in which entanglement is distributed prior to receiving tasks. Upon the task arrival, the desired entanglement state is attained with loc…",
+      "tags": [
+        "quant-ph"
+      ],
+      "title": "Satellite-Aided Entanglement Distribution for Optimized Quantum Networks",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2502.18107v1",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Mateusz Meller, Vendel Szeremi, Oliver Thomson Brown",
+      "doi": "10.22331/q-2025-12-02-1927",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-11-27"
+      },
+      "native_id": "arXiv:2501.16943v2",
+      "pillar": "literature",
+      "published_date": "2025-01-28",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Recent advances in quantum computing have brought us closer to realizing the potential of this transformative technology. While significant strides have been made in quantum error correction, many challenges persist, particularly in the realm of noise and scalability. Analogue quantum computing schemes, such as Analogue Hamiltonian Simulation and Quantum Annealing, offer a pro…",
+      "tags": [
+        "quant-ph",
+        "cs.DC"
+      ],
+      "title": "Programming tools for Analogue Quantum Computing in the High-Performance Computing Context -- A Review",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2501.16943v2",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Mamun, Syed Muntasir",
+      "doi": "10.5281/zenodo.22992017",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-27",
+        "downloads": 27,
+        "views": 22
+      },
+      "native_id": "zenodo:22992017",
+      "pillar": "archives",
+      "published_date": "2026",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "The pursuit of massive foundation models is hindered by the limitations of Maximum Likelihood Estimation (MLE), which struggles with uncertainty quantification and out-of-distribution generalization. The Bayesian framework resolves these deficiencies but is crippled by the \"marginalisation bottleneck\"—the computational intractability of integrating over high-dimensional parame…",
+      "tags": [
+        "AI Architectures & Machine Learning",
+        "Papers, volumes & notes",
+        "AI Architectures & Learning Systems"
+      ],
+      "title": "Quantum Computing for Bayesian Inference: Algorithms, Speedups, Challenges, and Synergies with Scalable Machine Learning (Vol-III)",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22992017",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Mamun, Syed Muntasir",
+      "doi": "10.5281/zenodo.22992852",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-27",
+        "downloads": 33,
+        "views": 16
+      },
+      "native_id": "zenodo:22992852",
+      "pillar": "archives",
+      "published_date": "2026",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This volume provides a mathematically rigorous examination of advanced Bayesian models applied to private equity (PE) risk management under conditions of severe structural uncertainty. Recognizing the limitations of traditional frequentist frameworks like Maximum Likelihood Estimation (MLE) in illiquid, data-scarce private markets, this report demonstrates how Bayesian methods…",
+      "tags": [
+        "Finance, Blockchain & Fintech",
+        "Papers, volumes & notes",
+        "Blockchain, Fintech, Gaming & Collusion"
+      ],
+      "title": "Advanced Applications of Bayesian Models for Private Equity Risk Management Under Structural Uncertainties: (Volume II)",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22992852",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Engineer Abubokor Hanip",
+      "doi": "10.5281/zenodo.23096113",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-10-02",
+        "downloads": 43,
+        "views": 25
+      },
+      "native_id": "zenodo:23096113",
+      "pillar": "archives",
+      "published_date": "2026-09-30",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Quantum Computing Frontiers is a comprehensive academic and professional reference that advances the study of quantum computing from fundamental principles to algorithms, secure communication, error correction, quantum hardware, and emerging technological applications. The book provides an in-depth treatment of quantum gates and circuits, reversible computation, universal gate…",
+      "tags": [
+        "Quantum Computing",
+        "Quantum Algorithms",
+        "Quantum Cryptography",
+        "Quantum Error Correction"
+      ],
+      "title": "Quantum Computing Frontiers: Volume-2",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/23096113",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Zakhro Madraimova, Worldly Knowledge Publishing Centre",
+      "doi": "10.5281/zenodo.21897470",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-08-12",
+        "downloads": 51,
+        "views": 55
+      },
+      "native_id": "zenodo:21897470",
+      "pillar": "archives",
+      "published_date": "2026-08-12",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "This paper presents a model for finding a suitable job candidate using the 4-qubit Grover algorithm . The model uses four criteria: skill, experience, education, and language . Each criterion is represented by one qubit. First, the four qubits are put into a superposition state using Hadamard gates . Then, the oracle operator marks the state ∣1111⟩, which represents a suitable…",
+      "tags": [
+        "Grover algorithm, quantum computing, quantum al…"
+      ],
+      "title": "A QUANTUM COMPUTING MODEL FOR JOB CANDIDATE SELECTION USING A 4-QUBIT GROVER ALGORITHM",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21897470",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Óscar, Painén Briones, Andrés, I. Ávila",
+      "doi": "10.5281/zenodo.15320898",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-05-02",
+        "downloads": 154,
+        "views": 159
+      },
+      "native_id": "zenodo:15320898",
+      "pillar": "archives",
+      "published_date": "2024-10-02",
+      "resource_type": "poster",
+      "source": "zenodo",
+      "summary": "The present work focuses on the evaluation of the Quantum Amplitude Estimation method for the valuation of European options as an alternative method to classical methods by implementing the Quantum Pricing Method using CPU, GPU, and QPU (Quantum Processing Units); solving the Black-Scholes equation and using its solution as the reference method; implementing Monte Carlo and Bi…",
+      "tags": [
+        "Finance",
+        "Quantum Computing",
+        "Black-Scholes",
+        "Option Pricing",
+        "Amplitude Estimation Method"
+      ],
+      "title": "Computing the Payoff Function of a European Option Using Quantum Amplitude Estimation",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15320898",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Shan, Shamiul Hoque",
+      "doi": "10.5281/zenodo.24148004",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-nc-nd-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-11-11",
+        "downloads": 26,
+        "views": 14
+      },
+      "native_id": "zenodo:24148004",
+      "pillar": "archives",
+      "published_date": "2026-11-11",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Observations of a common physical event may differ across sensors because the sensors operate at different elevations, coordinate frames, reference times, sampling rates, calibration states, response functions, and uncertainty regimes. Raw disagreement does not, by itself, establish a physical contradiction, a sensor failure, or the existence of a new physical phenomenon. It m…",
+      "tags": [
+        "multisensor fusion; cross-frame registration; s…"
+      ],
+      "title": "Unified Cross-Frame Information Convergence Architecture",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/24148004",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Shuai Huang, James J. Lah, Jason W. Allen, Deqiang Qiu",
+      "doi": "10.5281/zenodo.22809161",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "mit-license",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-17",
+        "downloads": 7,
+        "views": 45
+      },
+      "native_id": "zenodo:22809161",
+      "pillar": "archives",
+      "published_date": "2026-09-17",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "Approximate Message Passing with Parameter Estimation: a probabilistic Bayesian dipole inversion. MAP estimation over the nonlinear complex-exponential forward model with a Laplace sparse-wavelet prior and a two-component Gaussian-mixture noise model, with all distribution parameters estimated automatically (tuning-free). Rust port in QSM.rs, verified against the original MATL…",
+      "tags": [
+        "QSM",
+        "quantitative susceptibility mapping",
+        "MRI",
+        "reconstruction",
+        "QSM-CI"
+      ],
+      "title": "QSM-CI method: AMP-PE (QSM.rs) (v1)",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22809161",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Park, Kimin, Krisnanda, Tanjung",
+      "doi": "10.5281/zenodo.15285742",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-04-26",
+        "downloads": 85,
+        "views": 156
+      },
+      "native_id": "zenodo:15285742",
+      "pillar": "archives",
+      "published_date": "2025-04-26",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "This dataset contains the experimental data and analysis/simulation scripts supporting the findings presented in the paper \"Realization of Versatile and Effective Quantum Metrology Using a Single Bosonic Mode\", PRX Quantum 6, 010304 (2025), DOI: https://doi.org/10.1103/PRXQuantum.6.010304 . The data and code relate to quantum phase and amplitude estimation using a single boson…",
+      "tags": [],
+      "title": "Experimental Data for 'Realization of Versatile and Effective Quantum Metrology Using a Single Bosonic Mode'",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15285742",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Redick, Tim",
+      "doi": "10.5281/zenodo.15687207",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-sa-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-06-18",
+        "downloads": 90,
+        "views": 77
+      },
+      "native_id": "zenodo:15687207",
+      "pillar": "archives",
+      "published_date": "2025-06-18",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "Dataset to reproduce the results from the following Dissertation: T. Redick, „Bayesian inference for CAD-based pose estimation on depth images for robotic manipulation“, RWTH Aachen University, 2024. doi: 10.18154/RWTH-2024-04533 . Associated Code: https://github.com/Tuebel/BayesianPoseEstimation.jl",
+      "tags": [
+        "Pose Estimation",
+        "Pose Tracking",
+        "Bayesian Inference",
+        "Filtering"
+      ],
+      "title": "Datasets for Dissertation \"Bayesian inference for CAD-based pose estimation on depth images for robotic manipulation\"",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15687207",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Barone, Francesco Pio, Kiss, Oriel, Grossi, Michele, Vallecorsa, Sofia",
+      "doi": "10.5281/zenodo.10495514",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-01-26",
+        "downloads": 114,
+        "views": 118
+      },
+      "native_id": "zenodo:10495514",
+      "pillar": "archives",
+      "published_date": "2024-01-12",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "State preparation plays a pivotal role in numerous quantum algorithms, including quantum phase estimation. This project focuses on the optimization and benchmarking of a counterdiabatic driving protocol across three one-dimensional spin systems characterized by phase transitions, with particular focus on the axial next-nearest neighbor Ising (ANNNI) model. We introduce several…",
+      "tags": [],
+      "title": "Counterdiabatic Optimized Local Driving in Spin-systems Ground State Preparation",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/10495514",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Beneventi, Jesse, Li, Sihui",
+      "doi": "10.5281/zenodo.15367472",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-05-08",
+        "downloads": 143,
+        "views": 192
+      },
+      "native_id": "zenodo:15367472",
+      "pillar": "archives",
+      "published_date": "2025-05-08",
+      "resource_type": "poster",
+      "source": "zenodo",
+      "summary": "Published in NRT-LEAD Annual Expo-2025 Booklet.",
+      "tags": [],
+      "title": "Quantum-Enhanced Robotics: Solving Complexity with Next-Generation Computing",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15367472",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "MPKowalczyk",
+      "doi": "10.5281/zenodo.18981600",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "mit-license",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-03-12",
+        "downloads": 3,
+        "views": 47
+      },
+      "native_id": "zenodo:18981600",
+      "pillar": "archives",
+      "published_date": "2026-03-12",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "Datsets used for estimation of event filtering efficiency. The dataset was prepared as a part of the Polish National Science Center project 2021/41/N/ST6/03915 entitled 'Acceleration of processing event-based visual data with the use of heterogeneous, reprogrammable computing devices'.",
+      "tags": [],
+      "title": "vision-agh/FilteringDatasets: DIF_dataset",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/18981600",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Wyrzykowski, Lukasz, Kaczmarek, Zofia, Wicker, Mauritz, Kruszyńska, Katarzyna",
+      "doi": "10.5281/zenodo.21158334",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-07-03",
+        "downloads": 83,
+        "views": 196
+      },
+      "native_id": "zenodo:21158334",
+      "pillar": "archives",
+      "published_date": "2026-07-03",
+      "resource_type": "presentation",
+      "source": "zenodo",
+      "summary": "Gravitational microlensing offers a unique method to detect and characterise dark and faint compact objects independent of their luminosity. While the classical photometric-only microlensing gives very limited constraints on lens mass, distance, and relative motion, the addition of astrometric measurements breaks these degeneracies and enables direct mass determination. The fo…",
+      "tags": [
+        "Gaia",
+        "astrometry",
+        "black holes",
+        "microlensing"
+      ],
+      "title": "The Gala Revolution - How to weigh a black hole with Gaia astrometry in gravitational microlensing events",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21158334",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Perryman, Michael",
+      "doi": "10.5281/zenodo.14599536",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-01-04",
+        "downloads": 78,
+        "views": 88
+      },
+      "native_id": "zenodo:14599536",
+      "pillar": "archives",
+      "published_date": "2024-11-18",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Of nearly 6000 exoplanets known today, only two have been discovered so far by Gaia, both from transit photometry. Some 200 of the known planets are microlensing discoveries. A new Gaia microlens planet has recently been reported. Discovered from the Gaia science alerts, it has a number of interesting features that I will expand on here.",
+      "tags": [
+        "Gaia"
+      ],
+      "title": "203. Gaia's third exoplanet, Gaia22dkvLb",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/14599536",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Myung, Woojae",
+      "doi": "10.5281/zenodo.24807017",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-12-04",
+        "downloads": 317,
+        "views": 27
+      },
+      "native_id": "zenodo:24807017",
+      "pillar": "archives",
+      "published_date": "2026-12-04",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "I report an archival study of the cool DA white dwarf SDSS J103912.92+173913.4 (Gaia DR4 3985781052856829440; G=19.12, d=150.7+8.4/-7.6 pc). Gaia DR4 reveals an edge-on orbit (P=719.5±6.9 d, a0=10.56±0.28 mas, e=0.10±0.08, i=88.9°±1.4°, significance=37.3, gof=+0.98, TUWE=0.89) whose 12×12 covariance gives f_ast=1.04+0.21/-0.17 M ⊙ . Legacy Survey DR10, Pan-STARRS1, and Gaia DR…",
+      "tags": [
+        "white dwarf",
+        "neutron star",
+        "astrometric binary",
+        "compact object",
+        "Gaia DR4",
+        "SDSS J103912.92+173913.4",
+        "WDJ103912.88+173913.08",
+        "Gaia DR4 3985781052856829440"
+      ],
+      "title": "Data and code for \"SDSS J103912.92+173913.4: A Gaia DR4 Edge-On 719 Day White Dwarf-Dark Remnant Binary Candidate\"",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/24807017",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "alves, Tiago",
+      "doi": "10.5281/zenodo.23692296",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "restricted",
+        "deposited": "2026-10-27",
+        "downloads": 0,
+        "views": 25
+      },
+      "native_id": "zenodo:23692296",
+      "pillar": "archives",
+      "published_date": "2026-10-27",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "We report Gaia DR3 astrometry for two nearby IMBH candidates closing Keplerian orbits in 30 days at 5 AU pericenter (1.25e5 Msun at 230 pc, 1.06e5 Msun at 294 pc) plus one 752 Msun candidate at 51 pc requiring 421 days. All calculations use real Gaia DR3 data with 5σ detection threshold. Analysis and code validation with assistance from Meta AI.",
+      "tags": [
+        "IMBH",
+        "Intermediate-mass black hole",
+        "Gaia DR3",
+        "Astrometry",
+        "Keplerian orbit",
+        "30-day closure",
+        "Gravitational lensing",
+        "Nearby black holes"
+      ],
+      "title": "Two Nearby IMBH Candidates with Closed Keplerian Orbits in 30 Days at 5 AU Pericenter plus One 752 Msun Candidate at 51 pc - Gaia DR3 Astrometry",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/23692296",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Spohn, Corey",
+      "doi": "10.5281/zenodo.24615705",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "mit-license",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-11-28",
+        "downloads": 24,
+        "views": 210
+      },
+      "native_id": "zenodo:24615705",
+      "pillar": "archives",
+      "published_date": "2026-11-28",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "orbix is an open-source JAX library of functions for exoplanet simulations, providing differentiable Keplerian orbit propagation and on-sky projection utilities.",
+      "tags": [
+        "exoplanets",
+        "orbital mechanics",
+        "Habitable Worlds Observatory",
+        "direct imaging",
+        "JAX"
+      ],
+      "title": "orbix",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/24615705",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Perryman, Michael",
+      "doi": "10.5281/zenodo.14599491",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-01-04",
+        "downloads": 128,
+        "views": 75
+      },
+      "native_id": "zenodo:14599491",
+      "pillar": "archives",
+      "published_date": "2024-09-30",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "The rotation curve of our Galaxy provides strong constraints on the mass distribution of its major structural components. New Gaia results suggest a strongly revised dependency within the solar circle, and a steepening Keplerian decline beyond 20 kpc, which may indicate the limits of our Galaxy's dark matter halo.",
+      "tags": [
+        "Gaia"
+      ],
+      "title": "196. The rotation curve of our Galaxy",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/14599491",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Zang, Weicheng, Jung, Youn Kil, Yee, Jennifer, Hwang, Kyu-Ha",
+      "doi": "10.5281/zenodo.14852776",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "mit-license",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-02-25",
+        "downloads": 75,
+        "views": 286
+      },
+      "native_id": "zenodo:14852776",
+      "pillar": "archives",
+      "published_date": "2025-02-25",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "Exoplanets classified as super-Earths are commonly observed on short period orbits, close to their host stars, but their abundance on wider orbits is poorly constrained. Gravitational microlensing is sensitive to exoplanets on wide orbits. We observed the microlensing event OGLE-2016-BLG-0007, which indicates an exoplanet with a planet-to-star mass ratio roughly double the Ear…",
+      "tags": [
+        "Astronomy",
+        "Observational astronomy",
+        "Extrasolar planets"
+      ],
+      "title": "Microlensing events indicate that super-Earth exoplanets are common in Jupiter-like orbits",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/14852776",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Yahalomi, Daniel, Price-Whelan, Adrian, Speedie, Jessica, Thompson, William R.",
+      "doi": "10.5281/zenodo.23789041",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-11-04",
+        "downloads": 1209,
+        "views": 261
+      },
+      "native_id": "zenodo:23789041",
+      "pillar": "archives",
+      "published_date": "2026-10-30",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "Simulated Gaia DR4-like epoch astrometry for testing orbit-modeling pipelines on a common set of injected systems with known parameters. Onto each of the 5,040,328 main-sequence Gaia stars within 500 pc in the G23H catalog we inject a zero-, one-, and two-companion system, for 15,120,984 systems in total. Companion masses and semimajor axes are drawn log-uniformly over 1 M_Mar…",
+      "tags": [],
+      "title": "The epochalypse catalog: simulated Gaia DR4-like epoch astrometry for substellar-companion orbit-modeling benchmarks",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/23789041",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Xiao, Guangyao",
+      "doi": "10.5281/zenodo.20622956",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-06-10",
+        "downloads": 15,
+        "views": 113
+      },
+      "native_id": "zenodo:20622956",
+      "pillar": "archives",
+      "published_date": "2026-06-10",
+      "resource_type": "image",
+      "source": "zenodo",
+      "summary": "Additional figures showing the joint fits to the radial-velocity and Hipparcos--Gaia astrometric data are provided. This work is currently under review. The symbols and plotting conventions are identical to those adopted in our previous study. ( Xiao et al. 2026, DOI: 10.3847/1538-3881/ae4490). Example of Figures: HAT-P-2_RV_phase.pdf: Phase-folded (top) and time-series (botto…",
+      "tags": [],
+      "title": "Additional figures for \"Transiting Planetary Systems with Distant Giant Companions Remain Moderately Coplanar\"",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/20622956",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Doumbouya, Lisa Michelle",
+      "doi": "10.5281/zenodo.21931764",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-08-14",
+        "downloads": 5,
+        "views": 34
+      },
+      "native_id": "zenodo:21931764",
+      "pillar": "archives",
+      "published_date": "2026-08-14",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "This report combines the separately frozen results of KPR-01 and KPR-02, two tests of conventional Keplerian organisation and transfer in observer-derived satellite records. KPR-01 evaluated eccentric-orbit closure and held-out transfer using ESA Galileo orbit and clock products together with ILRS optical laser-ranging observations. Its geometry and spacecraft-transfer gates p…",
+      "tags": [
+        "Keplerian closure",
+        "Kelper's third law",
+        "orbital scaling",
+        "satellite laser ranging",
+        "SLR",
+        "GNSS",
+        "observer registration",
+        "held-out validation"
+      ],
+      "title": "Observer Registered Keplerian Closure and Multi Altitude Scaling",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21931764",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Myung, Woojae",
+      "doi": "10.5281/zenodo.24839925",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-12-04",
+        "downloads": 68,
+        "views": 6
+      },
+      "native_id": "zenodo:24839925",
+      "pillar": "archives",
+      "published_date": "2026-12-05",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "Supporting public archival datasets, deterministic offline analysis and plotting scripts, Data behind the Figure (DbF) tables, technical verification report, and AAS Research Notes (RNAAS) manuscript files for: Gaia DR4 5958944416543307648: An Unmodeled 2014 Multi-Band Parallax Microlensing Event with a Tentative Dark-Remnant Astrometric Signal Woojae Myung (Seoul National Uni…",
+      "tags": [
+        "Gaia DR4",
+        "Gravitational microlensing",
+        "Astrometric microlensing",
+        "Annual microlensing parallax",
+        "Compact objects",
+        "Gaia DR4 5958944416543307648",
+        "SkyMapper DR4",
+        "NEOWISE-R"
+      ],
+      "title": "Data and code for \"Gaia DR4 5958944416543307648: An Unmodeled 2014 Multi-Band Parallax Microlensing Event with a Tentative Dark-Remnant Astrometric Signal\"",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/24839925",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Sweeney, David, Tuthill, Peter, Krone-Martins, Alberto, Mérand, Antoine",
+      "doi": "10.5281/zenodo.10840694",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-03-20",
+        "downloads": 793,
+        "views": 192
+      },
+      "native_id": "zenodo:10840694",
+      "pillar": "archives",
+      "published_date": "2024-03-20",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Code and data used/generated throughout the research for the Observing the Galactic Underworld paper. This project contains the following underlying code and data: calculate_incidence.py; code which loads in a population of objects, calculates their path on the sky, queries Gaia for objects near that path and then calculates microlensing event. plot_microlensing_results.py; co…",
+      "tags": [],
+      "title": "Observing the Galactic Underworld: Code supplement to predicting photometry and astrometry from compact remnant microlensing events",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/10840694",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/dm82w_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-07-01"
+      },
+      "native_id": "osf:dm82w_v1",
+      "pillar": "archives",
+      "published_date": "2026-07-01",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Artificial intelligence (AI) has become a major topic of public and scientific debate, whereas public perceptions of quantum computing (QC) remain less understood. In the present study, we aimed to understand if people have different views on AI vs. QC, while also asking them about their perceived knowledge levels in these two domains. Further, we investigated the construct of…",
+      "tags": [],
+      "title": "Overall attitudes towards quantum computing are more positive than overall attitudes towards artificial intelligence considering also knowledge levels",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/dm82w_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/vw8n3_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2025-09-17"
+      },
+      "native_id": "osf:vw8n3_v1",
+      "pillar": "archives",
+      "published_date": "2025-09-17",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Modern neuroscience research faces critical computational bottlenecks. Neural recording technology advances allow for increasingly large, multidimensional datasets which contain non-stationary signals and complex nonlinear interactions across multiple spatiotemporal scales. At the same time, classical computing approaches are reaching their physical limitations. The convergenc…",
+      "tags": [
+        "machine learning",
+        "neuroscience",
+        "quantitative methods",
+        "quantum computing",
+        "quantum physics"
+      ],
+      "title": "Quantum Computing for Neuroscience: Theory, Methods and Opportunities",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/vw8n3_v1/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/mqjsx_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2025-04-22"
+      },
+      "native_id": "osf:mqjsx_v1",
+      "pillar": "archives",
+      "published_date": "2025-04-22",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Quantum system needs long coherence times that can be manipulated and coupled together in a scalable fashion. We describe individual nuclear spins to create a controllable quantum register [1]. demonstrated robust initialization of nuclear spin quantum bits (qubits) interacted with γ-ray and transfer of arbitrary quantum states and coherent interactions between individual nucl…",
+      "tags": [],
+      "title": "Nuclear Spin as a Qubit using γ-ray in quantum computing",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/mqjsx_v1/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/b8dk7_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2025-04-18"
+      },
+      "native_id": "osf:b8dk7_v1",
+      "pillar": "archives",
+      "published_date": "2025-04-18",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Applying the Poincaré theorems and Euler integral in the qubit based signal and sensing framework can be as Qubit State Space. Defined by rational amplitudes or unit-fraction-based norms. Signal as Path: A time-evolving qubit state (signal) as a path through this discrete manifold.Use Euler integration or Poincaré recurrence to describe or detect repeating patterns, signal sta…",
+      "tags": [],
+      "title": "Applying the Poincaré theorems and Euler integral in the qubit-based signal and sensing framework of the quantum computing",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/b8dk7_v1/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/7mgdx_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2025-04-18"
+      },
+      "native_id": "osf:7mgdx_v1",
+      "pillar": "archives",
+      "published_date": "2025-04-18",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "To simulate the Qubits formulation by unit fraction, we use Python's fractions. Fraction for exact rational arithmetic. Example state:|ψ⟩ = a|0⟩ + b|1⟩Where a, b ∈ ℚ, and |a|² + |b|² = 1 The Core Components are QubitState: Represents a single qubit state using rational numbers (or Egyptian fractions). Gate: Defines rational gates. Circuit: Applies gates step-by-step to evolve…",
+      "tags": [],
+      "title": "Formulation of Qubits by unit fraction in quantum computing",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/7mgdx_v1/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/y35se_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2025-04-10"
+      },
+      "native_id": "osf:y35se_v1",
+      "pillar": "archives",
+      "published_date": "2025-04-10",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Humans are quantum nodes, enhanced by technology, connected to a quantum internet. Gamma emissions represent high-energy thoughts, intentions, or decisions. Quantum entanglement enables instant global communication or coordination. Entropy measures the unpredictability of new data or thoughts within the network. In such a society, Gamma rays could metaphorically serve as signa…",
+      "tags": [],
+      "title": "Gamma radiation may introduce decoherence, increasing entropy and disrupting entanglement in quantum computing hyper-connection",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/y35se_v1/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/sx6qa_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2025-08-24"
+      },
+      "native_id": "osf:sx6qa_v1",
+      "pillar": "archives",
+      "published_date": "2025-03-17",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "This study presents empirical evidence suggesting that consciousness, specifically during meditative states, influences quantum interference patterns without collapsing quantum states. Using IBM's quantum processors, we developed and implemented experimental protocols to assess how different consciousness states affect quantum measurements. Our results demonstrate that meditat…",
+      "tags": [
+        "Quantum Mechanics, Consciousness, Meditation, Q…"
+      ],
+      "title": "Consciousness as a Coherence Regulator: Empirical Investigations Using Quantum Computing Systems",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/sx6qa_v1/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/n2fqd_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2025-01-30"
+      },
+      "native_id": "osf:n2fqd_v1",
+      "pillar": "archives",
+      "published_date": "2025-01-30",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "The Internet of Things (IoT) has rapidly transformed industries by enabling the interconnectivity of devices and the real-time exchange of data. However, as IoT networks continue to scale, the limitations of traditional edge and cloud computing architectures—such as latency, security concerns, and scalability challenges—become more pronounced. This article explores the emergin…",
+      "tags": [
+        "Internet of Things (IoT), Quantum computing, Ed…"
+      ],
+      "title": "Exploring the Role of Quantum Computing in the Evolution of Edge and Cloud Solutions for IoT",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/n2fqd_v1/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/7tcjk",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2024-12-16"
+      },
+      "native_id": "osf:7tcjk_v1",
+      "pillar": "archives",
+      "published_date": "2024-12-16",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "The quantum race is on and the hype around quantum computing is only exceeded by artificial intelligence (AI). Tech giants, multinational corporations, and startups across a wide range of sectors, and even governments are betting on quantum technology, collaborating and competing to gain power that comes with having access to a quantum computer that can hopefully solve complex…",
+      "tags": [],
+      "title": "A health researcher’s gentle introduction to quantum computing",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/7tcjk_v1/",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.17605/osf.io/fg9nk",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2024-10-28"
+      },
+      "native_id": "osf:bupmk_v1",
+      "pillar": "archives",
+      "published_date": "2024-10-28",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "The Quantum Matrix presents a novel mathematical framework designed to bridge key challenges in quantum computing and holographic imaging. This framework integrates principles from the Quantum Nexus and Temporal Quantum Wave equations, combining linear and nonlinear optical effects to model the behavior of quantum states and light interactions. The Quantum Matrix provides new…",
+      "tags": [
+        "Quantum Computing, Holography, Quantum Matrix,…",
+        "Quantum Dynamics, Wave Propagation, Quantum Dec…",
+        "Quantum Mechanics, Quantum Circuit Design, Holo…"
+      ],
+      "title": "Quantum Matrix: A Unified Framework for Quantum Computing and Holographic Imaging",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/bupmk_v1/",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.17605/osf.io/p9khu",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2024-10-07"
+      },
+      "native_id": "osf:yq5wt_v1",
+      "pillar": "archives",
+      "published_date": "2024-10-07",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Modern research in the field of transmission and fixation of consciousness states opens up new possibilities for studying cognitive processes and their objectification. This article examines methodological approaches to transmitting consciousness states from one subject to another using advanced neurointerface technologies and quantum-resistant blockchain systems. Special atte…",
+      "tags": [
+        "Artificial Intelligence",
+        "Banchenko-Market",
+        "Blockchain",
+        "Brain-Computer Interface",
+        "Cognitive States",
+        "Electroencephalography (EEG)",
+        "Lucid Dreams",
+        "Mental Objects"
+      ],
+      "title": "Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — \"right-brain technologies\" based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: \"Banchenko-Market\" (Global Market…",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/yq5wt_v1/",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/u89qn",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2024-08-25"
+      },
+      "native_id": "osf:u89qn_v1",
+      "pillar": "archives",
+      "published_date": "2024-08-25",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "This research paper delves into the transformative potential of quantum computing in the gaming industry, focusing on how its key principles—superposition, entanglement, decoherence, and interference—can lead to more immersive and complex gameplay experiences. By leveraging qubits, quantum computing allows for the processing of multiple states simultaneously, enabling advancem…",
+      "tags": [
+        "Next Gen Technology",
+        "Quantum Computing",
+        "Quantum Game Theory",
+        "Quantum Gaming",
+        "Quantum Physics",
+        "Superposition"
+      ],
+      "title": "The Quantum Leap in Gaming Technologies: A Quantum Computing Approach",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/u89qn_v1/",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/479pa_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2025-04-23"
+      },
+      "native_id": "osf:479pa_v1",
+      "pillar": "archives",
+      "published_date": "2025-04-23",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Classical orbital mechanics, as encoded in Kepler’s laws and Newton’s universal gravitation, assume a constant gravitational coupling G. However, recent developments in entropy-driven gravitational suppression suggest that this assumption may break down in high-energy, high-curvature, or coherence-stressed environments. This section extends the entropy-suppression framework to…",
+      "tags": [],
+      "title": "Entropy-Corrected Orbital Mechanics: Suppression-Driven Deviations from Classical Keplerian Motion",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/479pa_v1/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "microsoft",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2018-06-06",
+        "forks": 1251,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2024-08-21",
+        "stars": 4925
+      },
+      "native_id": "microsoft/QuantumKatas",
+      "pillar": "git",
+      "published_date": "2024-08-21",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Tutorials and programming exercises for learning Q# and quantum computing",
+      "tags": [
+        "coding-kata",
+        "hacktoberfest",
+        "qsharp",
+        "quantum-computing",
+        "quantum-programming",
+        "tutorial-exercises",
+        "tutorials"
+      ],
+      "title": "microsoft/QuantumKatas",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/microsoft/QuantumKatas",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "PennyLaneAI",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2018-04-17",
+        "forks": 908,
+        "language": "Python",
+        "pushed_at": "2026-12-08",
+        "stars": 3549
+      },
+      "native_id": "PennyLaneAI/pennylane",
+      "pillar": "git",
+      "published_date": "2026-12-08",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "PennyLane is an open-source quantum software platform for quantum computing, quantum machine learning, and quantum chemistry. Create meaningful quantum algorithms, from inspiration to implementation.",
+      "tags": [
+        "autograd",
+        "automatic-differentiation",
+        "cirq",
+        "deep-learning",
+        "differentiable-computing",
+        "jax",
+        "machine-learning",
+        "neural-network"
+      ],
+      "title": "PennyLaneAI/pennylane",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/PennyLaneAI/pennylane",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "desireevl",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "CC0-1.0",
+      "metrics": {
+        "created_at": "2018-01-23",
+        "forks": 479,
+        "language": "",
+        "pushed_at": "2024-07-24",
+        "stars": 3315
+      },
+      "native_id": "desireevl/awesome-quantum-computing",
+      "pillar": "git",
+      "published_date": "2024-07-24",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "A curated list of awesome quantum computing learning and developing resources.",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "quantum",
+        "quantum-computing"
+      ],
+      "title": "desireevl/awesome-quantum-computing",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/desireevl/awesome-quantum-computing",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Classiq",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2023-09-07",
+        "forks": 888,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2026-12-07",
+        "stars": 2067
+      },
+      "native_id": "Classiq/classiq-library",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "The Classiq Library is the largest collection of quantum algorithms and applications. It is the best way to explore quantum computing software. We welcome community contributions to our Library 🙌",
+      "tags": [
+        "quantum-algorithms",
+        "quantum-applications",
+        "quantum-compiler",
+        "quantum-machine-learning",
+        "quantum-open-source",
+        "quantum-optimization",
+        "quantum-software",
+        "quantum-synthesis"
+      ],
+      "title": "Classiq/classiq-library",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/Classiq/classiq-library",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "brayonpi",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "NOASSERTION",
+      "metrics": {
+        "created_at": "2026-08-27",
+        "forks": 62,
+        "language": "Python",
+        "pushed_at": "2026-08-27",
+        "stars": 1349
+      },
+      "native_id": "brayonpi/hexstellar",
+      "pillar": "git",
+      "published_date": "2026-08-27",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Turn any AI agent into a computational researcher. HexStellar Cortex delivers software-accelerated optimization, quantum computing, scientific computing, decision intelligence, and verifiable execution through a Python CLI and API—with certainty labels, verification receipts, examples, and a free sandbox. Start instantly: pip install hexstellar",
+      "tags": [],
+      "title": "brayonpi/hexstellar",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/brayonpi/hexstellar",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "OriginQ",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2018-06-05",
+        "forks": 112,
+        "language": "C++",
+        "pushed_at": "2024-11-13",
+        "stars": 1205
+      },
+      "native_id": "OriginQ/QPanda-2",
+      "pillar": "git",
+      "published_date": "2024-11-13",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "QPanda 2 is an open source quantum computing framework developed by OriginQC that can be used to build, run, and optimize quantum algorithms.",
+      "tags": [
+        "cpp14",
+        "pyqpanda",
+        "python3",
+        "qpanda",
+        "quantum",
+        "quantum-algorithms",
+        "quantum-computer-simulator",
+        "quantum-computing"
+      ],
+      "title": "OriginQ/QPanda-2",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/OriginQ/QPanda-2",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "ProjectQ-Framework",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2016-12-28",
+        "forks": 291,
+        "language": "Python",
+        "pushed_at": "2026-12-07",
+        "stars": 975
+      },
+      "native_id": "ProjectQ-Framework/ProjectQ",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "ProjectQ: An open source software framework for quantum computing",
+      "tags": [
+        "quantum-computing",
+        "quantum-programming-language"
+      ],
+      "title": "ProjectQ-Framework/ProjectQ",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/ProjectQ-Framework/ProjectQ",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "AgnostiqHQ",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2021-11-03",
+        "forks": 113,
+        "language": "Python",
+        "pushed_at": "2026-12-07",
+        "stars": 870
+      },
+      "native_id": "AgnostiqHQ/covalent",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Pythonic tool for orchestrating machine-learning/high performance/quantum-computing workflows in heterogeneous compute environments.",
+      "tags": [
+        "covalent",
+        "data-pipeline",
+        "data-science",
+        "deep-learning",
+        "hacktoberfest",
+        "hpc",
+        "hpc-applications",
+        "machine-learning"
+      ],
+      "title": "AgnostiqHQ/covalent",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/AgnostiqHQ/covalent",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "softwareQinc",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2014-03-21",
+        "forks": 145,
+        "language": "C++",
+        "pushed_at": "2026-12-07",
+        "stars": 681
+      },
+      "native_id": "softwareQinc/qpp",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Modern C++ quantum computing library",
+      "tags": [
+        "c-plus-plus",
+        "cpp",
+        "cpp11",
+        "cpp17",
+        "quantum",
+        "quantum-computing",
+        "quantum-development-kit",
+        "simulator"
+      ],
+      "title": "softwareQinc/qpp",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/softwareQinc/qpp",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "PennyLaneAI",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2019-10-09",
+        "forks": 246,
+        "language": "Python",
+        "pushed_at": "2026-12-07",
+        "stars": 679
+      },
+      "native_id": "PennyLaneAI/demos",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Introductions to key concepts in quantum programming, as well as tutorials and implementations from cutting-edge quantum computing research.",
+      "tags": [
+        "autograd",
+        "automatic-differentiation",
+        "demo",
+        "key-concepts",
+        "neural-networks",
+        "pytorch",
+        "qml",
+        "quantum-chemistry"
+      ],
+      "title": "PennyLaneAI/demos",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/PennyLaneAI/demos",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Q-transmon-xmon",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2025-03-05",
+        "forks": 225,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2026-09-20",
+        "stars": 641
+      },
+      "native_id": "Q-transmon-xmon/EDA-Q",
+      "pillar": "git",
+      "published_date": "2026-09-20",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "EDA-Q is a full-stack electronic design automation (EDA) tool for quantum chip design, supporting both superconducting and trapped-ion quantum computing architectures. The platform enables researchers and engineers to efficiently design, simulate, and optimize quantum chips.",
+      "tags": [],
+      "title": "Q-transmon-xmon/EDA-Q",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/Q-transmon-xmon/EDA-Q",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "amazon-braket",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2020-10-05",
+        "forks": 269,
+        "language": "Python",
+        "pushed_at": "2026-12-03",
+        "stars": 589
+      },
+      "native_id": "amazon-braket/amazon-braket-examples",
+      "pillar": "git",
+      "published_date": "2026-12-03",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Example notebooks that show how to apply quantum computing with Amazon Braket.",
+      "tags": [
+        "amazon-braket",
+        "amazon-web-services",
+        "python",
+        "quantum-computing"
+      ],
+      "title": "amazon-braket/amazon-braket-examples",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/amazon-braket/amazon-braket-examples",
+      "year": 2026
+    }
+  ],
+  "items_by_pillar": {
+    "archives": 37,
+    "git": 12,
+    "literature": 24
+  },
+  "offline_mode": false,
+  "query_terms": [
+    "quantum computing astrometry matched filtering amplitude estimation Bayesian astrophysics",
+    "Grover Keplerian orbit periodogram Gaia microlensing non-Markovian"
+  ],
+  "round_id": "gaia_dr4_quantum_pilot_20261208",
+  "schema": "ddra.round_scout_packet.v1",
+  "scout_status": "ok",
+  "scouted_at_utc": "2026-12-08T05:44:03.539554Z",
+  "source_statuses": {
+    "arxiv": {
+      "elapsed_s": 2.407,
+      "error": "",
+      "items_count": 12,
+      "pillar": "literature",
+      "query_urls": [
+        "https://export.arxiv.org/api/query?search_query=all%3Aquantum+AND+all%3Acomputing+AND+all%3Aastrometry+AND+all%3Amatched+AND+all%3Afiltering+AND+all%3Aamplitude+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3Aquantum+AND+all%3Acomputing+AND+all%3Aastrometry+AND+all%3Amatched+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3Aquantum+AND+all%3Acomputing+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3AGrover+AND+all%3AKeplerian+AND+all%3Aorbit+AND+all%3Aperiodogram+AND+all%3AGaia+AND+all%3Amicrolensing+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3AGrover+AND+all%3AKeplerian+AND+all%3Aorbit+AND+all%3Aperiodogram+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3AGrover+AND+all%3AKeplerian+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending"
+      ],
+      "status": "ok",
+      "unique_items_count": 12
+    },
+    "github": {
+      "elapsed_s": 3.177,
+      "error": "",
+      "items_count": 12,
+      "pillar": "git",
+      "query_urls": [
+        "https://api.github.com/search/repositories?q=quantum+computing+astrometry+matched+filtering+amplitude+estimation+Bayesian+astrophysics+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=quantum+computing+astrometry+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=quantum+computing+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=Grover+Keplerian+orbit+periodogram+Gaia+microlensing+non-Markovian+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=Grover+Keplerian+orbit+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=Grover+Keplerian+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20"
+      ],
+      "status": "ok",
+      "unique_items_count": 12
+    },
+    "openalex": {
+      "elapsed_s": 2.176,
+      "error": "",
+      "items_count": 12,
+      "pillar": "literature",
+      "query_urls": [
+        "https://api.openalex.org/works?search=quantum+computing+astrometry+matched+filtering+amplitude+estimation+Bayesian+astrophysics&per-page=24&sort=relevance_score%3Adesc&filter=publication_year%3A2024-2026",
+        "https://api.openalex.org/works?search=Grover+Keplerian+orbit+periodogram+Gaia+microlensing+non-Markovian&per-page=24&sort=relevance_score%3Adesc&filter=publication_year%3A2024-2026"
+      ],
+      "status": "ok",
+      "unique_items_count": 12
+    },
+    "osf": {
+      "elapsed_s": 4.362,
+      "error": "",
+      "items_count": 13,
+      "pillar": "archives",
+      "query_urls": [
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=quantum+computing+astrometry+matched+filtering+amplitude+estimation+Bayesian+astrophysics&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=quantum+computing&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=Grover+Keplerian+orbit+periodogram+Gaia+microlensing+non-Markovian&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=Grover+Keplerian&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=Keplerian&page%5Bsize%5D=20"
+      ],
+      "status": "ok",
+      "unique_items_count": 13
+    },
+    "zenodo": {
+      "elapsed_s": 1.445,
+      "error": "",
+      "items_count": 24,
+      "pillar": "archives",
+      "query_urls": [
+        "https://zenodo.org/api/records?q=quantum+computing+astrometry+matched+filtering+amplitude+estimation+Bayesian+astrophysics&size=25&sort=bestmatch",
+        "https://zenodo.org/api/records?q=Grover+Keplerian+orbit+periodogram+Gaia+microlensing+non-Markovian&size=25&sort=bestmatch"
+      ],
+      "status": "ok",
+      "unique_items_count": 24
+    }
+  },
+  "sources_queried": [
+    "openalex",
+    "arxiv",
+    "zenodo",
+    "osf",
+    "github"
+  ],
+  "temporal_filter": {
+    "before_date": null,
+    "max_year": 2026,
+    "min_year": 2024,
+    "scope": "publication_and_revision_dates_only_current_citations_snapshot"
+  },
+  "topic": "quantum computing astrometry matched filtering amplitude estimation Bayesian astrophysics",
+  "total_raw_items": 73,
+  "total_unique_items": 73
+}

@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "run_utc": "2026-12-07T20:31:54Z",
+    "method_id": "gaia_dr4_aenfree_eccentric_epoch_search_v3",
+    "replication_note": "Untouched 6th-holdout confirmatory replication at exact frozen v3 settings (k_sys=1.33, thr=16.0, G in [8.5,16.0], unified all_source_astrometry IPD) with continuous 3-sub-band sampling closing G 11.00-11.64.",
+    "blacklist_size": 1799,
+    "n_shards_disjoint": 24,
+    "n_archived_transits": 39925,
+    "max_adjacent_G_gap_mag": 0.3936119999999992
+  },
+  "clause_V1_inflated_calib": {
+    "mid_8p5_11": {
+      "N": 133,
+      "n_pix": 12,
+      "g_min": 8.518322,
+      "g_max": 10.995135,
+      "std_z_oe": 1.003249178779788,
+      "std_z_tb": 0.7926873513451724,
+      "std_z_sd": 0.9297471745006094,
+      "PASS_0p60_1p25": true
+    },
+    "gap_11_12p5": {
+      "N": 126,
+      "n_pix": 11,
+      "g_min": 11.001658,
+      "g_max": 12.489924,
+      "std_z_oe": 0.9056152097052085,
+      "std_z_tb": 0.8620975046852305,
+      "std_z_sd": 1.0601318623564469,
+      "PASS_0p60_1p25": true
+    },
+    "faint_12p5_16": {
+      "N": 144,
+      "n_pix": 12,
+      "g_min": 12.883536,
+      "g_max": 15.970797,
+      "std_z_oe": 0.7431773126764264,
+      "std_z_tb": 0.8385528244144509,
+      "std_z_sd": 0.7323950080842477,
+      "PASS_0p60_1p25": true
+    },
+    "PASS_ALL_STRATA": true
+  },
+  "clause_V2_prospective_candidate_trigger_rate": {
+    "N_total": 403,
+    "n_base_pixels": 12,
+    "g_range": [
+      8.518322,
+      15.970797
+    ],
+    "max_adjacent_G_gap_mag": 0.3936119999999992,
+    "all_period_k": 8,
+    "all_period_rate": 0.019851116625310174,
+    "all_period_w95": [
+      0.010092452664453596,
+      0.03867702137304773
+    ],
+    "in_scope_k": 7,
+    "in_scope_rate": 0.017369727047146403,
+    "in_scope_w95": [
+      0.008438823569578086,
+      0.0354147304371093
+    ],
+    "by_stratum": {
+      "mid_8p5_11": {
+        "N": 133,
+        "n_pix": 12,
+        "all_p_k": 3,
+        "all_p_w95": [
+          0.007700438251419063,
+          0.06421814848185012
+        ],
+        "in_scope_k": 3,
+        "in_scope_w95": [
+          0.007700438251419063,
+          0.06421814848185012
+        ],
+        "PASS_u95_le5p0": false
+      },
+      "gap_11_12p5": {
+        "N": 126,
+        "n_pix": 11,
+        "all_p_k": 3,
+        "all_p_w95": [
+          0.00812996831744606,
+          0.06766588668024952
+        ],
+        "in_scope_k": 2,
+        "in_scope_w95": [
+          0.004363811940923008,
+          0.0560286406400675
+        ],
+        "PASS_u95_le5p0": false
+      },
+      "faint_12p5_16": {
+        "N": 144,
+        "n_pix": 12,
+        "all_p_k": 2,
+        "all_p_w95": [
+          0.003817143510559222,
+          0.04922240366774602
+        ],
+        "in_scope_k": 2,
+        "in_scope_w95": [
+          0.003817143510559222,
+          0.04922240366774602
+        ],
+        "PASS_u95_le5p0": true
+      }
+    },
+    "triggered_candidates": [
+      {
+        "source_id": 1812616008691319680,
+        "stratum": "mid_8p5_11",
+        "g_mag": 10.004612,
+        "ruwe_asa": 1.0817494,
+        "ipd_ha_asa": 0.029390013,
+        "ipd_mp_asa": 0,
+        "n_tr": 81,
+        "dbic_circ": 45.5044975170019,
+        "dbic_ecc": 44.2187852906078,
+        "P_ecc_best": 360.0,
+        "e_ecc_best": 0.5
+      },
+      {
+        "source_id": 4041269560903660800,
+        "stratum": "mid_8p5_11",
+        "g_mag": 10.891194,
+        "ruwe_asa": 1.1481801,
+        "ipd_ha_asa": 0.13556914,
+        "ipd_mp_asa": 0,
+        "n_tr": 57,
+        "dbic_circ": 82.67161060888368,
+        "dbic_ecc": 81.56273814528498,
+        "P_ecc_best": 43.90243902439024,
+        "e_ecc_best": 0.7
+      },
+      {
+        "source_id": 6358551854545541120,
+        "stratum": "mid_8p5_11",
+        "g_mag": 10.267411,
+        "ruwe_asa": 1.0274429,
+        "ipd_ha_asa": 0.14206189,
+        "ipd_mp_asa": 0,
+        "n_tr": 82,
+        "dbic_circ": 76.52199249937235,
+        "dbic_ecc": 86.9045564310824,
+        "P_ecc_best": 76.27118644067797,
+        "e_ecc_best": 0.5
+      },
+      {
+        "source_id": 414249153328907904,
+        "stratum": "gap_11_12p5",
+        "g_mag": 11.337421,
+        "ruwe_asa": 1.0498407,
+        "ipd_ha_asa": 0.07621718,
+        "ipd_mp_asa": 0,
+        "n_tr": 132,
+        "dbic_circ": 264.8740307574043,
+        "dbic_ecc": 266.2000624233219,
+        "P_ecc_best": 360.0,
+        "e_ecc_best": 0.25
+      },
+      {
+        "source_id": 4069456091064777344,
+        "stratum": "gap_11_12p5",
+        "g_mag": 11.895939,
+        "ruwe_asa": 1.0397397,
+        "ipd_ha_asa": 0.10316659,
+        "ipd_mp_asa": 0,
+        "n_tr": 50,
+        "dbic_circ": 52.951890293504434,
+        "dbic_ecc": 55.834880719082975,
+        "P_ecc_best": 7.003891050583658,
+        "e_ecc_best": 0.7
+      },
+      {
+        "source_id": 5343473335278106752,
+        "stratum": "gap_11_12p5",
+        "g_mag": 12.098946,
+        "ruwe_asa": 1.114787,
+        "ipd_ha_asa": 0.062052846,
+        "ipd_mp_asa": 0,
+        "n_tr": 103,
+        "dbic_circ": 92.65085428114014,
+        "dbic_ecc": 94.45733792044437,
+        "P_ecc_best": 12.676056338028168,
+        "e_ecc_best": 0.7
+      },
+      {
+        "source_id": 251915813490427392,
+        "stratum": "faint_12p5_16",
+        "g_mag": 15.684622,
+        "ruwe_asa": 1.0949585,
+        "ipd_ha_asa": 0.027778136,
+        "ipd_mp_asa": 0,
+        "n_tr": 101,
+        "dbic_circ": 44.5060790472095,
+        "dbic_ecc": 63.37297856773478,
+        "P_ecc_best": 321.4285714285714,
+        "e_ecc_best": 0.7
+      },
+      {
+        "source_id": 4041249803998536320,
+        "stratum": "faint_12p5_16",
+        "g_mag": 12.883536,
+        "ruwe_asa": 1.0903791,
+        "ipd_ha_asa": 0.045712702,
+        "ipd_mp_asa": 0,
+        "n_tr": 55,
+        "dbic_circ": 30.834105698510605,
+        "dbic_ecc": 29.9817050075044,
+        "P_ecc_best": 16.363636363636363,
+        "e_ecc_best": 0.7
+      }
+    ],
+    "PASS_pooled_and_per_stratum": false
+  },
+  "clause_V3_matched_nulls_distinct_hosts": {
+    "N": 300,
+    "n_distinct_hosts": 300,
+    "k_det": 2,
+    "fpr": 0.006666666666666667,
+    "wilson95": [
+      0.0018301525980226139,
+      0.023977528931442643
+    ],
+    "q99_dbic_ecc": 14.099895029453688,
+    "PASS": true
+  },
+  "clause_V4_in_envelope_empirical_injections": {
+    "emp_inj_mid_8p5_11": {
+      "N_all": 100,
+      "n_distinct_hosts": 100,
+      "N_snr_ge2p5": 60,
+      "k_det": 59,
+      "power_snr_ge2p5": 0.9833333333333333,
+      "p_rec_5pct_exact": 0.9322033898305084,
+      "PASS_stratum": true
+    },
+    "emp_inj_gap_11_12p5": {
+      "N_all": 100,
+      "n_distinct_hosts": 100,
+      "N_snr_ge2p5": 63,
+      "k_det": 60,
+      "power_snr_ge2p5": 0.9523809523809523,
+      "p_rec_5pct_exact": 0.9333333333333333,
+      "PASS_stratum": true
+    },
+    "emp_inj_faint_12p5_16": {
+      "N_all": 100,
+      "n_distinct_hosts": 100,
+      "N_snr_ge2p5": 57,
+      "k_det": 55,
+      "power_snr_ge2p5": 0.9649122807017544,
+      "p_rec_5pct_exact": 0.8909090909090909,
+      "PASS_stratum": true
+    },
+    "POOLED_IN_ENVELOPE_300": {
+      "n_distinct_hosts": 300,
+      "N_snr_ge2p5": 180,
+      "k_det": 174,
+      "power": 0.9666666666666667,
+      "wilson95_power": [
+        0.9291957604144083,
+        0.9846351858307845
+      ],
+      "p_rec_5pct_exact": 0.9195402298850575,
+      "PASS_ALL": true
+    }
+  },
+  "clause_V5_in_envelope_real_known_nss_orbits": {
+    "all_known_N": 57,
+    "all_known_det": 57,
+    "ipd_clean_asa_N": 51,
+    "ipd_clean_asa_det": 51,
+    "ipd_clean_asa_recall": 1.0,
+    "ipd_clean_asa_wilson95": [
+      0.929953644956449,
+      0.9999999999999999
+    ],
+    "ipd_clean_asa_p_rec_5pct_exact": 0.9607843137254902,
+    "ipd_clean_and_ruwe_lt1p2_N": 1,
+    "ipd_clean_and_ruwe_lt1p2_det": 1,
+    "ipd_clean_and_ruwe_lt1p2_p_exact": 1,
+    "PASS_in_envelope_nss": true
+  },
+  "ALL_5_CLAUSES_PASS": false
+}

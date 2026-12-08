@@ -1,0 +1,35 @@
+{
+  "phase": "Phase-6 Confirmatory Closure (Milestone 1: v3 7th Disjoint Holdout + External Follow-Up; Milestone 2: Zero-Extrapolation Blue Faint Bridge ZP-v2)",
+  "locked_utc_before_execution": "2026-12-07T21:00:30Z",
+  "governance_rule": "Single-shot cryptographic pre-registration lock committed to git BEFORE any execution of scripts/45 or scripts/46. Zero post-lock edits allowed. Promotion to QUALIFIED strictly requires BOTH locked pass booleans == True AND unanimous Claude Opus + OpenAI Codex approval.",
+  "frozen_script_sha256": {
+    "scripts/dr4_lib.py": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+    "scripts/p3_epoch_engine.py": "42f12af788ed56a78df231500619519f8f5d0369846c2fbff5b80d7429b7e7e2",
+    "scripts/45_p6_v3_7th_holdout_qualified.py": "39e23f1e1c68862cfd44015fbe002528881b1ed6b96f3b48de7117854a269fef",
+    "scripts/46_p6_blue_faint_bridge_zp_v2.py": "1551339268fe0dec2abe277e8d39fee27b5e01413571e54da120da3fb60fbb66"
+  },
+  "milestone_1_v3_7th_holdout": {
+    "method_id": "gaia_dr4_aenfree_eccentric_epoch_search_v3",
+    "design_basis": "Exact execution of Claude Opus Option B & OpenAI Codex strict confirmatory contract at UNCHANGED frozen v3 settings (k_sys=1.33, thr_dbic_ecc=16.0, G in [8.5,16.0], unified non-NULL all_source_astrometry ipd_ha<0.15 & ipd_mp<=2, ruwe_asa<1.20 for blind non-NSS, P in [10,400] d, n_tr>=30).",
+    "disjoint_design": "36 COMPLETELY NEW Golden Sample shards (indices pool[11:14] across 12/12 base pixels), blacklisting ALL ~2,259 unique stars from Phase-3 + v1 + v2 + v2.1 + v3 (5th) + v3-rep (6th) with assert zero overlap.",
+    "locked_v2_partition": "2 properly-powered strata: mid_8p5_11 [8.5,11.0) (target 288, min N>=240) and clean_11_16 [11.0,16.0] evenly sub-sampled across [11.0,12.5) + [12.5,16.0] (target 288, min N>=240) so a true ~1-2% trigger rate can achieve u95<=5.0% while closing any G gap.",
+    "exact_clauses": {
+      "V1": "Split-half std(z) (OE, TB, SD) at k_sys=1.33 in [0.60, 1.25] for BOTH mid_8p5_11 and clean_11_16.",
+      "V2": "Each locked stratum N>=240; pooled all-P & in-scope rate <= 2.5% & u95 <= 5.0%; BOTH locked strata all-P u95 <= 5.0% & in-scope u95 <= 5.0%.",
+      "V3": "300 1.33x systematics-matched nulls across 300 distinct 7th-holdout hosts: FPR <= 2.5% & u95 <= 5.0%.",
+      "V4": "300 empirical-residual Kepler injections across 300 distinct 7th-holdout hosts (150 Mid + 150 Clean): pooled SNR>=2.5 power >= 85% & exact <5% P >= 90%; each stratum >= 80% & >= 88%.",
+      "V5": "In-envelope all_source_astrometry IPD-clean real known NSS orbits (8.5<=G<=16.0, P in [10,400] d, sig>15, 0 overlap): N >= 15, recall >= 90%, exact <5% P >= 85%.",
+      "V6_diagnostic_only": "Pre-registered external follow-up vetting (Gaia DR4 RVS, variability, 5\" optical/NSS neighbors, SIMBAD 3\" cone, |b|, 1-yr/scan-law aliases) of ALL triggered non-NSS stars across 5th+6th+7th holdouts + 3-holdout homogeneity test. Strictly diagnostic: never alters V2 raw trigger count."
+    }
+  },
+  "milestone_2_blue_bridge_zp_v2": {
+    "method_id": "gaia_dr4_bright_red_zp_chain_v2",
+    "design_basis": "Zero-extrapolation all-sky blue faint wide-binary bridge (El-Badry+2021 WDMS + Blue-MSMS, G1 in [11.5,16.5], G2 in [16.5,19.8], BP-RP_2 directly overlapping Milliquas QSO BP-RP=0.65) unified with all_source_astrometry IPD/RUWE cleanliness, controlled WD vs Blue-MS & 5p vs 6p tests, full 8-bin chromatic profile [-0.5, +4.0], and Stassun+2016 EB + Groenewegen+2021 VLBI external checks.",
+    "exact_gates": {
+      "Z1": "N_blue_qso_window [0.15, 1.15] >= 300 across >= 10/12 base pixels, se_emp <= 6.0 uas, and N_blue_MS >= 80.",
+      "Z2": "Primary zero-extrapolation ZP measurement uncertainty < 8.5 uas (before 5.85 uas spatial floor) AND |WD - Blue_MS| < 2.5 sigma in overlapping colour [0.3, 1.4].",
+      "Z3": "Galactic-plane |b|<20 vs >=20 difference < 2.5 sigma AND intermediate G1-node shift < 6.0 uas.",
+      "Z4": "Independent non-Gaia Stassun+2016 clean EBs (N >= 30) AND Groenewegen+2021 clean VLBI/HST consistent within < 2.5 sigma of zp_off_v2."
+    }
+  }
+}

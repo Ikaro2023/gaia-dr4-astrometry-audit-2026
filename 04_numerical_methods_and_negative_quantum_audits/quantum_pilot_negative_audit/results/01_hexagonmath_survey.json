@@ -1,0 +1,590 @@
+[
+  {
+    "id": "2611.00458v2",
+    "kw": "astrophysics",
+    "url": "https://hexagonmath.org/2611.00458v2",
+    "snippet": "hexagon: 2611.00458 v 2 math-ph — Mathematical Physics Axiomatic Foundations of Astrophysical Systems: Model-Independent Obstructions Between Equations of State, Observables, and Field Equations Contributed by Yuri Ximenes Lecca Continuing the axiomatic program for astrophysics initiated in previous works, we introduce"
+  },
+  {
+    "id": "2612.00029v2",
+    "kw": "Grover",
+    "url": "https://hexagonmath.org/2612.00029v2",
+    "snippet": "hexagon: 2612.00029 v 2 math.PR — Probability CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant Contributed by Floris Alderliefste We give an exact recursive law for the squared derivative of a Haar unitary characteristic polynomial at a fixed point of the unit circle, usin"
+  },
+  {
+    "id": "2611.01127v3",
+    "kw": "Grover",
+    "url": "https://hexagonmath.org/2611.01127v3",
+    "snippet": "hexagon: 2611.01127 v 3 quant-ph — Quantum Physics Formally Verified Asymptotic Optimality of Parallel Find-Any Search and Machine-Checked Benchmark Improvements in Lean 4 Contributed by Robert Kadlec We prove machine-checked finite- n n <span class=\"mord mathnormal"
+  },
+  {
+    "id": "2611.00575v1",
+    "kw": "amplitude+estimation",
+    "url": "https://hexagonmath.org/2611.00575v1",
+    "snippet": "hexagon: 2611.00575 v 1 quant-ph — Quantum Physics Hybrid Quantum Algorithms for Summary Statistics of Nonlinear PDEs with Random Initial Data Contributed by Soo-Jong Rey I develop a hybrid classical--quantum algorithm for summary statistics of nonlinear PDEs with Gaussian random initial data. Perturbative expansion an"
+  },
+  {
+    "id": "2612.00597v1",
+    "kw": "QROM",
+    "url": "https://hexagonmath.org/2612.00597v1",
+    "snippet": "hexagon: 2612.00597 v 1 quant-ph — Quantum Physics Explicit Quantum Collision-Finding Constants in the Standard Bitstring XOR-QROM: Universal Bounds Below 0.342, Deep Regime 2 Below 0.339, Sharp Query-Free Readout, Gram Obstructions, and Machine-Checked Lean 4 Verification Contributed by Robert Kadlec We establish expl"
+  },
+  {
+    "id": "2611.00985v1",
+    "kw": "Bayesian",
+    "url": "https://hexagonmath.org/2611.00985v1",
+    "snippet": "hexagon: 2611.00985 v 1 math.CT — Category Theory Bayesian Updating with Contextful Arrows Contributed by Kotaro Kamiya Many formulations of Bayesian updating with Markov categories are known, among them the dagger on probability spaces, Bayesian lenses and their dependent version, the recursion of the Bayes filter and"
+  },
+  {
+    "id": "2611.00711v1",
+    "kw": "Bayesian",
+    "url": "https://hexagonmath.org/2611.00711v1",
+    "snippet": "hexagon: 2611.00711 v 1 math-ph — Mathematical Physics A Finite-Regulator Variational–Stochastic Programme: Geometry, Gauge Fields, Matter, and the Arrow of Time Contributed by Shipei Hu We develop a finite-regulator variational–stochastic programme organized by four principles: structured admissible change; compatible"
+  },
+  {
+    "id": "2611.00133v1",
+    "kw": "Bayesian",
+    "url": "https://hexagonmath.org/2611.00133v1",
+    "snippet": "hexagon: 2611.00133 v 1 cs.CC — Computational Complexity The Price of Bayes-Optimal In-Context Learning Contributed by Xiaoyu Li In-context learning is often explained as implicit Bayesian inference: given labeled examples of a task drawn from a prior, the learner predicts like the posterior. We determine the computati"
+  },
+  {
+    "id": "2610.00522v1",
+    "kw": "Bayesian",
+    "url": "https://hexagonmath.org/2610.00522v1",
+    "snippet": "hexagon: 2610.00522 v 1 math.MP — Mathematical Physics Bayesian Weak Commutativity Does Not Guarantee Attainability of the Nagaoka–Hayashi Bound Contributed by Qihang Wang Bayesian weak commutativity has been suggested as the most likely condition for reaching the Nagaoka–Hayashi (NH) bound in multiparameter estimation"
+  },
+  {
+    "id": "2610.00001v1",
+    "kw": "Bayesian",
+    "url": "https://hexagonmath.org/2610.00001v1",
+    "snippet": "hexagon: 2610.00001 v 1 cs.LO — Logic in Computer Science A Lean Formalization of Myerson-Satterthwaite Impossibility for Continuous Bilateral Trade Contributed by Arthur, David Barros Hulak, Ruy J. G. B. de Queiroz We present a source-grounded account of a Lean 4 formalization of the Myerson-Satterthwaite impossibilit"
+  },
+  {
+    "id": "2611.01320v1",
+    "kw": "quantum+memory",
+    "url": "https://hexagonmath.org/2611.01320v1",
+    "snippet": "hexagon: 2611.01320 v 1 math.IT — Information Theory Classical and Quantum Memory for Conditional Future Generation Contributed by Zhongpai Gao A finite memory observes a hidden Markov source one symbol at a time and then generates its conditional future. We measure the Kullback--Leibler divergence between the laws of "
+  },
+  {
+    "id": "2611.01068v1",
+    "kw": "quantum+memory",
+    "url": "https://hexagonmath.org/2611.01068v1",
+    "snippet": "hexagon: 2611.01068 v 1 cs.CC — Computational Complexity The Complexity of Choosing Local Bases for Zero-Error Quantum Readout Contributed by Viktor Diakin A graph compactly specifies a quantum memory. Its edges carry parities of vertex bits. Some parities are recorded as exact classical flags, while each remaining pai"
+  },
+  {
+    "id": "2611.00136v2",
+    "kw": "Kepler",
+    "url": "https://hexagonmath.org/2611.00136v2",
+    "snippet": "hexagon: 2611.00136 v 2 math.DS — Dynamical Systems Normal Cone Is All You Need: Unsoftened Symplectic Integration Of The Newtonian N-Body Problem Across Collisions In Finite Steps Contributed by Jeremy Nusa In the classical formulation of the Newtonian N N <span c"
+  },
+  {
+    "id": "2610.00483v1",
+    "kw": "Kepler",
+    "url": "https://hexagonmath.org/2610.00483v1",
+    "snippet": "hexagon: 2610.00483 v 1 math.PR — Probability The Real-Rooting Time Of Heat-Evolved Random Polynomials Contributed by Bingo Baggins Let G n , t = exp ⁡ ( − t 2 n ∂ z 2 ) G n <an"
+  },
+  {
+    "id": "2611.01276v1",
+    "kw": "Markov",
+    "url": "https://hexagonmath.org/2611.01276v1",
+    "snippet": "hexagon: 2611.01276 v 1 math.ST — Statistics Theory Pedro&#39;s Dice: a quantum approach Quantum Data Statistics on graphs, spectral Readiness, and the exactly solvable 26-state cube Contributed by Pedro Caceres A die is usually reduced to six equiprobable outcomes, but a physical cube has 26 resting configurations (6 "
+  },
+  {
+    "id": "2611.01150v2",
+    "kw": "Markov",
+    "url": "https://hexagonmath.org/2611.01150v2",
+    "snippet": "hexagon: 2611.01150 v 2 math.CO — Combinatorics The Esperet–Hendrey–Lagoutte–Marseloo–Norin–Steiner (2025) flow reconfiguration problem: a positive answer (k = 40) Contributed by Dave Goel Given an oriented finite multigraph G G G</spa"
+  },
+  {
+    "id": "2611.00983v1",
+    "kw": "Markov",
+    "url": "https://hexagonmath.org/2611.00983v1",
+    "snippet": "hexagon: 2611.00983 v 1 math.PR — Probability Convergence of the one-particle quantum symmetric simple exclusion process to the KPZ equation Contributed by Guillaume Barraquand The quantum symmetric simple exclusion process (QSSEP) is a random quantum system describing fermions hopping on a one-dimensional lattice. The"
+  },
+  {
+    "id": "2611.00819v1",
+    "kw": "Markov",
+    "url": "https://hexagonmath.org/2611.00819v1",
+    "snippet": "hexagon: 2611.00819 v 1 math-ph — Mathematical Physics A Stochastic Molecular Mechanism for the Thermodynamic Arrow of Time: Least Action, Equilibrium, and Dissipative Variational Dynamics Contributed by Shipei Hu How macroscopic irreversibility emerges from time-reversible Hamiltonian dynamics remains one of the deepe"
+  },
+  {
+    "id": "2611.00661v1",
+    "kw": "Markov",
+    "url": "https://hexagonmath.org/2611.00661v1",
+    "snippet": "hexagon: 2611.00661 v 1 math.PR — Probability Observation cost of nonequilibrium in nonnormal networks: a matched exponent for an explicit four-state generator Contributed by Samuil Petkov We consider detection of nonequilibrium from passive, causally scheduled snapshots of a stationary continuous-time Markov chain, wi"
+  },
+  {
+    "id": "2611.00660v1",
+    "kw": "Markov",
+    "url": "https://hexagonmath.org/2611.00660v1",
+    "snippet": "hexagon: 2611.00660 v 1 math-ph — Mathematical Physics A four-state Markovian Mpemba effect in which every triplet test fails Contributed by Samuil Petkov Avitan, Factor and Gelbwaser-Klimovsky derived necessary conditions on the transition rates of a three-level system for the Markovian Mpemba effect, and proposed app"
+  },
+  {
+    "id": "2611.00658v1",
+    "kw": "Markov",
+    "url": "https://hexagonmath.org/2611.00658v1",
+    "snippet": "hexagon: 2611.00658 v 1 math.PR — Probability Complete positivity and equilibrium realizations of reversible observations Contributed by Samuil Petkov Complete positivity of mirrored observation matrices is necessary for equilibrium realization, but does not ensure compatible equilibrium dynamics. We study stationary f"
+  },
+  {
+    "id": "2611.00657v1",
+    "kw": "Markov",
+    "url": "https://hexagonmath.org/2611.00657v1",
+    "snippet": "hexagon: 2611.00657 v 1 math.PR — Probability Entropy Production under Hidden-State Reduction: Exact Safety and Non-Testability Contributed by Samuil Petkov Restricting hidden-state complexity can raise the least entropy production compatible with partial observations. We determine exactly when a two-hidden-state fit p"
+  },
+  {
+    "id": "2611.00371v2",
+    "kw": "Monte+Carlo",
+    "url": "https://hexagonmath.org/2611.00371v2",
+    "snippet": "hexagon: 2611.00371 v 2 quant-ph — Quantum Physics Certified lower bounds on the optimal-decoding threshold of the surface code Contributed by Tejasvi Singh Tomar Under independent bit flips, rigorous lower bounds on the surface-code threshold stayed below 0.04 0.04 </spa"
+  },
+  {
+    "id": "2610.00664v1",
+    "kw": "Monte+Carlo",
+    "url": "https://hexagonmath.org/2610.00664v1",
+    "snippet": "hexagon: 2610.00664 v 1 math.NA — Numerical Analysis Low-discrepancy quasi-uniform digital sequences in every dimension Contributed by Leonhard Gruenschloss A sequence of points in the unit cube is quasi-uniform if its first N N <span class=\"mord mathnormal\" style="
+  },
+  {
+    "id": "2612.00745v1",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00745v1",
+    "snippet": "hexagon: 2612.00745 v 1 math.FA — Functional Analysis Runde, Spronk, and Wiersma&#39;s (2026) connected-group and tensor-product problems for Fourier–Stieltjes algebras have negative answers Contributed by Dave Goel We prove that the Fourier-Stieltjes algebra B(G) = C*(G)* of a connected locally compact group G is oper"
+  },
+  {
+    "id": "2612.00700v1",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00700v1",
+    "snippet": "hexagon: 2612.00700 v 1 math.DS — Dynamical Systems Global Synchronization of Dense Kuramoto Networks at Connectivity 0.702: Breaking the 0.01 Gap Barrier with Pure-Kernel Lean 4 Verification Contributed by Ivan Besevic We prove that every finite simple graph G = (V, E) on n &gt;= 1 vertices with minimum degree delta(G"
+  },
+  {
+    "id": "2612.00680v2",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00680v2",
+    "snippet": "hexagon: 2612.00680 v 2 math.CA — Classical Analysis and ODEs Fuglede&#39;s conjecture in the cyclic group of order P 2 Q 2 R P^2Q^2R P <span"
+  },
+  {
+    "id": "2612.00652v3",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00652v3",
+    "snippet": "hexagon: 2612.00652 v 3 math.CA — Classical Analysis and ODEs The Kolountzakis–Lev (2021) level-zero uniform-density problem has a negative answer Contributed by Dave Goel We answer the level-zero uniform-density problem of Kolountzakis and Lev (2021) in the negative. Whereas every bounded-density translational tiling "
+  },
+  {
+    "id": "2612.00607v1",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00607v1",
+    "snippet": "hexagon: 2612.00607 v 1 math.CO — Combinatorics Continuous families of complex Hadamard matrices Contributed by Teo Banica We study the complex Hadamard matrices over C ( X ) C(X) <span cla"
+  },
+  {
+    "id": "2612.00603v2",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00603v2",
+    "snippet": "hexagon: 2612.00603 v 2 math-ph — Mathematical Physics Global equal-weight asymptotics of normalized Lorentzian 10j integrals Contributed by Atsuo Sadahiro We develop a candidate global asymptotic theorem for the anchored Lorentzian complete-graph integral on hyperbolic three-space with five vertices and ten normalized"
+  },
+  {
+    "id": "2612.00552v2",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00552v2",
+    "snippet": "hexagon: 2612.00552 v 2 math.DS — Dynamical Systems Global Synchronization of Dense Kuramoto Networks at Connectivity 0.707: Formally Verified Landscape Exclusion and Dynamical Proof Contributed by Ivan Besevic We prove that every finite simple graph G = ( V , E ) G = (V, E) <span class=\"kate"
+  },
+  {
+    "id": "2612.00561v1",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00561v1",
+    "snippet": "hexagon: 2612.00561 v 1 math.RT — Representation Theory Orthogonality of cuspidal Bessel translates Orthogonality of translates of cuspidal Bessel functions on G L 2 ( F q ) \\mathrm{GL}_2(\\mathbb F_q) <span class=\"katex-strut\" style=\"height:1."
+  },
+  {
+    "id": "2612.00499v1",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00499v1",
+    "snippet": "hexagon: 2612.00499 v 1 math.CO — Combinatorics Partial Hadamards and the Lin-Hyra near-quadratic regime Contributed by Teo Banica We study the asymptotic number of rectangular real Hadamard matrices, following Lin&#39;s near-quadratic counting theorem \\cite{lin}, released in the Hyra repository \\cite{hyra}. For matric"
+  },
+  {
+    "id": "2612.00494v1",
+    "kw": "Fourier",
+    "url": "https://hexagonmath.org/2612.00494v1",
+    "snippet": "hexagon: 2612.00494 v 1 math.MG — Metric Geometry A power-law improvement of the Tammes bound and coordination defects on curved surfaces Contributed by Qiwei Zhang Let d N d_N <span class=\"mord mathnor"
+  },
+  {
+    "id": "2612.00703v2",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2612.00703v2",
+    "snippet": "hexagon: 2612.00703 v 2 cs.AI — Artificial Intelligence THE THREE LAWS OF AI DEGENERATION: THE MATHEMATICS OF HIDDEN INSTABILITIES IN SELF-LEARNING ALGORITHMS Contributed by Pedro Caceres Algorithms are increasingly retrained on a world they have changed. We study such self-learning loops in Quantum Data Statistics (QD"
+  },
+  {
+    "id": "2612.00346v1",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2612.00346v1",
+    "snippet": "hexagon: 2612.00346 v 1 stat.TH — Statistics Theory Capture–Recapture in a Sampling-Kernel Framework Contributed by Christopher D. Long For closed-population capture–recapture experiments we characterize reciprocal-factorial recovery, derive the exact bias of Chapman&#39;s correction and classify signed transfers betwe"
+  },
+  {
+    "id": "2612.00349v1",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2612.00349v1",
+    "snippet": "hexagon: 2612.00349 v 1 stat.TH — Statistics Theory Certified Transfer and Generation in Partial-Population Inference Contributed by Christopher D. Long We characterize what signed, positive and dominated kernels preserve when sampling experiments change. We give measurable and weighted extensions of the finite transfe"
+  },
+  {
+    "id": "2612.00343v1",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2612.00343v1",
+    "snippet": "hexagon: 2612.00343 v 1 math.PR — Probability Extremes and Moments in Greedy Coupon Collection Contributed by Christopher D. Long A collector is offered a uniformly sampled batch of coupon types and keeps a least-collected type. In a single collection, the late arrivals at any fixed list of copy levels converge jointly"
+  },
+  {
+    "id": "2612.00277v1",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2612.00277v1",
+    "snippet": "hexagon: 2612.00277 v 1 math.CA — Classical Analysis and ODEs Almost everywhere divergence of interpolating polynomials of degree n + o ( n ) n+o(n) n + <spa"
+  },
+  {
+    "id": "2612.00229v1",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2612.00229v1",
+    "snippet": "hexagon: 2612.00229 v 1 math.MG — Metric Geometry Exact Additive VC_2-Dimension in R^3 and a Single-Exponential VC_n Bound for Convex Sets in R^{n+1} Contributed by Sai Smaran S B For an integer n &gt;= 1, a subset C of R^D has additive VC_n-dimension at most d if there exist no families of points x_1, ..., x_n : {0, ."
+  },
+  {
+    "id": "2612.00174v1",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2612.00174v1",
+    "snippet": "hexagon: 2612.00174 v 1 math.PR — Probability Nonuniform Coverage and the Terminal-Cloud Staircase Contributed by Christopher D. Long For independent Poisson read counts with a common recovery threshold, we minimize the expected number of unrecovered types under a fixed total read intensity. At threshold one, full unif"
+  },
+  {
+    "id": "2612.00052v4",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2612.00052v4",
+    "snippet": "hexagon: 2612.00052 v 4 math.PR — Probability Poisson–Dirichlet Universality for Luce Permutations with No Limiting Rate Mass at Zero Contributed by Christopher D. Long A Luce permutation ranks independent exponential clocks with prescribed positive rates. Normalize the rates by their maximum. If their empirical distri"
+  },
+  {
+    "id": "2611.01287v1",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2611.01287v1",
+    "snippet": "hexagon: 2611.01287 v 1 quant-ph — Quantum Physics Subexponential-Time Classical Sampling of Quantum Circuits from Not ETH Contributed by Alexandru Gheorghiu, Aparna Gupte The recent subexponential-time algorithm for counting satisfying assignments of a 3 3 <span c"
+  },
+  {
+    "id": "2611.01136v1",
+    "kw": "sampling",
+    "url": "https://hexagonmath.org/2611.01136v1",
+    "snippet": "hexagon: 2611.01136 v 1 math.NT — Number Theory The Caceres divisor cross-energy: zeros on the critical line, an arithmetic Fourier quasicrystal and a quantum graph of the primes Contributed by Pedro Caceres Cut the Dirichlet series of the Riemann zeta function by the divisors of an integer m m <span class=\"katex-strut"
+  },
+  {
+    "id": "2612.00765v1",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00765v1",
+    "snippet": "hexagon: 2612.00765 v 1 math.CO — Combinatorics Capacity of the bands of line counts of point sets with a long line Contributed by Mark Kim We study the possible numbers of lines determined by a finite set of real points with a distinguished line containing exactly m m </"
+  },
+  {
+    "id": "2612.00749v1",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00749v1",
+    "snippet": "hexagon: 2612.00749 v 1 math.NA — Numerical Analysis Dataset-Free Zero-Padding Orthogonal Spherical Quantization for Non-Power-of-Two Vector Databases via Paley Type-II Transforms Contributed by Igor Zhuk Standard neural text and multimodal encoders output embeddings at non-power-of-two dimensions ( D ∈ { 768 , 1536 , "
+  },
+  {
+    "id": "2612.00739v1",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00739v1",
+    "snippet": "hexagon: 2612.00739 v 1 cs.DS — Data Structures and Algorithms Extending Ciura&#39;s Shellsort Gaps: Best-Found Average-Case Sequences for Arrays of up to 10 9 10^9 1 0 <span"
+  },
+  {
+    "id": "2612.00732v1",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00732v1",
+    "snippet": "hexagon: 2612.00732 v 1 math.CO — Combinatorics No Rectangle Is Tiled by Five Congruent Copies of a Non-Rectangular Polyomino Contributed by Tyler B. Hughes A polyomino is a finite edge-connected set of unit cells of the square grid, and its order is the least number of congruent copies of it that tile a rectangle. Ste"
+  },
+  {
+    "id": "2612.00717v2",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00717v2",
+    "snippet": "hexagon: 2612.00717 v 2 math.CO — Combinatorics Exclusions for Ding&#39;s (1993) Clutter Conjecture: Common-Apex (Ranks 3–8) and Infinite Lehman-Minor Families Contributed by Dave Goel A clutter is a finite family of pairwise incomparable subsets of a ground set. For an integer r ≥ 1 r \\ge 1 <span class=\"k"
+  },
+  {
+    "id": "2612.00675v1",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00675v1",
+    "snippet": "hexagon: 2612.00675 v 1 math.NT — Number Theory Enumerating integers whose sum of divisors is a square Contributed by Mark Kim We study the problem of listing every integer n ≤ X n\\le X n <"
+  },
+  {
+    "id": "2612.00672v1",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00672v1",
+    "snippet": "hexagon: 2612.00672 v 1 math.CO — Combinatorics Corrections and improved lower bounds for the inducibility of 6-vertex graphs Contributed by Bo Zhang Bodnár, Gao, León, Liu, Pikhurko and Sun recently determined the inducibility of half of the 6 6 <span class=\"mord\""
+  },
+  {
+    "id": "2612.00637v1",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00637v1",
+    "snippet": "hexagon: 2612.00637 v 1 math.NT — Number Theory A proof of the Beal conjecture under Baker’s explicit abc inequality Contributed by Piotr T. Różański Beal&#39;s conjecture asserts that gcd ⁡ ( A , B , C ) &gt; 1 \\gcd(A,B,C)&gt;1 <span class=\"ka"
+  },
+  {
+    "id": "2612.00609v1",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00609v1",
+    "snippet": "hexagon: 2612.00609 v 1 cs.DS — Data Structures and Algorithms Worst-Case-Optimal Shellsort Gap Sequences for up to 47 Elements, and Best-Found Sequences for up to 512 Contributed by Michael Dokken We study the gap sequences that minimize the worst-case number of comparisons of Shellsort on N N <span class=\"katex-strut"
+  },
+  {
+    "id": "2612.00605v2",
+    "kw": "search",
+    "url": "https://hexagonmath.org/2612.00605v2",
+    "snippet": "hexagon: 2612.00605 v 2 math.NT — Number Theory Beal’s conjecture follows from Baker’s explicit abc conjecture Contributed by Akram Younso We give a computer-assisted implication from Baker’s explicit abc conjecture to Beal’s conjecture, using the cited generalized Fermat preprints and their stated finite computations."
+  },
+  {
+    "id": "2612.00733v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2612.00733v1",
+    "snippet": "hexagon: 2612.00733 v 1 math.PR — Probability Constructive Realization of Spectrally Positive Lévy Processes via Countable-Shell Poisson Point Processes and Dyadic Martingale Approximation Contributed by Paul Pajo Continuous-state branching processes (CSBPs) are governed analytically by their branching mechanism ψ \\psi"
+  },
+  {
+    "id": "2612.00580v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2612.00580v1",
+    "snippet": "hexagon: 2612.00580 v 1 math.PR — Probability From Chemical Heredity to Genetic Templates Contributed by Michael Mislan A chemical compartment can hold many stable compositions and still fail to pass any one of them to its offspring. We study this gap in a reversible stochastic reaction network with k binary slots, a m"
+  },
+  {
+    "id": "2612.00116v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2612.00116v1",
+    "snippet": "hexagon: 2612.00116 v 1 math.CO — Combinatorics Gyires&#39;s Permanent Ratio Conjecture (Minc Conjecture 20): Complete Exact Resolution at Order Four and Quantitative All- n n n Theorems Contributed by Jon McBee <span class=\"math-te"
+  },
+  {
+    "id": "2611.01374v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2611.01374v1",
+    "snippet": "hexagon: 2611.01374 v 1 math.CO — Combinatorics The Permanent Minimum for Zero-Diagonal Doubly Stochastic Matrices Contributed by Yair Lavi We prove that, for every integer n ≥ 2 n\\ge2 n <s"
+  },
+  {
+    "id": "2612.00067v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2612.00067v1",
+    "snippet": "hexagon: 2612.00067 v 1 math.PR — Probability Functional Erdős–Turán and Total-Cycle Laws for Comparable-Rate Luce Permutations Contributed by Christopher D. Long For Luce permutations with arbitrary comparable positive rate arrays, we prove joint functional convergence of the logarithmic-scale cycle-count process and "
+  },
+  {
+    "id": "2612.00065v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2612.00065v1",
+    "snippet": "hexagon: 2612.00065 v 1 math.PR — Probability Residual-Mass Transform Order for LRU Caching and the Coupon Collector Contributed by Christopher D. Long For a positive popularity vector, let the cached mass be the total weight of a size-biased prefix, equivalently a stationary LRU cache, and let the residual mass be its"
+  },
+  {
+    "id": "2612.00064v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2612.00064v1",
+    "snippet": "hexagon: 2612.00064 v 1 math.PR — Probability Radial Extremality for LRU Caching and the Fill–Holst Conjecture Contributed by Christopher D. Long For the independent reference model with positive popularity weights, we prove that uniform popularity uniquely minimizes the exact stationary LRU hit rate for every nonempty"
+  },
+  {
+    "id": "2612.00046v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2612.00046v1",
+    "snippet": "hexagon: 2612.00046 v 1 math.QA — Quantum Algebra Factorization of easy Gram determinants Contributed by Teo Banica We give an explicit factor of the Gram determinant for each partition in the 10 original easy quantum groups. For orthogonal pairings the factor comes from a Young tableau, and for free groups it comes fr"
+  },
+  {
+    "id": "2611.01465v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2611.01465v1",
+    "snippet": "hexagon: 2611.01465 v 1 math.CO — Combinatorics The planar Gates of Hell problem: an optimal-order discrepancy bound for arbitrary probability measures Contributed by Balázs Maga We give a recursive construction which, for every doubly stochastic n × n n\\times n <span class=\"katex-strut\" style=\"height:0.66"
+  },
+  {
+    "id": "2611.01406v1",
+    "kw": "stochastic",
+    "url": "https://hexagonmath.org/2611.01406v1",
+    "snippet": "hexagon: 2611.01406 v 1 math.CO — Combinatorics Cocyclic Hadamard matrices in bistochastic form Contributed by Teo Banica A complex Hadamard matrix H ∈ M N ( T ) H\\in M_N(\\mathbb T) <span class=\"katex"
+  },
+  {
+    "id": "2612.00588v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2612.00588v1",
+    "snippet": "hexagon: 2612.00588 v 1 math.DS — Dynamical Systems The Manipulation Paradox: Evolutionary Origins, Escalation and Collapse of Autonomous Cognition Contributed by Viktor Diakin Motivated by B. F. Porshnev’s account of suggestion, countersuggestion and counter-countersuggestion, we investigate when costly autonomous ver"
+  },
+  {
+    "id": "2612.00493v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2612.00493v1",
+    "snippet": "hexagon: 2612.00493 v 1 math.CO — Combinatorics Circulant Hadamard matrices, old and new Contributed by Teo Banica This is a survey of the circulant Hadamard matrices, real, Butson and complex, with full proofs. The eigenvalues of such a matrix are given by a Fourier transform, and have constant modulus, and this bring"
+  },
+  {
+    "id": "2612.00243v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2612.00243v1",
+    "snippet": "hexagon: 2612.00243 v 1 math.MP — Mathematical Physics The music of primes in black-hole curvature Contributed by Kimet Jusufi Can the spectrum of the Riemann zeta function be written into the curvature of an arithmetic black-hole model and read back as prime numbers? We address this question within an effective entrop"
+  },
+  {
+    "id": "2612.00112v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2612.00112v1",
+    "snippet": "hexagon: 2612.00112 v 1 math.MG — Metric Geometry When can one observer hear everyone? Causal Helly numbers, and a vacuum universe where they never settle Contributed by John Tripodo Place finitely many events on a spacelike slice of a spacetime. When is there a single event that lies in the causal future of all of the"
+  },
+  {
+    "id": "2611.01032v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2611.01032v1",
+    "snippet": "hexagon: 2611.01032 v 1 math.MP — Mathematical Physics Time is the order in which the universe makes its decisions Contributed by Aiden Smith Suppose that definite outcomes are decisions taken by a hidden layer at the moment which-branch information leaks irreversibly, all in one global order, and that this order is wh"
+  },
+  {
+    "id": "2611.01233v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2611.01233v1",
+    "snippet": "hexagon: 2611.01233 v 1 math.PR — Probability Stable Type Proportions under Partial Information in Branching Trees Contributed by Viktor Diakin We study the type proportions of finite ancestor-closed sets obtained by sequential exploration of multitype branching trees. When a vertex enters the frontier, the explorer se"
+  },
+  {
+    "id": "2611.01124v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2611.01124v1",
+    "snippet": "hexagon: 2611.01124 v 1 math.LO — Logic Working Backwards from the Formal Proof of the Riemann Hypothesis: Mathematical Discovery by Navigating Evolving Relational Topologies Contributed by Andy E Williams The AI-assisted formal proof of the Riemann hypothesis released in 2026 raises fundamental questions about the fut"
+  },
+  {
+    "id": "2611.01010v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2611.01010v1",
+    "snippet": "hexagon: 2611.01010 v 1 math.NT — Number Theory The constant term in Cramer&#39;s mean-square theorem for the primes. Second-order asymptotics and limiting fluctuations of the prime energy Contributed by Pedro Caceres Let I ( X ) = ∫ 1 X ( ψ ( x ) − x <mo"
+  },
+  {
+    "id": "2611.00662v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2611.00662v1",
+    "snippet": "hexagon: 2611.00662 v 1 math.PR — Probability Spectral outliers of self-coupled covariance matrices with exact zero weights Contributed by Samuil Petkov We study the right spectral outliers of M d = n − 1 A d D A d T M_d=n^{-1}A_dDA_d^{\\mathsf T}"
+  },
+  {
+    "id": "2611.00659v1",
+    "kw": "signal",
+    "url": "https://hexagonmath.org/2611.00659v1",
+    "snippet": "hexagon: 2611.00659 v 1 math.ST — Statistics Theory The exact FDR–FNR frontier and a separable gap under one-factor Gaussian dependence Contributed by Samuil Petkov We determine the exact asymptotic trade-off between the false discovery rate and the false non-discovery rate in a two-group Gaussian model generated by on"
+  },
+  {
+    "id": "2612.00756v1",
+    "kw": "spectral",
+    "url": "https://hexagonmath.org/2612.00756v1",
+    "snippet": "hexagon: 2612.00756 v 1 math.CO — Combinatorics Counterexamples to the spectral Chvátal conjecture H Contributed by David LaPierre Ellis, Filmus and Friedgut’s Conjecture H asserts that the optimized weighted Hoffman bound is tight for the disjointness graph of every hereditary set family. We refute it with an explicit"
+  },
+  {
+    "id": "2612.00737v1",
+    "kw": "spectral",
+    "url": "https://hexagonmath.org/2612.00737v1",
+    "snippet": "hexagon: 2612.00737 v 1 math.RA — Rings and Algebras Sharp spectral-spread bounds for changes in Ritz values Contributed by Yiheng Fang When a trial subspace approximates an invariant subspace associated with interior eigenvalues, its Ritz values can move in both directions. We give a sharp bound on the sum of any pres"
+  },
+  {
+    "id": "2612.00317v1",
+    "kw": "spectral",
+    "url": "https://hexagonmath.org/2612.00317v1",
+    "snippet": "hexagon: 2612.00317 v 1 math.AG — Algebraic Geometry Uniform operator formulas for bases of extended Catalan and Shi arrangements Contributed by Daisuke Suyama Let Φ \\Phi Φ be a reduced irreducible"
+  },
+  {
+    "id": "2612.00693v2",
+    "kw": "spectral",
+    "url": "https://hexagonmath.org/2612.00693v2",
+    "snippet": "hexagon: 2612.00693 v 2 math.OA — Operator Algebras Connes fusion and genus-zero sewing in the SU(2)₁₀–E₆ boundary model Contributed by Zhenyu Sun For the conformal embedding V = L s l 2 ( 10 , 0 ) ⊂ L s<"
+  },
+  {
+    "id": "2612.00686v1",
+    "kw": "spectral",
+    "url": "https://hexagonmath.org/2612.00686v1",
+    "snippet": "hexagon: 2612.00686 v 1 math.NT — Number Theory Exact Endpoint Bounds and Uniform Growing-Order Additive Energy for the Binary Goldbach Exceptional Set Contributed by Yafu Wang Let E ( X ) E(X) </"
+  },
+  {
+    "id": "2612.00678v1",
+    "kw": "spectral",
+    "url": "https://hexagonmath.org/2612.00678v1",
+    "snippet": "hexagon: 2612.00678 v 1 math.MP — Mathematical Physics Nonlinear orbital stability at a degenerate spectral threshold in a coupled Klein–Gordon system Contributed by Atsuo Sadahiro We study a pure rotating relative equilibrium of a two-component complex Klein--Gordon system with the phase-sensitive potential Re ⁡ ( a z"
+  },
+  {
+    "id": "2612.00668v1",
+    "kw": "spectral",
+    "url": "https://hexagonmath.org/2612.00668v1",
+    "snippet": "hexagon: 2612.00668 v 1 math.PR — Probability Finite-size asymptotics and spectral geometry of random matching Contributed by Michael Goldman, Francesco Grotto, Dario Trevisan We study how the geometry of a closed Riemannian manifold enters the expected cost of random matching beyond the leading order. The leading term"
+  },
+  {
+    "id": "2612.00719v1",
+    "kw": "orbit",
+    "url": "https://hexagonmath.org/2612.00719v1",
+    "snippet": "hexagon: 2612.00719 v 1 math.CO — Combinatorics The Alon-Tarsi conjecture at orders 2p Contributed by Nils Juenemann Let D n = [ ∏ i , j = 1 n x i j ] det ⁡ ( X ) <"
+  },
+  {
+    "id": "2612.00711v2",
+    "kw": "orbit",
+    "url": "https://hexagonmath.org/2612.00711v2",
+    "snippet": "hexagon: 2612.00711 v 2 math.MP — Mathematical Physics The Space of Grain Boundaries as a Stiefel Manifold: Symmetry Strata, Fundamental Zones and Forced Critical Points Contributed by Ian Chesser A flat grain boundary between two crystals of the same material is specified macroscopically by five parameters: three for "
+  },
+  {
+    "id": "2612.00613v1",
+    "kw": "orbit",
+    "url": "https://hexagonmath.org/2612.00613v1",
+    "snippet": "hexagon: 2612.00613 v 1 math-ph — Mathematical Physics Shape-Controlled Gravitational Propulsion: Hopf Holonomy, J 2 J_2 J <sp"
+  },
+  {
+    "id": "2612.00701v1",
+    "kw": "orbit",
+    "url": "https://hexagonmath.org/2612.00701v1",
+    "snippet": "hexagon: 2612.00701 v 1 math.DS — Dynamical Systems Certified Explicit Limit Cycles and Algebraic Obstructions for Smale&#39;s 13th Problem Contributed by Ivan Besevic We exhibit four explicit exact dyadic-rational classical polynomial Lienard systems (x&#39;&#39; + f(x)x&#39; + x = 0, equivalently x&#39; = y - F(x), y"
+  },
+  {
+    "id": "2612.00696v1",
+    "kw": "orbit",
+    "url": "https://hexagonmath.org/2612.00696v1",
+    "snippet": "hexagon: 2612.00696 v 1 math.DS — Dynamical Systems Disproof of Boulanger&#39;s Modulo-Two Orbit Conjecture for the Heptagonal Hecke Group Contributed by Jon McBee Let \\lambda := 2\\cos(\\pi/7), let O := \\mathbb{Z}[\\lambda] be the ring of integers of the cubic trace field K := \\mathbb{Q}(\\lambda), and let G_7 = \\langle S"
+  },
+  {
+    "id": "2612.00665v1",
+    "kw": "orbit",
+    "url": "https://hexagonmath.org/2612.00665v1",
+    "snippet": "hexagon: 2612.00665 v 1 math.DS — Dynamical Systems Bergweiler and Rempe&#39;s (2025) Borel Complexity Problem for Escaping Sets Has a Negative Answer Contributed by Dave Goel For a transcendental entire function f : C → C, the escaping set I(f) = {z in C : f^n(z) → infinity} is an F_{sigma delta} (Pi^0_3) set by defin"
+  },
+  {
+    "id": "2612.00628v2",
+    "kw": "orbit",
+    "url": "https://hexagonmath.org/2612.00628v2",
+    "snippet": "hexagon: 2612.00628 v 2 math.GR — Group Theory Moretó&#39;s (2021) conjecture on character-table zeros: Part I proven, Part II disproven Contributed by Dave Goel For a finite group G G G , let <span class=\"ka"
+  },
+  {
+    "id": "2612.00599v2",
+    "kw": "orbit",
+    "url": "https://hexagonmath.org/2612.00599v2",
+    "snippet": "hexagon: 2612.00599 v 2 cs.LO — Logic in Computer Science Mechanized Padé Linear-Form Bounds and Verified 2-Adic Certificates for Collatz m-Cycles (m &lt;= 100) in Lean 4 Contributed by Hamed Sadeghi, Evelyn Ma, Rama Kumar Pasumarthi Let C ( x ) = ( 3 x + 1 ) / 2 <annotation encoding=\""
+  },
+  {
+    "id": "2612.00758v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00758v1",
+    "snippet": "hexagon: 2612.00758 v 1 math.CO — Combinatorics A lower bound beyond the single-coordinate ceiling for the union-closed sets conjecture Contributed by Huaiyu Chen, Yaowen Zhang We prove that every union-closed family of at least two finite sets has an element contained in at least 0.38318 0.38318 <span class=\"katex-str"
+  },
+  {
+    "id": "2612.00736v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00736v1",
+    "snippet": "hexagon: 2612.00736 v 1 math.HO — History and Overview Music in Numbers: The Complete Mathematical and Scientific Biography of Srinivasa Ramanujan (1887–1920), Edition 2 Contributed by Ashton Wilson We present the reconciled Edition 2 of Music in Numbers: The Complete Mathematical and Scientific Biography of Srinivasa "
+  },
+  {
+    "id": "2612.00688v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00688v1",
+    "snippet": "hexagon: 2612.00688 v 1 math.CO — Combinatorics Monotone Sections and an Entropy Formula for 2-Comparable Triples Contributed by Shuma Sato Let G ( n ) G(n) G<"
+  },
+  {
+    "id": "2612.00582v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00582v1",
+    "snippet": "hexagon: 2612.00582 v 1 math.NT — Number Theory Bounded Step Walks on Quadratic Number Fields Contributed by Romain Popescu Let K be a quadratic number field and fix a real number D. In the full Minkowski embedding of its ring of integers, join two distinct irreducible elements when their distance is at most D. We prov"
+  },
+  {
+    "id": "2612.00567v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00567v1",
+    "snippet": "hexagon: 2612.00567 v 1 math.PR — Probability Strict convexity of planar first-passage shapes for absolutely continuous laws Contributed by Joseph Shunia We extend the strict-convexity argument for planar first-passage percolation with exponential weights to every absolutely continuous nonnegative edge-weight law with "
+  },
+  {
+    "id": "2612.00490v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00490v1",
+    "snippet": "hexagon: 2612.00490 v 1 quant-ph — Quantum Physics Entanglement cost of every two-qubit state Contributed by Dehao Lin We establish strong superadditivity of entanglement of formation for arbitrary finite-dimensional mixed states with a distinguished two-qubit subsystem. Consequently, entanglement of formation is addit"
+  },
+  {
+    "id": "2612.00419v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00419v1",
+    "snippet": "hexagon: 2612.00419 v 1 math-ph — Mathematical Physics Minimum-cut bridges and unavoidable cycles in holographic graph entropies Contributed by Dehao Lin We characterize when a bipartition of boundary colors admits a graph realization in which a single bridge attains the separating minimum cut. The criterion is a two-b"
+  },
+  {
+    "id": "2612.00374v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00374v1",
+    "snippet": "hexagon: 2612.00374 v 1 math.CO — Combinatorics A strict 38.50905% frequency bound for union-closed families Contributed by Asaka Astronage Every finite union-closed family of finite sets containing a nonempty member has an element in strictly more than 770181 / 2000000 = 0.3850905 770181/2000000=0.3850905 <span class="
+  },
+  {
+    "id": "2612.00342v1",
+    "kw": "entropy",
+    "url": "https://hexagonmath.org/2612.00342v1",
+    "snippet": "hexagon: 2612.00342 v 1 math.PR — Probability Fixed-sample zero-free bounds for bounded-batch discovery Contributed by Christopher D. Long For discovery after exactly n n n independent random batches, we pro"
+  }
+]

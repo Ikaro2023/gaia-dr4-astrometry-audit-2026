@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "run_utc": "2026-12-07T20:15:58Z",
+    "method_id": "gaia_dr4_aenfree_eccentric_epoch_search_v3",
+    "locked_envelope": {
+      "table": "gaiadr4.all_source_astrometry (non-NULL unified)",
+      "G": [
+        8.5,
+        16.0
+      ],
+      "ruwe_asa_lt": 1.2,
+      "ipd_ha_asa_lt": 0.15,
+      "ipd_mp_asa_le": 2,
+      "k_sys": 1.33,
+      "thr_dbic_ecc": 16.0,
+      "P_scope": [
+        10.0,
+        400.0
+      ]
+    },
+    "blacklist_size": 1315,
+    "n_shards_disjoint": 24,
+    "n_archived_transits": 38473
+  },
+  "clause_V1_inflated_calib": {
+    "mid_8p5_11": {
+      "N": 202,
+      "n_pix": 12,
+      "g_min": 8.518535,
+      "g_max": 10.998392,
+      "std_z_oe": 0.9124689861788855,
+      "std_z_tb": 0.7858169273469939,
+      "std_z_sd": 0.9008683744749484,
+      "PASS_0p60_1p25": true
+    },
+    "clean_11_16": {
+      "N": 216,
+      "n_pix": 12,
+      "g_min": 11.639297,
+      "g_max": 15.983558,
+      "std_z_oe": 0.7632367306117684,
+      "std_z_tb": 0.6782987958090458,
+      "std_z_sd": 0.8308738996152645,
+      "PASS_0p60_1p25": true
+    },
+    "PASS_ALL_STRATA": true
+  },
+  "clause_V2_prospective_candidate_trigger_rate": {
+    "N_total": 418,
+    "n_base_pixels": 12,
+    "g_range": [
+      8.518535,
+      15.983558
+    ],
+    "all_period_k": 1,
+    "all_period_rate": 0.0023923444976076554,
+    "all_period_w95": [
+      0.00042243365178827597,
+      0.013425051690727836
+    ],
+    "in_scope_k": 1,
+    "in_scope_rate": 0.0023923444976076554,
+    "in_scope_w95": [
+      0.00042243365178827597,
+      0.013425051690727836
+    ],
+    "by_stratum": {
+      "mid_8p5_11": {
+        "N": 202,
+        "n_pix": 12,
+        "all_p_k": 1,
+        "all_p_rate": 0.0049504950495049506,
+        "all_p_w95": [
+          0.0008744216018167997,
+          0.027503941427240094
+        ],
+        "in_scope_k": 1,
+        "in_scope_rate": 0.0049504950495049506,
+        "in_scope_w95": [
+          0.0008744216018167997,
+          0.027503941427240094
+        ],
+        "PASS_stratum_u95_le5p0": true
+      },
+      "clean_11_16": {
+        "N": 216,
+        "n_pix": 12,
+        "all_p_k": 0,
+        "all_p_rate": 0.0,
+        "all_p_w95": [
+          1.734723475976807e-18,
+          0.017473698978937753
+        ],
+        "in_scope_k": 0,
+        "in_scope_rate": 0.0,
+        "in_scope_w95": [
+          1.734723475976807e-18,
+          0.017473698978937753
+        ],
+        "PASS_stratum_u95_le5p0": true
+      }
+    },
+    "triggered_candidates": [
+      {
+        "source_id": 5941365600765264128,
+        "stratum": "mid_8p5_11",
+        "g_mag": 10.134561,
+        "ruwe_asa": 1.0456338,
+        "ipd_ha_asa": 0.1382353,
+        "ipd_mp_asa": 0,
+        "n_tr": 84,
+        "dbic_circ": 124.62794424268819,
+        "dbic_ecc": 132.6163052323547,
+        "P_ecc_best": 360.0,
+        "e_ecc_best": 0.25
+      }
+    ],
+    "PASS_pooled_and_per_stratum": true
+  },
+  "clause_V3_matched_nulls_distinct_hosts": {
+    "N": 300,
+    "n_distinct_hosts": 300,
+    "k_det": 4,
+    "fpr": 0.013333333333333334,
+    "wilson95": [
+      0.00519697103877912,
+      0.03377547155109877
+    ],
+    "q99_dbic_ecc": 16.115841126157,
+    "PASS": true
+  },
+  "clause_V4_in_envelope_empirical_injections": {
+    "emp_inj_mid_8p5_11": {
+      "N_all": 150,
+      "n_distinct_hosts": 150,
+      "N_snr_ge2p5": 86,
+      "k_det": 83,
+      "power_snr_ge2p5": 0.9651162790697675,
+      "wilson95_power": [
+        0.9023914677091616,
+        0.9880661779954354
+      ],
+      "p_rec_5pct_exact": 0.927710843373494,
+      "p_rec_5pct_or_alias": 0.927710843373494,
+      "PASS_stratum": true
+    },
+    "emp_inj_clean_11_16": {
+      "N_all": 150,
+      "n_distinct_hosts": 150,
+      "N_snr_ge2p5": 81,
+      "k_det": 80,
+      "power_snr_ge2p5": 0.9876543209876543,
+      "wilson95_power": [
+        0.9333313616591215,
+        0.9978173437239355
+      ],
+      "p_rec_5pct_exact": 0.9,
+      "p_rec_5pct_or_alias": 0.9125,
+      "PASS_stratum": true
+    },
+    "POOLED_IN_ENVELOPE_300": {
+      "n_distinct_hosts": 300,
+      "N_snr_ge2p5": 167,
+      "k_det": 163,
+      "power": 0.9760479041916168,
+      "wilson95_power": [
+        0.9400405643005086,
+        0.9906469610464496
+      ],
+      "p_rec_5pct_exact": 0.9141104294478528,
+      "PASS_ALL": true
+    }
+  },
+  "clause_V5_in_envelope_real_known_nss_orbits": {
+    "all_known_N": 66,
+    "all_known_det": 66,
+    "ipd_clean_asa_N": 41,
+    "ipd_clean_asa_det": 41,
+    "ipd_clean_asa_recall": 1.0,
+    "ipd_clean_asa_wilson95": [
+      0.9143327482942626,
+      1.0
+    ],
+    "ipd_clean_asa_p_rec_5pct_exact": 0.9512195121951219,
+    "ipd_clean_and_ruwe_lt1p2_N": 5,
+    "ipd_clean_and_ruwe_lt1p2_det": 5,
+    "PASS_in_envelope_nss": true
+  },
+  "ALL_5_CLAUSES_PASS": true
+}

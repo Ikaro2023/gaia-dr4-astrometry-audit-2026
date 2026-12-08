@@ -1,0 +1,3 @@
+arXiv API Terms of Use checked: https://info.arxiv.org/help/api/index.html
+Timestamp: 2026-12-08T06:43:00+01:00
+Note: User will be reminded to check arXiv API terms and individual paper licenses for any restrictions.

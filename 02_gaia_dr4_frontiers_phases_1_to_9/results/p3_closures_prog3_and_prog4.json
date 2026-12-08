@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "run_utc": "2026-12-07T16:22:36Z"
+  },
+  "closure_P3_brightness_matched_miras": {
+    "n_miras": 18,
+    "mira_med_g": 6.87521835,
+    "mira_med_sig_al_achrom": 0.605101761743607,
+    "n_bright_ctrl": 68,
+    "bright_ctrl_med_g": 7.9515004000000005,
+    "bright_ctrl_med_chi2_dof": 1.2311470839566392,
+    "bright_ctrl_med_sig_al_excess": 0.03270620880890443,
+    "mw_p_vs_bright_ctrl": 7.194821130863167e-11,
+    "n_bright_red_ctrl": 32,
+    "bright_red_ctrl_med_sig_al_excess": 0.036585650637889724,
+    "mw_p_vs_bright_red_ctrl": 5.7923698382318316e-09,
+    "matched_1to1_n": 18,
+    "matched_med_abs_dG": 0.17771585000000023,
+    "matched_mira_med": 0.605101761743607,
+    "matched_ctrl_med": 0.047796689708094385,
+    "matched_ratio": 12.659909408770892,
+    "wilcoxon_p_matched": 3.814697265625e-06
+  },
+  "closure_P4_1_full_catalog_g21_isolation": {
+    "wide_audited_n": 183,
+    "wide_comov3_n": 3,
+    "wide_close3as_n": 20,
+    "ctrl_audited_n": 183,
+    "ctrl_comov3_n": 1,
+    "ctrl_close3as_n": 14,
+    "fisher_p_wide_gt_ctrl_comov3": 0.3114683572965018,
+    "ratio_before_g21_clean": {
+      "n_w": 183,
+      "n_c": 963,
+      "ratio": 1.1880430571053509,
+      "se": 0.07735006223204217,
+      "ci95": [
+        1.051246275643859,
+        1.3412821651356843
+      ]
+    },
+    "ratio_after_g21_clean": {
+      "n_w": 162,
+      "n_c": 963,
+      "ratio": 1.1762886175692708,
+      "se": 0.07245608530760729,
+      "ci95": [
+        1.03344601005892,
+        1.3078648464505205
+      ]
+    }
+  },
+  "closure_P4_2_forward_selection_phys_triple_likelihood": {
+    "n_g21_cleaned": 1532,
+    "obs_phys_with_ms_prior_0p05": {
+      "dlnL": 0.38926463568081715,
+      "newton": {
+        "ft_phys": 0.06685295440350583,
+        "fc": 0.004388685670208111,
+        "ms": 0.8811193530840582
+      },
+      "qumond": {
+        "ft_phys": 0.12478911499811393,
+        "fc": 0.0001423969493507336,
+        "ms": 0.8511951488662459
+      }
+    },
+    "obs_phys_free_ms": {
+      "dlnL": 2.315069841531809,
+      "newton": {
+        "ft_phys": 0.08186357278371564,
+        "fc": 0.005240188709231333,
+        "ms": 0.8811193508275883
+      },
+      "qumond": {
+        "ft_phys": 0.121059773513288,
+        "fc": 2.1421788582157407e-07,
+        "ms": 0.8479011618533377
+      }
+    },
+    "mocks_150_newton_forward_eb21": {
+      "med": -5.70596809055715,
+      "q025": -11.855153315266072,
+      "q975": 0.9928460035442566
+    },
+    "mocks_150_qumond_forward_eb21": {
+      "med": 3.979746517614636,
+      "q025": -2.796910454491703,
+      "q975": 10.358635603641439
+    },
+    "p_given_newton_phys_forward": 0.059602649006622516,
+    "p_given_qumond_phys_forward": 0.17880794701986755,
+    "power_a05": 0.84
+  }
+}

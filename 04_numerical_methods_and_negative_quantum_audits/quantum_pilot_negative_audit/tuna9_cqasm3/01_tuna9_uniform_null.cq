@@ -1,0 +1,8 @@
+version 3.0
+// Uniform null (0 iter, baseline 1/8=12.5%)
+qubit[9] q
+bit[9] b
+H q[1]
+H q[4]
+H q[6]
+b = measure q

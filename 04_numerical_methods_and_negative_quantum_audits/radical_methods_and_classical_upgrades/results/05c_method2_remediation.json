@@ -1,0 +1,48 @@
+{
+  "Bc_exact_brentq_MG": 683.926,
+  "Bc_coarse_linear_MG": 692.8,
+  "max_pre_sym_herm_err_observed": 4.1661118999059e-14,
+  "exact_S2_spin_certifications": {
+    "B=0.00MG": {
+      "E_Sz0_Ha": -3.56448518,
+      "S2_Sz0": 0.0,
+      "E_Sz_m1_Ha": -3.41730913,
+      "S2_Sz_m1": 2.0,
+      "pre_sym_herm_err": 4.1661118999059e-14
+    },
+    "B=100.00MG": {
+      "E_Sz0_Ha": -3.566442,
+      "S2_Sz0": 0.0,
+      "E_Sz_m1_Ha": -3.45771457,
+      "S2_Sz_m1": 2.0,
+      "pre_sym_herm_err": 3.655429244384187e-14
+    },
+    "B=500.00MG": {
+      "E_Sz0_Ha": -3.59713762,
+      "S2_Sz0": 0.0,
+      "E_Sz_m1_Ha": -3.57689666,
+      "S2_Sz_m1": 2.0,
+      "pre_sym_herm_err": 3.79200998388823e-14
+    },
+    "B=683.93MG": {
+      "E_Sz0_Ha": -3.60966684,
+      "S2_Sz0": 0.0,
+      "E_Sz_m1_Ha": -3.60966685,
+      "S2_Sz_m1": 2.0,
+      "pre_sym_herm_err": 1.1965370707953006e-14
+    },
+    "B=1000.00MG": {
+      "E_Sz0_Ha": -3.6125667,
+      "S2_Sz0": 0.0,
+      "E_Sz_m1_Ha": -3.6969515,
+      "S2_Sz_m1": 2.0,
+      "pre_sym_herm_err": 2.918798197363715e-14
+    }
+  },
+  "terminology_corrections": {
+    "baseline_name": "Deterministic Epstein-Nesbet Selected-CI (CIPSI-style dense-H heuristic, NOT scalable Heat-Bath HCI)",
+    "correlation_energy_reference": "E_min_diag_1bMO - E_FCI (lowest diagonal determinant in 1-body canonical magnetic MOs, NOT self-consistent HF)",
+    "hermiticity_bound": "Pre-symmetrization max ||H - H^dag||_max <= 4.17e-14 (< 1e-13 Ha)",
+    "spin_certification": "Certified exact <S^2> = 0.000000 (true singlet S=0) in Sz=0 and <S^2> = 2.000000 (true triplet S=1) in Sz=-1 across 0-1000 MG!"
+  }
+}

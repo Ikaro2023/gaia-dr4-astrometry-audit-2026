@@ -1,0 +1,23 @@
+{
+  "run_utc": "2026-12-07T14:27:40Z",
+  "dr4_lib_sha256": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\council\\PHASE2_DUAL_AUDIT_BUNDLE_20261207.md",
+  "audit_bundle_sha256": "9b7f9cc8a4cde49b3e17ebc2089d6721d9264eff16360fe34db7734a1cb1208c",
+  "prev_ledger_seq": 74,
+  "prev_ledger_head": "97dc7e4737b3a0e9300087a6b25d755547b74b1384ec7d133c803b25c59e1818",
+  "new_ledger_seq": 77,
+  "new_ledger_head": "88be4ddca21157f00c4b46f3fc0f54b55792f451d7a92062ecd975d89eac967f",
+  "total_entries": 77,
+  "entries_added_seq": [
+    75,
+    76,
+    77
+  ],
+  "dead_ends_added": [
+    "DEAD-42"
+  ],
+  "errata_documented_not_dead_end": [
+    "approx_wide_binary_vtilde_omitting_sqrt_s_over_a"
+  ],
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 77,\n  \"chain_head\": \"88be4ddca21157f00c4b46f3fc0f54b55792f451d7a92062ecd975d89eac967f\",\n  \"issues\": []\n}"
+}

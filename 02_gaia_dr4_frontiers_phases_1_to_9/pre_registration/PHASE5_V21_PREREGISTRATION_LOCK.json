@@ -1,0 +1,31 @@
+{
+  "method_id": "gaia_dr4_aenfree_eccentric_epoch_search_v2_1",
+  "locked_utc_before_execution": "2026-12-07T19:43:49Z",
+  "governance_rule": "Single-shot pre-registration lock committed to git BEFORE any execution of scripts/38. Zero post-lock edits allowed.",
+  "frozen_script_sha256": {
+    "scripts/dr4_lib.py": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+    "scripts/p3_epoch_engine.py": "42f12af788ed56a78df231500619519f8f5d0369846c2fbff5b80d7429b7e7e2",
+    "scripts/38_p5_v21_full_qualification_battery.py": "a0db57eeae9d6290fea7f51e764b057570c82e642251e02b49b8026da44ec6b7"
+  },
+  "unified_applicability_envelope": {
+    "selection_table": "gaiadr4.all_source_astrometry (non-NULL unified IPD & RUWE for all sources)",
+    "magnitude_continuous": "5.0 <= G <= 16.0 stratified into Bright [5.0,8.5), Mid [8.5,11.0), Clean [11.0,16.0] across 12/12 base pixels",
+    "ipd_cut": "ipd_gof_harmonic_amplitude IS NOT NULL AND < 0.15 AND ipd_frac_multi_peak <= 2",
+    "blind_single_filter": "astrometry_origin == all_source_astrometry AND non-NSS AND all_source_astrometry.ruwe < 1.20",
+    "locked_engine": {
+      "k_sys": 1.33,
+      "thr_dbic_ecc": 10.0,
+      "P_scope_days": [
+        10.0,
+        400.0
+      ]
+    }
+  },
+  "exact_numerical_acceptance_bounds": {
+    "V1_calib": "Split-half std(z) (OE, TB, SD) at k_sys=1.33 strictly in [0.65, 1.25] across all 3 magnitude strata",
+    "V2_trigger_rate": "Zero-overlap fresh holdout (36 disjoint shards, 12/12 pix): pooled all-period AND in-scope [10,400d] rate <= 2.5% AND upper-95% Wilson CI <= 5.0%",
+    "V3_matched_nulls": "300 1.33x systematics-matched nulls across distinct v2.1 host scan laws: FPR <= 2.5% AND upper-95% Wilson CI <= 5.0%",
+    "V4_in_envelope_injections": "450 empirical-residual Kepler injections into real 5p residuals of distinct v2.1 hosts (150 Bright + 150 Mid + 150 Clean): pooled power >= 85% & exact <5% P recovery >= 90%; each stratum power >= 80% & exact <5% P recovery >= 88%",
+    "V5_in_envelope_known_nss": "Known NSS Orbital/AstroSpectroSB1/OrbitalTargetedSearch orbits (5<=G<=16, P in [10,400d]) strictly passing all_source_astrometry ipd_ha<0.15 & ipd_mp<=2: N >= 15, recall >= 90%, exact <5% P recovery >= 85%"
+  }
+}

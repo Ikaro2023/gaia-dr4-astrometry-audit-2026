@@ -1,0 +1,305 @@
+{
+  "round_id": "kervella_gaia_dr4_r1_20261206",
+  "romano_wolf": {
+    "alpha": 0.05,
+    "B": 5000,
+    "labels": [
+      "T1_PAIR_M1_Kepler_Violation",
+      "T2_DACE_Positive_Accel_Bias",
+      "T3_NSD_WD_Persp_Collinearity",
+      "T4_DACE_6Mdwarfs_DR4_RVS_Flat",
+      "T5_VIM_Cepheids_FluxDilution",
+      "T6_VIM_Cepheids_ScanAngle",
+      "T7_WideBin_HiddenRV_Boost",
+      "T8_WideBin_Gold_MOND_Test",
+      "T9_OrbAltJerk_Collinearity_Null"
+    ],
+    "observed_stats": [
+      14.039199143173573,
+      4.988876515698588,
+      2.9479989638118735,
+      3.1942477770670448,
+      3.8988467293143736,
+      2.6840217999192,
+      1.5200428371420267,
+      -0.025550073279167498,
+      0.3524845806241638
+    ],
+    "raw_pvalues": [
+      0.0001999600079984003,
+      0.0001999600079984003,
+      0.0001999600079984003,
+      0.0005998800239952009,
+      0.0003999200159968006,
+      0.008398320335932814,
+      0.016996600679864027,
+      0.5202959408118376,
+      0.3739252149570086
+    ],
+    "adjusted_pvalues": [
+      0.0001999600079984003,
+      0.0001999600079984003,
+      0.007798440311937612,
+      0.003999200159968006,
+      0.0015996800639872025,
+      0.014197160567886422,
+      0.11677664467106579,
+      0.5566886622675465,
+      0.5566886622675465
+    ],
+    "rejected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "rejected_labels": [
+      "T1_PAIR_M1_Kepler_Violation",
+      "T2_DACE_Positive_Accel_Bias",
+      "T3_NSD_WD_Persp_Collinearity",
+      "T4_DACE_6Mdwarfs_DR4_RVS_Flat",
+      "T5_VIM_Cepheids_FluxDilution",
+      "T6_VIM_Cepheids_ScanAngle"
+    ]
+  },
+  "betting_e_and_ebh": {
+    "labels": [
+      "E1_PAIR_M1_Kepler_Violation",
+      "E2_DACE_Positive_Sign_Bias",
+      "E3_NSD_WD_PM_Collinearity",
+      "E4_Microlens_PiE_Underflow",
+      "E5_DACE_6Mdwarfs_RVS_Flat",
+      "E6_OrbAltJerk_Collin_Null",
+      "E7_WideBin_Gold_MOND_Null"
+    ],
+    "final_e_values": [
+      3.302754177210123e+17,
+      78794.39229604862,
+      121.16873679013327,
+      1.6309704244376525e+242,
+      4.213991769547327,
+      0.7930313412467426,
+      0.9749996093688964
+    ],
+    "max_e_values": [
+      3.302754177210123e+17,
+      1088119.8004064518,
+      121.16873679013327,
+      1.6309704244376525e+242,
+      4.213991769547327,
+      1.0,
+      1.0
+    ],
+    "anytime_p_values": [
+      3.0277760509706246e-18,
+      9.190164535435014e-07,
+      0.008252953909489215,
+      6.131319029557469e-243,
+      0.2373046874999999,
+      1.0,
+      1.0
+    ],
+    "ebh_rejected": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "ebh_rejected_labels": [
+      "E1_PAIR_M1_Kepler_Violation",
+      "E2_DACE_Positive_Sign_Bias",
+      "E3_NSD_WD_PM_Collinearity",
+      "E4_Microlens_PiE_Underflow"
+    ],
+    "popper_5_active": {
+      "schema": "ddra.popper_sequential_falsification.v1",
+      "dependence": "independent",
+      "alpha": 0.05,
+      "tests_run": 5,
+      "status": "FALSIFIED",
+      "falsified": true,
+      "stopping_step": 0,
+      "stopping_test_id": "test_1",
+      "combined_e_value": 2.1672145610018165e+267,
+      "max_e_value": 2.1672145610018165e+267,
+      "anytime_p_value": 4.6142177982494726e-268,
+      "claim_boundary": "FALSIFIED guarantees type-I error <= alpha ONLY when conditional e-values satisfy the stated dependence model (for dependence='arbitrary', weights and horizon T must be precommitted independently of observed e-values); UNFALSIFIED_OPEN never proves H0."
+    }
+  },
+  "gaussian_icp": {
+    "pair_m1_distance_shells": {
+      "schema": "ddra.gaussian_icp_invariance.v2",
+      "n": 128,
+      "n_features": 4,
+      "n_environments": 3,
+      "alpha": 0.05,
+      "coverage_guarantee_intact": true,
+      "model_rejected": true,
+      "causal_parent_indices": [],
+      "causal_parent_names": [],
+      "accepted_subset_count": 0,
+      "untestable_subset_count": 0,
+      "subsets_evaluated": 16,
+      "claim_boundary": "Controls P(S_hat subseteq Pa(Y)) >= 1 - alpha in finite samples under Gaussian linear structural equations with interventions on X only (not Y), provided max_subset_size >= p. Untestable subsets (df_e < 2 or rank-deficient) are conservatively retained."
+    },
+    "wide_binary_distance_shells": {
+      "schema": "ddra.gaussian_icp_invariance.v2",
+      "n": 353,
+      "n_features": 3,
+      "n_environments": 3,
+      "alpha": 0.05,
+      "coverage_guarantee_intact": true,
+      "model_rejected": false,
+      "causal_parent_indices": [],
+      "causal_parent_names": [],
+      "accepted_subset_count": 6,
+      "untestable_subset_count": 0,
+      "subsets_evaluated": 8,
+      "claim_boundary": "Controls P(S_hat subseteq Pa(Y)) >= 1 - alpha in finite samples under Gaussian linear structural equations with interventions on X only (not Y), provided max_subset_size >= p. Untestable subsets (df_e < 2 or rank-deficient) are conservatively retained."
+    },
+    "agb_lpv_distance_shells": {
+      "schema": "ddra.gaussian_icp_invariance.v2",
+      "n": 36,
+      "n_features": 3,
+      "n_environments": 2,
+      "alpha": 0.05,
+      "coverage_guarantee_intact": true,
+      "model_rejected": false,
+      "causal_parent_indices": [
+        2
+      ],
+      "causal_parent_names": [
+        "G_mag"
+      ],
+      "accepted_subset_count": 4,
+      "untestable_subset_count": 0,
+      "subsets_evaluated": 8,
+      "claim_boundary": "Controls P(S_hat subseteq Pa(Y)) >= 1 - alpha in finite samples under Gaussian linear structural equations with interventions on X only (not Y), provided max_subset_size >= p. Untestable subsets (df_e < 2 or rank-deficient) are conservatively retained."
+    }
+  },
+  "wide_binary_gold_deg1": {
+    "N_newton_200_1000": 96,
+    "N_mond_5000_20000": 41,
+    "med_newton": 0.5892722984381136,
+    "med_mond": 0.5873685042418714,
+    "boost": 0.996769245387424,
+    "boost_se": 0.09540622317142886,
+    "boost_ci95": [
+      0.8568866144559536,
+      1.217828568878753
+    ],
+    "mw_p": 0.9494051859443715,
+    "frac_gt_sqrt2_mond": 0.07317073170731707
+  },
+  "wd_astrometric_grav_redshift": {
+    "rows": [
+      {
+        "name": "van Maanen's Star",
+        "v_app": 39.0,
+        "v_app_e": 4.0,
+        "v_astrom": -12.0273,
+        "v_ast_e": 3.427799940109253,
+        "v_gr_obs": 51.0273,
+        "v_gr_err": 5.2678090729840426,
+        "v_gr_pred": 38.896,
+        "z_from_0": 9.68662669679763,
+        "z_from_GR": 2.3029118618241813,
+        "gof_lin": 2.871999979019165,
+        "ref": "Greenstein 1972 / Gatewood & Russell 1974 (Ca II H&K)"
+      },
+      {
+        "name": "Wolf 489",
+        "v_app": 183.4,
+        "v_app_e": 8.6,
+        "v_astrom": 124.1714,
+        "v_ast_e": 11.262499809265137,
+        "v_gr_obs": 59.2286,
+        "v_gr_err": 14.170529346276984,
+        "v_gr_pred": 23.083,
+        "z_from_0": 4.1797027162969815,
+        "z_from_GR": 2.5507586284697625,
+        "gof_lin": 5.988999843597412,
+        "ref": "Published apparent spectroscopic RV (WD 1334+039)"
+      },
+      {
+        "name": "LAWD 26",
+        "v_app": 93.2,
+        "v_app_e": 1.2,
+        "v_astrom": 51.6066,
+        "v_ast_e": 16.338199615478516,
+        "v_gr_obs": 41.5934,
+        "v_gr_err": 16.382208846038505,
+        "v_gr_pred": 29.502,
+        "z_from_0": 2.5389372331227475,
+        "z_from_GR": 0.7380811777969677,
+        "gof_lin": 1.003000020980835,
+        "ref": "Published apparent spectroscopic RV (WD 0752-676)"
+      },
+      {
+        "name": "CD-32 5613",
+        "v_app": 35.035,
+        "v_app_e": 0.183,
+        "v_astrom": 58.0596,
+        "v_ast_e": 12.284299850463867,
+        "v_gr_obs": -23.024600000000007,
+        "v_gr_err": 12.285662856195696,
+        "v_gr_pred": 19.193,
+        "z_from_0": -1.874103194064831,
+        "z_from_GR": -3.4363306639746787,
+        "gof_lin": 22.312999725341797,
+        "ref": "Falcon+2010 VizieR J/ApJ/712/585 (Adp-V; note NSD gof=22.3)"
+      }
+    ],
+    "summary": {
+      "all4": {
+        "wmean": 41.587067476739435,
+        "wse": 4.41220064286624,
+        "beta": 1.2723660850312988,
+        "beta_se": 0.12613204949718507,
+        "chi2_0": 121.25911661547391,
+        "chi2_gr": 24.162904881234276,
+        "loo_betas": [
+          1.0139006419205032,
+          1.2153533494451907,
+          1.2648866705755586,
+          1.3722249938499953
+        ]
+      },
+      "clean3_gof_lt10": {
+        "wmean": 51.154486660645524,
+        "wse": 4.72759777705204,
+        "beta": 1.3722249938499953,
+        "beta_se": 0.12865444170663717,
+        "chi2_0": 117.74685383346991,
+        "chi2_gr": 12.35453644906162,
+        "loo_betas": [
+          1.9300742246188418,
+          1.3173906470584322,
+          1.3700907309039985
+        ]
+      }
+    }
+  },
+  "galactic_dcep_pop75": {
+    "N_total": 62,
+    "N_valid_pos_plx": 59,
+    "N_nss_replaced": 2,
+    "frac_nss_replaced": 0.03389830508474576,
+    "weighted_dln_H0_pct": 0.02142275270282415,
+    "boot_se_pct": 0.019612350328648113,
+    "boot_ci95_pct": [
+      0.0,
+      0.07175432618912275
+    ],
+    "unweighted_mean_dln_pct": 0.7396657009112939,
+    "max_abs_dln_pct": 30.293558782731527
+  }
+}

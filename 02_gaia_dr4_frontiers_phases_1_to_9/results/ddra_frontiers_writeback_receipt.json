@@ -1,0 +1,26 @@
+{
+  "run_utc": "2026-12-07T11:52:42Z",
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\council\\FRONTIERS_DUAL_AUDIT_BUNDLE_20261207.md",
+  "audit_bundle_sha256": "fe5853bd004a4ae82f948e40242087fe81010bb8844c44f142bc8ee9a1deed59",
+  "prev_ledger_seq": 57,
+  "prev_ledger_head": "8054322c7f1ab5519042685ef749f29499e8e1e0a6e6a27f55f07b4f33d89dc6",
+  "new_ledger_seq": 64,
+  "new_ledger_head": "296cab446909a1b5fc00019d0fb948790a8d1410fd1281d824f35b478cad9668",
+  "total_entries": 64,
+  "entries_added_seq": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "dead_ends_added": [
+    "DEAD-34",
+    "DEAD-35",
+    "DEAD-36",
+    "DEAD-37"
+  ],
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 64,\n  \"chain_head\": \"296cab446909a1b5fc00019d0fb948790a8d1410fd1281d824f35b478cad9668\",\n  \"issues\": []\n}"
+}

@@ -1,0 +1,11 @@
+{
+  "run_utc": "2026-12-08T13:40:00Z",
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_quantum_pilot_20261208\\p3_ungated_faint\\P3_V2_R2_FINAL_DUAL_AUDIT_BUNDLE_20261208.md",
+  "audit_bundle_sha256": "afd878c698e1cf84b1b0bf69fce62c92dc39d89cba049b13e32768eb7aff950e",
+  "manifest_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_quantum_pilot_20261208\\p3_ungated_faint\\MANIFEST_P3_V2_UNGATED.sha256",
+  "method_id": "gaia_dr4_p3v2_ungated_unsat_mira_v1",
+  "prev_seq": 158,
+  "new_seq": 160,
+  "new_chain_head": "3a1da46865033cc3e793a259127aeb59bd95479d886e9a5acb50985d8faa9106",
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 160,\n  \"chain_head\": \"3a1da46865033cc3e793a259127aeb59bd95479d886e9a5acb50985d8faa9106\",\n  \"issues\": []\n}"
+}

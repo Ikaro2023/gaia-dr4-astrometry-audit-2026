@@ -1,0 +1,20 @@
+{
+  "method_id": "gaia_dr4_bright_red_zp_chain_v3",
+  "lock_scope": "STANDALONE_SINGLE_METHOD_ONLY",
+  "locked_utc_before_execution": "2026-12-07T21:49:30Z",
+  "governance_rule": "Standalone single-method pre-registration lock committed to git BEFORE any execution of scripts/51. Zero post-lock edits allowed. Promotion of gaia_dr4_bright_red_zp_chain_v3 to QUALIFIED (DDRA V4_INDEPENDENT_REPLICATED) depends SOLELY on THIS method's ALL_4_GATES_PASS == True, 0-byte post-lock diff, offline verification, and unanimous Claude Opus + OpenAI Codex approval, with ZERO coupling to any other method.",
+  "frozen_script_sha256": {
+    "scripts/dr4_lib.py": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+    "scripts/51_p7_lmc_and_blue_bridge_zp_v3.py": "b421478f6ffa31bd3ce9176a4fb6fc30235b2387d498d9f2b52d55619c952203"
+  },
+  "methodology_upgrade_over_v2": {
+    "wd_vs_ms_resolution": "Queries 6 symmetric antipodal outer-LMC ring fields (r~3.5 deg, cancelling LMC disk tilt) via ESA_TAP Q3C cones to construct a 100% WD-free luminous MS faint-to-intermediate bridge directly inside Milliquas QSO colour [0.15, 1.15] (N>=1,500, SE<=3.0 uas), testing WD-vs-MS equivalence at <=4.5 uas combined SE (6.5x sharper than Phase-6 +-29.4 uas).",
+    "dr4_astrometric_params_fix": "Audits the true Gaia DR4 column `astrometric_params` (code 95 universal across DR4 full-astrometry sources) plus `delta_nu_eff = pseudocolour - nu_eff_used_in_astrometry` on BOTH all-sky blue WBs (N=2,378) and LMC stars."
+  },
+  "exact_4_gates": {
+    "Z1": "LMC faint blue MS [0.15, 1.15] N >= 1,500 & se_emp <= 3.0 uas; LMC intermediate [14, 16.5] N >= 1,500 & se_emp <= 2.5 uas; astrometric_params audited cleanly on both samples.",
+    "Z2": "Direct WD-vs-non-WD-MS equivalence |dplx_allsky_WB_blue - dplx_LMC_MS| < 2.5 sigma AND combined se_diff <= 4.5 uas.",
+    "Z3": "All-sky blue-bridge sky stability |low-|b| - high-|b|| < 2.5 sigma AND LMC intermediate absolute parallax consistent with Pietrzynski+2019 (20.16 +- 0.22 uas) within < 2.5 * hypot(se_LMC_mid, 5.85 uas spatial floor).",
+    "Z4": "Primary zero-extrapolation zp_off_v3 consistent within < 2.5 sigma with BOTH Stassun+2016 clean detached EBs (N=45, G~9.0) AND Groenewegen+2021 bright VLBI/HST (N=46, G<13)."
+  }
+}

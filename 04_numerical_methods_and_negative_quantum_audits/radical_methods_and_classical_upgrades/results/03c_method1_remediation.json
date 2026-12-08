@@ -1,0 +1,53 @@
+{
+  "disclaimer": "Strictly classical approximate Type-1 Gaussian NUFFT evaluation of the exact 4-column Schur-complement design for 1D Gaia astrometric periodograms. Prior art: Press & Rybicki (1989), Leroy (2012), Garrison et al. (2024, nifty-ls/FINUFFT).",
+  "unregularized_vs_regularized_M2048": {
+    "n_freqs": 2048,
+    "frac_well_cond_kappa_lt_1e4": 0.99951171875,
+    "max_kappa_grid": 123538.7113816085,
+    "max_abs_err_unreg_dchi2_well_cond": 0.2203788807752236,
+    "max_abs_err_unreg_dchi2_all": 0.2203788807752236,
+    "max_abs_err_reg1e10_dchi2_all": 0.21222512070293398,
+    "max_diff_reg_vs_unreg_direct_well_cond": 0.018504963030832045,
+    "median_per_freq_rel_err_v": 3.73782930148749e-13,
+    "max_per_freq_rel_err_v": 1.6439190751198813e-08,
+    "median_per_freq_rel_err_G": 3.586616462403863e-13,
+    "max_per_freq_rel_err_G": 8.414644567227437e-05,
+    "median_per_freq_rel_err_dchi2_unreg": 5.418910409022696e-13,
+    "max_per_freq_rel_err_dchi2_unreg_well_cond": 0.08531606700366184
+  },
+  "warmed_up_10repeat_cpu_timings": {
+    "2048": {
+      "n_repeats": 10,
+      "median_ms": 3.87,
+      "iqr_ms": 0.1,
+      "median_freqs_per_s": 529691.7
+    },
+    "16384": {
+      "n_repeats": 10,
+      "median_ms": 40.51,
+      "iqr_ms": 0.13,
+      "median_freqs_per_s": 404487.3
+    },
+    "65536": {
+      "n_repeats": 10,
+      "median_ms": 182.15,
+      "iqr_ms": 3.33,
+      "median_freqs_per_s": 359792.5
+    },
+    "262144": {
+      "n_repeats": 10,
+      "median_ms": 852.25,
+      "iqr_ms": 22.38,
+      "median_freqs_per_s": 307590.9
+    }
+  },
+  "direct_WLS_M2048_10repeat_median_ms": 15.01,
+  "direct_WLS_M2048_10repeat_iqr_ms": 0.18,
+  "speedup_M2048_median": 3.88,
+  "conditional_self_consistent_quantum_projection": {
+    "assumptions": "Conditional resource projection ONLY (not a universal quantum lower bound): t_C(M) = c_cpu * M * log2(M) anchored at M=262,144 CPU median; register width q(M)=ceil(log2(M)); 10^6 T/s; Grover peak-find only (omits amplitude-estimation precision overhead). Unmeasured GPU claim removed.",
+    "c_cpu_s_per_freq_log2": 1.8061531914605034e-07,
+    "M_star_order_of_magnitude": 521801400672980.8,
+    "q_bits_at_M_star": 49
+  }
+}

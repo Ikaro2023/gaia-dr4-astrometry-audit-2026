@@ -1,0 +1,10 @@
+﻿Lean (version 4.16.0, x86_64-w64-windows-gnu, commit 128a1e6b0a82, Release)
+'GaiaDR4RadicalMethods.cycle_gauge_invariance' depends on axioms: [propext, Quot.sound]
+'GaiaDR4RadicalMethods.k4_exact_CB_zero' does not depend on any axioms
+'GaiaDR4RadicalMethods.k4_unique_single_edge_identifiable' depends on axioms: [propext]
+'GaiaDR4RadicalMethods.ring4_exact_CB_zero' depends on axioms: [propext, Quot.sound]
+'GaiaDR4RadicalMethods.ring4_counterexample_not_identifiable' depends on axioms: [propext, Quot.sound]
+'GaiaDR4RadicalMethods.lcu_cauchy_schwarz_alpha_bound' depends on axioms: [propext, Quot.sound]
+'GaiaDR4RadicalMethods.phase_bit_decomposition_additive' depends on axioms: [propext, Quot.sound]
+'GaiaDR4RadicalMethods.sqd_rayleigh_ritz_lower_bound' does not depend on any axioms
+'GaiaDR4RadicalMethods.sqd_nested_subspace_monotone' does not depend on any axioms

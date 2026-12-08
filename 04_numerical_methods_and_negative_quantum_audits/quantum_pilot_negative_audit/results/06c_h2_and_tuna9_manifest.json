@@ -1,0 +1,414 @@
+{
+  "h2_8instances_7q": [
+    {
+      "id": "I1_BD13_103_SB",
+      "source_id": 2375361182363766912,
+      "role": "blind_SB_discovery",
+      "b8_dchi2_max": [
+        105.455,
+        94.852,
+        95.531,
+        91.038,
+        83.038,
+        74.833,
+        78.65,
+        87.74
+      ],
+      "q3_scores": [
+        7,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        6
+      ],
+      "tau_3bit": 6,
+      "marked": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "K": 6,
+      "p_uniform": 0.75,
+      "p_grover1_exact": 0.0,
+      "p_grover1_sim": 3.6919132277125363e-32,
+      "err_g1": 3.6919132277125363e-32,
+      "leakage": 3.2783578989298802e-31,
+      "phi_long": 1.2309594173407747,
+      "p_long1_sim": 0.9999999999999888,
+      "run_mode": "long1_exact",
+      "run_phi": 1.2309594173407747,
+      "p_run_exact": 1.0,
+      "n_qubits": 7,
+      "n_cx_opt3": 53,
+      "n_1q_opt3": 88
+    },
+    {
+      "id": "I2_TYC2694_Alias",
+      "source_id": 1864437232967357824,
+      "role": "scan_law_alias_180d",
+      "b8_dchi2_max": [
+        210.335,
+        138.643,
+        83.942,
+        91.077,
+        77.196,
+        79.816,
+        94.202,
+        59.5
+      ],
+      "q3_scores": [
+        7,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "tau_3bit": 6,
+      "marked": [
+        0
+      ],
+      "K": 1,
+      "p_uniform": 0.125,
+      "p_grover1_exact": 0.78125,
+      "p_grover1_sim": 0.7812499999999917,
+      "err_g1": 8.326672684688674e-15,
+      "leakage": 1.530698787670567e-31,
+      "phi_long": null,
+      "p_long1_sim": null,
+      "run_mode": "grover1",
+      "run_phi": 3.141592653589793,
+      "p_run_exact": 0.78125,
+      "n_qubits": 7,
+      "n_cx_opt3": 69,
+      "n_1q_opt3": 95
+    },
+    {
+      "id": "I3_DL_Del_Mira",
+      "source_id": 1812616008691319680,
+      "role": "mira_convection_trigger",
+      "b8_dchi2_max": [
+        57.292,
+        39.986,
+        42.364,
+        47.226,
+        43.686,
+        44.098,
+        34.202,
+        67.477
+      ],
+      "q3_scores": [
+        6,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        7
+      ],
+      "tau_3bit": 6,
+      "marked": [
+        0,
+        7
+      ],
+      "K": 2,
+      "p_uniform": 0.25,
+      "p_grover1_exact": 1.0,
+      "p_grover1_sim": 0.9999999999999893,
+      "err_g1": 1.0658141036401503e-14,
+      "leakage": 1.5102471066087684e-31,
+      "phi_long": 3.141592653589793,
+      "p_long1_sim": 0.9999999999999893,
+      "run_mode": "grover1",
+      "run_phi": 3.141592653589793,
+      "p_run_exact": 1.0,
+      "n_qubits": 7,
+      "n_cx_opt3": 47,
+      "n_1q_opt3": 64
+    },
+    {
+      "id": "I4_P6_NSS_0",
+      "source_id": 44000329336904704,
+      "role": "known_nss_orbit_dev",
+      "b8_dchi2_max": [
+        314.182,
+        259.101,
+        132.391,
+        137.726,
+        165.842,
+        180.021,
+        200.533,
+        179.54
+      ],
+      "q3_scores": [
+        7,
+        6,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "tau_3bit": 6,
+      "marked": [
+        0,
+        1
+      ],
+      "K": 2,
+      "p_uniform": 0.25,
+      "p_grover1_exact": 1.0,
+      "p_grover1_sim": 0.9999999999999895,
+      "err_g1": 1.0547118733938987e-14,
+      "leakage": 1.0612016964371899e-31,
+      "phi_long": 3.141592653589793,
+      "p_long1_sim": 0.9999999999999895,
+      "run_mode": "grover1",
+      "run_phi": 3.141592653589793,
+      "p_run_exact": 1.0,
+      "n_qubits": 7,
+      "n_cx_opt3": 55,
+      "n_1q_opt3": 81
+    },
+    {
+      "id": "I5_P7_NSS_0",
+      "source_id": 278909408063452544,
+      "role": "known_nss_orbit_holdout",
+      "b8_dchi2_max": [
+        283.399,
+        263.437,
+        248.568,
+        221.848,
+        249.048,
+        199.907,
+        215.691,
+        190.812
+      ],
+      "q3_scores": [
+        7,
+        7,
+        6,
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "tau_3bit": 6,
+      "marked": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "K": 4,
+      "p_uniform": 0.5,
+      "p_grover1_exact": 0.5,
+      "p_grover1_sim": 0.49999999999999456,
+      "err_g1": 5.440092820663267e-15,
+      "leakage": 2.1765376121762555e-31,
+      "phi_long": 1.5707963267948963,
+      "p_long1_sim": 0.9999999999999892,
+      "run_mode": "long1_exact",
+      "run_phi": 1.5707963267948963,
+      "p_run_exact": 1.0,
+      "n_qubits": 7,
+      "n_cx_opt3": 45,
+      "n_1q_opt3": 70
+    },
+    {
+      "id": "I6_P7_NSS_1",
+      "source_id": 420986788782498176,
+      "role": "known_nss_orbit_holdout",
+      "b8_dchi2_max": [
+        4169.401,
+        2098.311,
+        1536.072,
+        1329.997,
+        1658.292,
+        2849.947,
+        2272.825,
+        1186.791
+      ],
+      "q3_scores": [
+        7,
+        4,
+        3,
+        2,
+        3,
+        5,
+        4,
+        2
+      ],
+      "tau_3bit": 6,
+      "marked": [
+        0
+      ],
+      "K": 1,
+      "p_uniform": 0.125,
+      "p_grover1_exact": 0.78125,
+      "p_grover1_sim": 0.7812499999999912,
+      "err_g1": 8.770761894538737e-15,
+      "leakage": 1.5523367114162975e-31,
+      "phi_long": null,
+      "p_long1_sim": null,
+      "run_mode": "grover1",
+      "run_phi": 3.141592653589793,
+      "p_run_exact": 0.78125,
+      "n_qubits": 7,
+      "n_cx_opt3": 59,
+      "n_1q_opt3": 81
+    },
+    {
+      "id": "I7_P7_Null_0",
+      "source_id": 278867626621537408,
+      "role": "clean_blind_null_holdout",
+      "b8_dchi2_max": [
+        6.096,
+        6.49,
+        6.658,
+        5.485,
+        6.811,
+        6.695,
+        9.162,
+        5.41
+      ],
+      "q3_scores": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        7,
+        4
+      ],
+      "tau_3bit": 6,
+      "marked": [
+        6
+      ],
+      "K": 1,
+      "p_uniform": 0.125,
+      "p_grover1_exact": 0.78125,
+      "p_grover1_sim": 0.7812499999999938,
+      "err_g1": 6.217248937900877e-15,
+      "leakage": 9.473350963111786e-32,
+      "phi_long": null,
+      "p_long1_sim": null,
+      "run_mode": "grover1",
+      "run_phi": 3.141592653589793,
+      "p_run_exact": 0.78125,
+      "n_qubits": 7,
+      "n_cx_opt3": 41,
+      "n_1q_opt3": 73
+    },
+    {
+      "id": "I8_P7_Null_1",
+      "source_id": 278867660981266688,
+      "role": "clean_blind_null_holdout",
+      "b8_dchi2_max": [
+        4.72,
+        6.183,
+        7.069,
+        5.7,
+        4.841,
+        4.667,
+        4.661,
+        5.188
+      ],
+      "q3_scores": [
+        5,
+        6,
+        7,
+        6,
+        5,
+        5,
+        5,
+        5
+      ],
+      "tau_3bit": 6,
+      "marked": [
+        1,
+        2,
+        3
+      ],
+      "K": 3,
+      "p_uniform": 0.375,
+      "p_grover1_exact": 0.84375,
+      "p_grover1_sim": 0.8437499999999907,
+      "err_g1": 9.325873406851315e-15,
+      "leakage": 1.7439010333044277e-31,
+      "phi_long": 1.9106332362490188,
+      "p_long1_sim": 0.999999999999989,
+      "run_mode": "long1_exact",
+      "run_phi": 1.9106332362490188,
+      "p_run_exact": 1.0,
+      "n_qubits": 7,
+      "n_cx_opt3": 59,
+      "n_1q_opt3": 86
+    }
+  ],
+  "tuna9_5circuits": [
+    {
+      "file": "01_tuna9_uniform_null.cq",
+      "desc": "Uniform null (0 iter, baseline 1/8=12.5%)",
+      "marked": [
+        0
+      ],
+      "n_iters": 0,
+      "n_cz": 0,
+      "ideal_p_marked": 0.12499999999999994
+    },
+    {
+      "file": "02_tuna9_bd13_g1_mincz.cq",
+      "desc": "BD-13 103 peak=0 1-iter Grover BFS-minimal-CZ",
+      "marked": [
+        0
+      ],
+      "n_iters": 1,
+      "n_cz": 16,
+      "ideal_p_marked": 0.7812499999999932
+    },
+    {
+      "file": "03_tuna9_bd13_g1_swap_std.cq",
+      "desc": "BD-13 103 peak=0 1-iter Grover standard SWAP-routed CCZ (24 CZ)",
+      "marked": [
+        0
+      ],
+      "n_iters": 1,
+      "n_cz": 24,
+      "ideal_p_marked": 0.7812499999999915
+    },
+    {
+      "file": "04_tuna9_bd13_g2_mincz.cq",
+      "desc": "BD-13 103 peak=0 2-iter Grover BFS-minimal-CZ (ideal 94.53%)",
+      "marked": [
+        0
+      ],
+      "n_iters": 2,
+      "n_cz": 32,
+      "ideal_p_marked": 0.9453124999999838
+    },
+    {
+      "file": "05_tuna9_k2of8_exact100_mincz.cq",
+      "desc": "Lean-4 exact zero-failure witness K=2/8 ({0,1}) 1-iter Grover (ideal 100.0%)",
+      "marked": [
+        0,
+        1
+      ],
+      "n_iters": 1,
+      "n_cz": 9,
+      "ideal_p_marked": 0.9999999999999951
+    }
+  ],
+  "min_linear_ccz_cz_count": 8
+}

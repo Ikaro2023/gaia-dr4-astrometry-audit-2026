@@ -1,0 +1,23 @@
+{
+  "grav_redshift_primary_Halpha": {},
+  "grav_redshift_all_iso_GF21": {
+    "N": 4,
+    "beta": 3.9999949496524128,
+    "beta_se": 0.13027847593308073,
+    "chi2_0": 2139.3095409514845,
+    "chi2_GR1": 1348.6298667059357,
+    "p_GR1": 0.0
+  },
+  "grav_redshift_all_iso_NSD": {
+    "N": 4,
+    "beta": 3.9999949496524128,
+    "beta_se": 0.12929551164927514,
+    "chi2_0": 2139.3095409514845,
+    "chi2_GR1": 1415.9773762813845,
+    "p_GR1": 0.0
+  },
+  "n_k1a0_wd": 2625,
+  "n_exo_wd": 10,
+  "n_substellar_wd": 0,
+  "n_planetary_wd": 0
+}

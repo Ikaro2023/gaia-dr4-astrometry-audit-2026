@@ -1,0 +1,11 @@
+{
+  "run_utc": "2026-12-08T16:36:27Z",
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_quantum_pilot_20261208\\p3_v3_fov_resolved\\P3_V3_R2_FINAL_DUAL_AUDIT_BUNDLE_20261208.md",
+  "audit_bundle_sha256": "1ac9507205d9d9f73ff2ef0010d4efad12b4d46bd5d33d598893951511a79710",
+  "manifest_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_quantum_pilot_20261208\\p3_v3_fov_resolved\\MANIFEST_P3_V3_FOV_RESOLVED.sha256",
+  "method_id": "gaia_dr4_p3v3_fov_resolved_bivariate_mira_v1",
+  "prev_seq": 162,
+  "new_seq": 164,
+  "new_chain_head": "fd34043c377cb6d8d20bf63ff6731fbbc80a1adafb93e3df2358df9b36a569ed",
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 164,\n  \"chain_head\": \"fd34043c377cb6d8d20bf63ff6731fbbc80a1adafb93e3df2358df9b36a569ed\",\n  \"issues\": []\n}"
+}

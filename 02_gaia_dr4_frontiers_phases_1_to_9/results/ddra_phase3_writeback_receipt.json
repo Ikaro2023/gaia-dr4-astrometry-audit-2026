@@ -1,0 +1,29 @@
+{
+  "run_utc": "2026-12-07T16:42:06Z",
+  "git_lock_commit": "f9fe21c69004b932cdf8c2d37a72d6b4e0441dc3",
+  "git_exec_commit": "66b17f30df3583a0e666be156f4260661c0e0a02",
+  "manifest_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\pre_registration\\MANIFEST_P3.sha256",
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\council\\PHASE3_DUAL_AUDIT_BUNDLE_20261207.md",
+  "audit_bundle_sha256": "234db5d8b77e0f889180c4b3d186b9a4c4b8b6bbbeb8987cd9f4582b539b597a",
+  "prev_ledger_seq": 82,
+  "prev_ledger_head": "ef8be1d52bab1039cb262c844577dfe6b8644862ffe3639b3ef75a9d8d4a6eb3",
+  "new_ledger_seq": 88,
+  "new_ledger_head": "400e62561296c7a1cc61763a38a61a0b76a2648b68696dc2a30284ff886a3e04",
+  "total_entries": 88,
+  "entries_added_seq": [
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+  ],
+  "methods_registered_provisional": [
+    "gaia_dr4_aenfree_eccentric_epoch_search_v1"
+  ],
+  "dead_ends_added": [
+    "DEAD-45",
+    "DEAD-46"
+  ],
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 88,\n  \"chain_head\": \"400e62561296c7a1cc61763a38a61a0b76a2648b68696dc2a30284ff886a3e04\",\n  \"issues\": []\n}"
+}

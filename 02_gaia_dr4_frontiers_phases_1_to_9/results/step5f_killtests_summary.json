@@ -1,0 +1,12 @@
+{
+  "dark_gems_tested": 20,
+  "dark_gems_gold_zero_fluxratio_survivors": 2,
+  "microlens_raw_N": 278,
+  "microlens_purged_companions": 14,
+  "microlens_clean_N": 264,
+  "microlens_clean_eras": {
+    "FUTURE_2025_2035": 139,
+    "DR5_2020_2025": 64,
+    "DR4_RETROACTIVE": 61
+  }
+}

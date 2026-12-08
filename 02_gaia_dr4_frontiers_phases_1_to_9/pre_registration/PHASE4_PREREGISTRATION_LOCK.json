@@ -1,0 +1,56 @@
+{
+  "phase": "Phase-4 Qualification & Final Audit Closures",
+  "locked_utc_before_execution": "2026-12-07T18:42:16Z",
+  "governance_rule": "ALL Phase-4 execution scripts and acceptance bounds are cryptographically hashed and committed to git BEFORE running any Phase-4 script. Zero post-lock edits to thresholds/cuts; any unforeseen bug fix must be logged explicitly via git diff as a protocol deviation.",
+  "frozen_script_sha256": {
+    "scripts/dr4_lib.py": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+    "scripts/p3_epoch_engine.py": "42f12af788ed56a78df231500619519f8f5d0369846c2fbff5b80d7429b7e7e2",
+    "scripts/30_p4_gate_p2d_epoch_qualified.py": "83444807015a728901e5e30886487185d85e56da3b8ff2b115c168ac66da3772",
+    "scripts/31_p4_gate_p1c_bright_zp_qualified.py": "a241447b1b1a400f91370b2ac92b269eaa2afb54ec4a389ca80a0c7de264525f",
+    "scripts/32_p4_mira_raw_epoch_controls_and_wb_symmetric.py": "37295aba9ef3d30bc664b66941f9eadf398f05895274e04c532400af4d7e6c84"
+  },
+  "gate_P2D_gaia_dr4_aenfree_eccentric_epoch_search_v1": {
+    "target_disposition": "QUALIFIED (strictly contingent on unanimous Claude Opus + OpenAI Codex approval)",
+    "operational_scope": "Clean & bright single stars (G < 16, RUWE < 1.2, P in [10, 400 d])",
+    "locked_constants": {
+      "k_sys": 1.33,
+      "thr_dbic_ecc": 10.0,
+      "p_min_d": 10.0,
+      "p_max_d": 400.0
+    },
+    "pre_registered_pass_bounds": {
+      "clause1_inflated_calib": "Multi-pixel (12/12) clean & bright split-half/time-block/scan-direction std(z) at k_sys=1.33 ~ 1.00",
+      "clause2_sys_matched_nulls_300": "FPR <= 2.5% AND upper-95% Wilson CI <= 5.0% across 300 1.33x systematics-matched nulls (20 clean + 20 bright multi-pixel scan laws)",
+      "clause3_fresh_real_star_fpr": "N >= 250 fresh disjoint real DR4 stars (ZERO overlap with Phase-3 239 stars, >=8 base pixels): FPR <= 2.5% AND upper-95% Wilson CI <= 5.0%",
+      "clause4_real_known_nss_orbits": "Real-star blind recall & period recovery on known NSS Orbital/AstroSpectroSB1 stars inside Golden Sample shards",
+      "clause5_empirical_residual_injections": "300 blind Kepler orbits injected directly into real observed residuals (150 clean + 150 bright, P in [10, 400 d], ZERO synthetic Gaussian noise): power >= 80% at SNR_eff >= 2.5 AND period recovery within 5% (or 2x/0.5x alias) >= 90%"
+    }
+  },
+  "gate_P1C_gaia_dr4_bright_red_zp_chain_v1": {
+    "target_disposition": "QUALIFIED (strictly contingent on unanimous Claude Opus + OpenAI Codex approval)",
+    "pre_registered_pass_bounds": {
+      "clause1_milliquas_spec_qso": "100% externally spectroscopically confirmed QSOs (Milliquas VII/290/catalog, strict uppercase Type==Q*, z > 0.05, |pm|/sig_pm < 3.0, RUWE < 1.25) across bright & faint bands -> continuous z_QSO(G)",
+      "clause2_continuous_bridge_and_plane": "Explicit WLS colour+magnitude bridge transfer + 2D (G, BP-RP) Cepheid-matched bright WB + Galactic-plane (|b|<20) vs high-|b| stability test",
+      "clause3_external_non_gaia_bright_truth": "Primary benchmark: Groenewegen (2021) independent VLBI/HST trigonometric parallaxes (J/A+A/654/A20/table1, G<13): |Delta_VLBI| < 2.0 * sigma_tot; Secondary benchmark: Stassun & Torres (2016) detached eclipsing binaries (J/ApJ/831/L6)",
+      "clause4_external_shoes_h0": "Truly external fixed-ZP SH0ES MW-anchor H0 + direct VLBI-anchored cross-check"
+    }
+  },
+  "closure_P3_and_P4": {
+    "P3A": "Exact like-for-like raw-epoch M0 1D-AL total RMS & C_sky on unfiltered (ZERO RUWE cut!) bright non-Mira stars (G in [5.5, 9.0]) across 12 base pixels",
+    "P3B": "Mira post-M0/M1 residual RMS vs instantaneous per-transit G(t) across Gaia gate regimes (<7.5, 7.5-8.8, 8.8-10.0, 10.0-11.5, >=11.5 ungated)",
+    "P4": "Symmetric uncapped (rad_deg = 30000/d_pc/3600, ZERO 0.20 deg cap) dual-component-centered full-catalog G<21 isolation audit on ALL 183 wide + ALL 183 matched control pairs, failing loudly on TAP error and cleaning BOTH sides symmetrically"
+  },
+  "original_pre_execution_commit": "139cd55a9d39908dc0128910bc1192e3c3ee7eb8",
+  "pre_execution_io_transport_patch": {
+    "utc": "2026-12-07T18:53:11Z",
+    "reason": "Pure I/O transport optimization prior to ANY Phase-4 result: (1) 4MB-block RG-0 reads on 305 MB Golden Sample shards (12/12 base pixels, ~5000 stars/shard); (2) ARI_TAP TAP_UPLOAD spatial join replacing 49 serial OR-batches. ZERO changes to any threshold, cut, scope, or statistical criterion (verifiable via git diff 139cd55..HEAD).",
+    "original_sha256": {
+      "scripts/dr4_lib.py": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+      "scripts/p3_epoch_engine.py": "42f12af788ed56a78df231500619519f8f5d0369846c2fbff5b80d7429b7e7e2",
+      "scripts/30_p4_gate_p2d_epoch_qualified.py": "584aa3c4172be470a51e42bc0991f133645ef5c5e125ba980f2fba1adb83dbf9",
+      "scripts/31_p4_gate_p1c_bright_zp_qualified.py": "0b2e691be0fbd50297649eb992074c832c8693c1846348a96d38f1f89569e1d1",
+      "scripts/32_p4_mira_raw_epoch_controls_and_wb_symmetric.py": "c3835ef84c99d555dba66930bf38af30316db39d23a618c8933470ddc50e8513"
+    },
+    "script30_shard_count_note": "24 medium (100-260 MB) shards RG-0 across 12/12 base pixels to meet pre-registered N_bright >= 50 requirement; zero threshold/cut changes."
+  }
+}

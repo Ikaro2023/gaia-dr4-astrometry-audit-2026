@@ -1,0 +1,74 @@
+{
+  "schema": "gaia_dr4_frontiers.phase3_preregistration_lock.v1",
+  "locked_before_execution_utc": "2026-12-07T15:56:00Z",
+  "canonical_engine_file": "scripts/p3_epoch_engine.py",
+  "governance_note": "Committed to git BEFORE fetching any Phase-3 external-truth holdout labels or running any Phase-3 calibration/injection/evaluation scripts. All per-star and per-trial tables are saved to disk; zero hard-coded summary reconstructions.",
+  "gate_P2_kepler_closure_and_epoch_veto": {
+    "method_id": "gaia_dr4_kepler_closure_and_epoch_veto_v1",
+    "gate_P2_A_aen_free_calibration": {
+      "include_aen": false,
+      "min_counts": {"clean_G9_16": 100, "bright_G_lt_8p5": 30, "elevated_ruwe_1p2_2p0": 30},
+      "split_types": ["odd_even", "time_block_first_vs_second_half", "scan_direction_orthogonal_quadrants"],
+      "acceptance_bounds": {
+        "clean_odd_even_std_z_range": [0.85, 1.25],
+        "report_empirical_time_block_and_bright_inflation_factors": true
+      }
+    },
+    "gate_P2_B_production_eccentric_null_and_power": {
+      "executable": "p3_epoch_engine.production_eccentric_orbit_search",
+      "grid_spec": "N_P=300 Rayleigh-matched linear frequencies P in [6, 1800] d + top-5 peak exact eccentric refinement e in {0.0, 0.25, 0.50, 0.70} x 16 T0 phases, 7*ln(N) BIC penalty",
+      "min_scan_laws": 40,
+      "null_families": ["5p_gauss_150", "7p_accel_150", "student_t5_150", "correlated_ou_plus_blend_wobble_150"],
+      "unified_operating_threshold_rule": "Evaluate BOTH FPR and signal detection power at the EXACT SAME single threshold: max(10.0, q99_pooled_null) AND report q99_t5_wobble sensitivity",
+      "real_target_vMa2": "Must use REAL 91-transit Gaia DR4 van Maanen 2 timestamps/scan angles from golden_epoch_4flagships.parquet (source_id=2552928187080872832)",
+      "acceptance_bounds": {
+        "pooled_null_fpr_upper95_max": 0.025,
+        "random_kepler_power_snr_ge_2p5_min": 0.80
+      }
+    },
+    "gate_P2_C_externally_adjudicated_pairm1_holdout": {
+      "primary_frozen_rule": "Dyn_OR = Kepler_2x_MC(100000 draws, p<0.00135) OR Geom_Angle(rad_vec>30 deg OR acc_ang<150 deg)",
+      "retired_component": "Veto_Blend (permanently retired as DEAD-42)",
+      "dev_blacklist_zero_overlap": "All 256 dev source_ids excluded",
+      "external_truth_sources_zero_m2_dependence": [
+        "Tokovinin MSC (J/ApJS/235/6/catalog & systems): confirmed hierarchical multiples (Ncomp >= 3)",
+        "SB9 (B/sb9/main): externally known spectroscopic binaries inside visual pairs",
+        "Brandt HGCA (J/ApJS/254/42/catalog): independent Hipparcos-Gaia astrometric acceleration chi2 > 16",
+        "Gaia DR4 NssMultipleOrbits / NssTwoBodyOrbit on either component OR independent RVS spectroscopic variability (rv_renormalised_gof > 5 & rv_amplitude_robust > 15 km/s) vs clean single-star RVS (rv_renormalised_gof < 2.0 & |dRV| < 3 km/s, not in MSC/SB9/HGCA)"
+      ],
+      "acceptance_bounds_for_QUALIFIED": {
+        "external_positive_recall_lower95_min": 0.45,
+        "external_clean_2body_fpr_upper95_max": 0.22,
+        "odds_ratio_min": 4.0,
+        "fisher_p_max": 0.0001,
+        "must_beat_trivial_accel_snr_baseline": true
+      }
+    }
+  },
+  "gate_P1_parallax_bias_and_alias_veto": {
+    "method_id": "gaia_dr4_parallax_bias_and_alias_veto_v1",
+    "gate_P1_A_measured_faint_bridge_and_red_coverage": {
+      "external_pure_qso_catalogs": ["Milliquas (VII/290/catalog)", "SDSS DR16Q (VII/289/dr16q)"],
+      "qso_zero_pm_cut": "|pm|/sigma_pm < 3.0",
+      "direct_faint_bridge": "Measure WB faint-to-ultra-faint differential G1 in [13.5, 16.5] vs G2 in [17.5, 20.0] directly bridging WB secondaries to QSO magnitude domain",
+      "red_bright_coverage": "Stream 100%-sky El-Badry+2021 red bright primaries (G1 in [6.0, 11.5], BP-RP1 >= 1.3 including [1.8, 3.5]) across ESA CDN",
+      "spatial_covariance_floor_uas": 5.0,
+      "h0_estimator": "Truly external FIXED-ZP MW-anchor rescaling with Cepheid-(G, BP-RP)-weighted external ZP + measured faint bridge + spatial covariance + full ladder uncertainty"
+    },
+    "gate_P1_B_locked_alias_veto_holdout": {
+      "frozen_rule": "eval_frozen_alias_veto_4harm: [63.0, 91.3, 126.0, 182.6 d] +/- 5%",
+      "dev_blacklist_zero_overlap": "Exclude all Phase-1 dev source_ids (step5a + step5e)",
+      "external_true_orbit_control": "Spectroscopic AstroSpectroSB1 / SB9-matched orbits (known physical periods -> must match geometric null rate ~15-20%, no harmonic spike)",
+      "unseen_target_test_set": "Fresh disjoint astrometric-only ORBITAL_M1 low-S/N or dark-companion orbits across remaining sky shards",
+      "acceptance_bounds_for_QUALIFIED": {
+        "fisher_p_max": 0.01,
+        "enrichment_ratio_min": 1.5,
+        "true_spectroscopic_control_rate_max": 0.25
+      }
+    }
+  },
+  "gate_P3_and_P4_definitive_scientific_closures": {
+    "P3_mira_brightness_matched": "Fetch EpochPhotometry for BIG_SRV + expand Golden-Sample Miras + build <G>- and N_tr-matched non-Mira red giant control to decisively decouple brightness from radius/convection",
+    "P4_wide_binary_forward_selection": "Forward-model El-Badry+2021 DR3->DR4 selection + Hwang+2022 separation-dependent gamma(s) + physical 2D-vector triple-kick likelihood directly inside the fit + multi-shard full-radius (30 kAU/d) G<21 isolation audit on wide pairs"
+  }
+}

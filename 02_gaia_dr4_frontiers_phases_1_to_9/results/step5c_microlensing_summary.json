@@ -1,0 +1,11 @@
+{
+  "n_total_ge30uas": 278,
+  "era_counts": {
+    "FUTURE_2025_2035": 140,
+    "DR4_RETROACTIVE": 72,
+    "DR5_2020_2025": 66
+  },
+  "n_ge200uas": 152,
+  "n_ge500uas": 75,
+  "n_wd_bd_lenses": 59
+}

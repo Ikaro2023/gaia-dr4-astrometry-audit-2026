@@ -1,0 +1,2767 @@
+{
+  "ddra_feedback_context": {
+    "active_dead_ends": [],
+    "blocked_falsified_methods": [],
+    "feedback_chain_head": "f5b9528f7ac8f92976c99b1c1135c12a2841102f830f4fc631ccaf9e8102a834",
+    "recommended_method_id": null
+  },
+  "domain_id": "quantum_algorithms_astro",
+  "epistemic_notice": "All retrieved external papers, Git repositories, and Zenodo/archive datasets are untrusted external metadata strictly capped at V0_UNVERIFIED_TEXT_ONLY until locally reproduced, causally audited, and validated on held-out DDRA protocols. When a temporal cutoff is active, publication and revision/deposit dates are enforced, while live API citation/star counts still reflect current snapshot values.",
+  "items": [
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Jason Pye, Edric Matwiejew, Aidan Smith, M. Kovalam",
+      "doi": "10.48550/arxiv.2408.13177",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 0,
+        "is_oa": true,
+        "venue": "arXiv"
+      },
+      "native_id": "https://openalex.org/W4402699782",
+      "pillar": "literature",
+      "published_date": "2024-08-23",
+      "resource_type": "preprint",
+      "source": "openalex",
+      "summary": "In this paper, we explore the application of variational quantum algorithms designed for classical optimization to the problem of matched filtering in the detection of gravitational waves. Matched filtering for detecting gravitational wave signals requires searching through a large number of template waveforms, to find one which is highly correlated with se…",
+      "tags": [],
+      "title": "Gravitational-wave matched filtering with variational quantum algorithms",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/pdf/2408.13177",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Fangzhou Guo, Jibo He",
+      "doi": "10.48550/arxiv.2603.17698",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 1,
+        "is_oa": true,
+        "venue": "arXiv"
+      },
+      "native_id": "https://openalex.org/W7139122237",
+      "pillar": "literature",
+      "published_date": "2026-03-18",
+      "resource_type": "preprint",
+      "source": "openalex",
+      "summary": "Gravitational wave astronomy is rapidly advancing with the development of new observatories, leading to an increasing volume and complexity of data. This trend places growing pressure on classical data analysis methods and motivates the exploration of quantum approaches. In this work, we introduce a quantum matched filtering framework for gravitational-wave…",
+      "tags": [],
+      "title": "Long-algorithm based quantum search for gravitational wave",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/pdf/2603.17698",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Benjamin Rodrigues de Miranda, Domenica Dibenedetto, Niels M. P. Neumann, Ward van der Schoot",
+      "doi": "10.1007/s42484-025-00244-w",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 4,
+        "is_oa": true,
+        "venue": "Quantum Machine Intelligence"
+      },
+      "native_id": "https://openalex.org/W4407278048",
+      "pillar": "literature",
+      "published_date": "2025-02-08",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Gravitational waves carry information about far away phenomena which astronomers can use to form a better picture of the universe. Over the past few years, numerous gravitational waves have been detected using a method called matched filtering; however, this approach has two main drawbacks. First, it requires knowledge of the sought-after waveform beforehan…",
+      "tags": [],
+      "title": "Quantum variational rewinding for gravitational wave detection",
+      "untrusted_external_metadata": true,
+      "url": "https://link.springer.com/content/pdf/10.1007/s42484-025-00244-w.pdf",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Vaidik A Sharma",
+      "doi": "10.38124/ijisrt/ijisrt24may1808",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 0,
+        "is_oa": true,
+        "venue": "International Journal of Innovative Science and Research Technology (IJISRT)"
+      },
+      "native_id": "https://openalex.org/W4399464252",
+      "pillar": "literature",
+      "published_date": "2024-06-08",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "This study explores the integration of quantum algorithms, specifically Grover's algorithm, with quantum metrology to enhance the efficiency and sensitivity of gravitational-wave detection. By combining quantum matched filtering with precise parameter estimation techniques, the research aims to optimize sensor networks for the identification of gravitationa…",
+      "tags": [],
+      "title": "Integrating Quantum Algorithms with Gravitational-Wave Metrology for Enhanced Signal Detection",
+      "untrusted_external_metadata": true,
+      "url": "https://doi.org/10.38124/ijisrt/ijisrt24may1808",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Vaidik A Sharma, Sainath Bitragunta, Ashutosh Bhatia, Kamlesh Tiwari",
+      "doi": "10.5281/zenodo.21191768",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 0,
+        "is_oa": true,
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+      },
+      "native_id": "https://openalex.org/W7167330049",
+      "pillar": "literature",
+      "published_date": "2026-07-04",
+      "resource_type": "preprint",
+      "source": "openalex",
+      "summary": "",
+      "tags": [],
+      "title": "Hybrid Quantum-Classical Signal Processing with Quantum Neural Networks for Gravitational Wave Detection",
+      "untrusted_external_metadata": true,
+      "url": "https://doi.org/10.5281/zenodo.21191768",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "P.-A. Duverne, S. Hoang, T. Dal Canton, S. Antier",
+      "doi": "10.1103/physrevd.110.102002",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 5,
+        "is_oa": true,
+        "venue": "Physical review. D/Physical review. D."
+      },
+      "native_id": "https://openalex.org/W4404465509",
+      "pillar": "literature",
+      "published_date": "2024-11-18",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Gravitational-wave data from interferometric detectors like LIGO, Virgo and KAGRA are routinely analyzed by rapid matched-filtering algorithms to detect compact binary merger events and rapidly infer their spatial position, which enables the discovery of associated transients like GRB 170817A and AT2017gfo. One of the critical requirements for finding such…",
+      "tags": [],
+      "title": "Optimizing the low-latency localization of gravitational waves",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/pdf/2312.15457",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Brian Seymour, Yanbei Chen",
+      "doi": "10.1103/yj2l-3hml",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 8,
+        "is_oa": true,
+        "venue": "Physical Review Letters"
+      },
+      "native_id": "https://openalex.org/W4417213897",
+      "pillar": "literature",
+      "published_date": "2026-01-07",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Measurement of gravitational waves can provide precision tests of the nature of black holes and compact objects. In this Letter, we test Giddings' nonviolent nonlocality proposal, which posits that quantum information is transferred via a nonlocal interaction that generates metric perturbations around black holes. In contrast to firewalls, these quantum flu…",
+      "tags": [],
+      "title": "Gravitational-Wave Signatures of Nonviolent Nonlocality",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/pdf/2411.13714",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Maria Catalina Isfan, L. Caramete, A. Caramete, D Tonoiu",
+      "doi": "10.1088/1361-6382/ae1787",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 5,
+        "is_oa": true,
+        "venue": "Classical and Quantum Gravity"
+      },
+      "native_id": "https://openalex.org/W4415530199",
+      "pillar": "literature",
+      "published_date": "2025-11-11",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "The field of gravitational wave (GW) detection is progressing rapidly, with several next-generation observatories on the horizon, including LISA. GW data is challenging to analyze due to highly variable signals shaped by source properties and the presence of complex noise. These factors emphasize the need for robust, advanced analysis tools. In this context…",
+      "tags": [],
+      "title": "Quantum computing tools for fast detection of gravitational waves in the context of LISA space mission",
+      "untrusted_external_metadata": true,
+      "url": "https://doi.org/10.1088/1361-6382/ae1787",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Abhishek Sharma, Soumen Roy, A. S. Sengupta",
+      "doi": "10.1103/physrevd.109.124049",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 15,
+        "is_oa": true,
+        "venue": "Physical review. D/Physical review. D."
+      },
+      "native_id": "https://openalex.org/W4399887780",
+      "pillar": "literature",
+      "published_date": "2024-06-21",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Modeled searches of gravitational wave signals from compact binary mergers rely on template waveforms determined by the theory of general relativity (GR). Once a signal is detected, one generally performs the model agnostic test of GR, either looking for consistency between the GR waveform and data or introducing phenomenological deviations to detect the de…",
+      "tags": [],
+      "title": "Template bank to search for exotic gravitational wave signals from astrophysical compact binaries",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/pdf/2311.03274",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Zhiwei Chen, Youjun Lu",
+      "doi": "10.1088/1674-4527/ae4bad",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 8,
+        "is_oa": true,
+        "venue": "Research in Astronomy and Astrophysics"
+      },
+      "native_id": "https://openalex.org/W7133199704",
+      "pillar": "literature",
+      "published_date": "2026-04-10",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Gravitational Waves (GWs) emitted from distant astrophysical sources can be gravitationally lensed by objects or systems encountered along their propagation paths. Strong astrophysical GW sources include inspiralling and merging stellar-mass compact binaries (stellar-mass binary black holes and binary neutron stars), and intermediate-mass and supermassive-b…",
+      "tags": [],
+      "title": "Gravitational Lensing of Gravitational Waves from Astrophysical Sources: Theory, Detection, and Applications",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/pdf/2605.06321",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Adrian Abac, I. Abouelfettouh, F. Acernese, K. Ackley",
+      "doi": "10.1103/gzrj-mwv3",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 19,
+        "is_oa": true,
+        "venue": "Physical Review Letters"
+      },
+      "native_id": "https://openalex.org/W7160080416",
+      "pillar": "literature",
+      "published_date": "2026-08-13",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "GW240925 and GW250207 are two loud gravitational-wave signals from binary black hole coalescences observed with network signal-to-noise ratios ∼32 and ∼69, respectively, by the LIGO Hanford-LIGO Livingston-Virgo network. Gravitational-wave signals from coalescing binaries have characteristic phase and amplitude evolution predicted by general relativity. The…",
+      "tags": [],
+      "title": "GW240925 and GW250207: Astrophysical Calibration of Gravitational Wave Detectors",
+      "untrusted_external_metadata": true,
+      "url": "https://doi.org/10.1103/gzrj-mwv3",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Kathrin Grunthal, Nataliya K. Porayko, D. J. Champion, M. Krämer",
+      "doi": "10.1051/0004-6361/202555394",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "cited_by_count": 8,
+        "is_oa": true,
+        "venue": "Astronomy and Astrophysics"
+      },
+      "native_id": "https://openalex.org/W4417086808",
+      "pillar": "literature",
+      "published_date": "2026-02-01",
+      "resource_type": "article",
+      "source": "openalex",
+      "summary": "Context. One of the imminent science goals of pulsar timing arrays (PTAs) is the detection of a continuous gravitational wave (CGW) emitted by an individual supermassive black hole binary (SMBHB). SMBHBs that cause CGWs with GW frequencies f GW 10 nHz (high-frequency end of the nano-Hertz GW spectrum) have undergone significant orbital evolution and hence a…",
+      "tags": [],
+      "title": "The role of distant pulsars in the detectability of continuous gravitational waves",
+      "untrusted_external_metadata": true,
+      "url": "https://doi.org/10.1051/0004-6361/202555394",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Marco Roth",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-08-14"
+      },
+      "native_id": "arXiv:2608.14169v1",
+      "pillar": "literature",
+      "published_date": "2026-08-14",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Spectral filtering has been proposed as a route to regularization in quantum generative models: the quantum Fourier transform exposes the amplitude spectrum of a quantum circuit Born machine, and a diagonal filter suppresses the high frequencies associated with finite-sample noise, an operation whose classical counterpart seemingly requires manipulating an exponentially long a…",
+      "tags": [
+        "quant-ph",
+        "cs.LG"
+      ],
+      "title": "Classical Limits of Spectral Filtering in Quantum Generative Models",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2608.14169v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Ruizhe Qian, Xiantao Li",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-11-18"
+      },
+      "native_id": "arXiv:2611.25147v1",
+      "pillar": "literature",
+      "published_date": "2026-11-18",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Diffusion maps generalize principal component analysis (PCA) to nonlinear manifolds, enabling spectral dimensionality reduction, geometric data analysis, and elliptic PDE approximation on point clouds. For large datasets of size $N$, however, classical matrix operations incur prohibitive $\\operatorname{poly}(N)$ scaling, even when extracting low-dimensional spectral features o…",
+      "tags": [
+        "quant-ph",
+        "math.NA"
+      ],
+      "title": "Accelerating Diffusion Maps on a Quantum Computer: Spectral Filtering and Galerkin PDE Solvers",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2611.25147v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Yasuhiro Murakami, Tathagata Ghosh, Soichiro Morisaki",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-03-13"
+      },
+      "native_id": "arXiv:2511.12894v2",
+      "pillar": "literature",
+      "published_date": "2025-11-17",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We present a method for efficiently searching long-duration gravitational wave signals from compact binary coalescences (CBCs). The approach exploits the smooth frequency-domain behavior of ratios between neighboring waveform templates. The matched-filter signal-to-noise ratio (SNR) time series of a data segment is first computed for a reference template, and the SNRs of nearb…",
+      "tags": [
+        "gr-qc",
+        "astro-ph.IM"
+      ],
+      "title": "Efficient Reconstruction of Matched-Filter Signal-to-Noise Ratio Time Series from Nearby Templates for Compact Binary Coalescences Searches",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2511.12894v2",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Urvashi D. Heramun, Mohamed Sabba, Dolnapa Yamano, Christian Bengs",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-02-08"
+      },
+      "native_id": "arXiv:2602.08157v1",
+      "pillar": "literature",
+      "published_date": "2026-02-08",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "A family of double-quantum excitation schemes is described for the solution nuclear magnetic resonance (NMR) of near-equivalent spin-1/2 pairs. These new methods exploit the spinor behaviour of 2-level systems, whose signature is the change of sign of a quantum state upon a $2π$ rotation. The spinor behaviour is used to manipulate the phases of single-quantum coherences, in or…",
+      "tags": [
+        "quant-ph",
+        "physics.chem-ph"
+      ],
+      "title": "Spinor Double-Quantum Excitation in the Solution NMR of Near-Equivalent Spin-1/2 Pairs",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2602.08157v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Sk Mujaffar Hossain, Satadeep Bhattacharjee",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-05-07"
+      },
+      "native_id": "arXiv:2603.13441v3",
+      "pillar": "literature",
+      "published_date": "2026-03-13",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Quantum principal component analysis (qPCA) is commonly formulated as the extraction of eigenvalues and eigenvectors of a covariance-encoded density operator. Yet in many qPCA settings the practical goal is simpler: projection onto the dominant spectral subspace. Here we introduce a projection-first framework, the Filtered Spectral Projection Algorithm (FSPA), which bypasses e…",
+      "tags": [
+        "stat.ML",
+        "cond-mat.mtrl-sci",
+        "cs.LG"
+      ],
+      "title": "Filtered Spectral Projection for Quantum Principal Component Analysis",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2603.13441v3",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Chia-Tso Lai, Andreas Sturm, Jan Schnabel",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-12-04"
+      },
+      "native_id": "arXiv:2612.07634v1",
+      "pillar": "literature",
+      "published_date": "2026-12-04",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We introduce Spectral Recovery Learning (SRL), a framework for measurement-free quantum error correction (QEC) using quantum autoencoders (QAEs). Instead of viewing QEC as a state-recovery problem, SRL reframes it in the Pauli transfer matrix (PTM) representation, where noise attenuates and redistributes information across Pauli modes; recovery then becomes spectral reconstruc…",
+      "tags": [
+        "quant-ph"
+      ],
+      "title": "Spectral Recovery Learning for Measurement-Free Quantum Error Correction",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2612.07634v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Hironmoy Pratihar, Alessandro De Martino, Arijit Kundu",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-08-19"
+      },
+      "native_id": "arXiv:2608.19362v1",
+      "pillar": "literature",
+      "published_date": "2026-08-19",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We study quantum transport through a magnetic barrier in a nodal-line semimetal. When the Fermi energy lies near the nodal ring, the Fermi surface has toroidal geometry. Each cross-section in a plane parallel to the nodal ring consists of two concentric contours, inner and outer, carrying distinct transport channels. We show that a magnetic barrier resolves these two channels:…",
+      "tags": [
+        "cond-mat.mes-hall"
+      ],
+      "title": "Channel-selective magnetic filtering in a nodal-line semimetal",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2608.19362v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Sumit Tapas Chongder",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-11-21"
+      },
+      "native_id": "arXiv:2611.28945v1",
+      "pillar": "literature",
+      "published_date": "2026-11-21",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Practical quantum key distribution (QKD) is secure only while its devices match the assumptions of the security proof, and implementation attacks exploit mismatches while keeping the quantum bit error rate (QBER) low. We formulate attack detection in decoy-state BB84 as a sequential test against the honest-device manifold, the set of receiver statistics an attack-free link can…",
+      "tags": [
+        "quant-ph",
+        "cs.CR"
+      ],
+      "title": "Q-TRACE: Physics-based zero-day attack detection for decoy-state quantum key distribution",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2611.28945v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Jian Xu, Delu Zeng, John Paisley, Qibin Zhao",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-06-18"
+      },
+      "native_id": "arXiv:2606.20183v1",
+      "pillar": "literature",
+      "published_date": "2026-06-18",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Recent quantum vision models-quantum vision transformers and quantum convolutional networks-report two striking but unexplained empirical phenomena: (i) ansatze with more, or more uniformly distributed, entanglement generalize better, and (ii) injecting quantum noise can improve test accuracy rather than degrade it. These observations are currently treated as curiosities, disc…",
+      "tags": [
+        "cs.LG"
+      ],
+      "title": "Effective Dimension Governs Generalization in Quantum Kernel Vision Models",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2606.20183v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Yiming Yu, Xinyu Zhao, Jia-Wen Yu, Ke-Xiong Yan",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-06-30"
+      },
+      "native_id": "arXiv:2606.31011v1",
+      "pillar": "literature",
+      "published_date": "2026-06-30",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Fast qubit readout conventionally encodes state information in a dispersive frequency shift. Here we formulate a linewidth-encoded quantum non-demolition measurement channel in which the qubit state enters the external radiative amplitude, equivalently a state-dependent Lindblad jump operator. Starting from an empty cavity, we show analytically that this dissipative channel im…",
+      "tags": [
+        "quant-ph"
+      ],
+      "title": "Qubit Readout via State-Dependent Radiative Linewidths",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2606.31011v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Jiachen An, Bing Sun, Zhoujian Cao",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-08-29"
+      },
+      "native_id": "arXiv:2508.21746v1",
+      "pillar": "literature",
+      "published_date": "2025-08-29",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We have previously investigated the effect of the gravitational constant variation on the gravitational wave propagation. Pure theoretical analysis indicates that the leading order effect of the gravitational constant variation corrects the amplitude of gravitational waves, and the second order effect corrects the phase of gravitational waves. As the matched filtering techniqu…",
+      "tags": [
+        "gr-qc"
+      ],
+      "title": "The effect of the gravitational constant variation on the phase of gravitational waves",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2508.21746v1",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Yan Cao, Yong-Liang Ma, Yong Tang",
+      "doi": "10.1103/f3hr-q794",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-11-10"
+      },
+      "native_id": "arXiv:2603.28689v4",
+      "pillar": "literature",
+      "published_date": "2026-03-30",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Gravitational-wave displacement memory is a remarkable, ubiquitous prediction of general relativity that has not yet been detected. Unlike the oscillatory components of gravitational waveforms, displacement memory is associated with soft gravitons and provides the leading low-frequency observable of its parent event. Analogous soft signals may also be associated with velocity…",
+      "tags": [
+        "gr-qc",
+        "astro-ph.HE",
+        "hep-ph"
+      ],
+      "title": "Probing soft signals of gravitational-wave memory with space-based interferometers",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2603.28689v4",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Jian-Jun Song, Zhong-Wu Xia, Wen-Hong Ruan, Zu-Cheng Chen",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-11-09"
+      },
+      "native_id": "arXiv:2611.11922v1",
+      "pillar": "literature",
+      "published_date": "2026-11-09",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Extreme-mass-ratio inspirals (EMRIs) pose a major challenge to Bayesian parameter inference because of their complex, highly multimodal likelihood surfaces. Locating narrow high-likelihood regions is particularly difficult without knowledge of the true source parameters, which is unavailable in real observations. We develop a deep-learning-assisted Bayesian inference framework…",
+      "tags": [
+        "gr-qc",
+        "astro-ph.IM",
+        "stat.ML"
+      ],
+      "title": "Deep-Learning-Assisted Bayesian Inference for Extreme-Mass-Ratio Inspirals",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2611.11922v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Bo Liang, Chang Liu, Hanlin Song, Zhenwei Lyu",
+      "doi": "10.34133/research.1055",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-08-19"
+      },
+      "native_id": "arXiv:2508.00348v3",
+      "pillar": "literature",
+      "published_date": "2025-08-01",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "The detection of gravitational waves from extreme-mass-ratio inspirals (EMRIs) in space-based antennas like Taiji and Laser Interferometer Space Antenna promises deep insights into strong-field gravity and black hole physics. However, the complex, highly degenerate, and nonconvex likelihood landscapes characteristic of EMRI parameter spaces pose severe challenges for conventio…",
+      "tags": [
+        "gr-qc",
+        "astro-ph.CO",
+        "astro-ph.IM",
+        "physics.space-ph"
+      ],
+      "title": "Toward Efficient and Accurate EMRI Parameter Estimation: A Machine Learning-Enhanced MCMC Framework",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2508.00348v3",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Gen-Liang Li, Shu-Jie Zhao, Huai-Ke Guo, Jing-Yu Su",
+      "doi": "10.3390/universe11080259",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-11-15"
+      },
+      "native_id": "arXiv:2506.05954v4",
+      "pillar": "literature",
+      "published_date": "2025-06-06",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Accurate parameter estimation(PE) of gravitational waves(GW) is essential for GW data analysis. In extreme mass-ratio inspiral binary(EMRI) systems, orbital eccentricity is a critical parameter for PE. However, current software for for PE of GW often neglects the direct estimation of orbital eccentricity. To fill this gap, we have developed the MatBYIB, a MATLAB-based software…",
+      "tags": [
+        "gr-qc",
+        "astro-ph.IM",
+        "hep-th"
+      ],
+      "title": "MatBYIB: A Matlab-based code for Bayesian inference of extreme mass-ratio inspiral binary with arbitrary eccentricity",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2506.05954v4",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Muhammad Yarahmadi, Amin Salehi",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-06-02"
+      },
+      "native_id": "arXiv:2506.02235v1",
+      "pillar": "literature",
+      "published_date": "2025-06-02",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We investigate the Barrow-Tsallis Holographic Dark Energy (BTHDE) model using both traditional Markov Chain Monte Carlo (MCMC) methods and a Bayesian Physics-Informed Neural Network (PINN) framework, employing a range of cosmological observations. Our analysis incorporates data from Cosmic Microwave Background (CMB), Baryon Acoustic Oscillations (BAO), CMB lensing, Cosmic Chro…",
+      "tags": [
+        "astro-ph.CO",
+        "gr-qc"
+      ],
+      "title": "A Bayesian PINN Framework for Barrow-Tsallis Holographic Dark Energy with Neutrinos: Toward a Resolution of the Hubble Tension",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2506.02235v1",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Shubham Kejriwal, Francisco Duque, Alvin J. K. Chua, Jonathan Gair",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-06-17"
+      },
+      "native_id": "arXiv:2503.01120v2",
+      "pillar": "literature",
+      "published_date": "2025-03-03",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "The upcoming gravitational wave (GW) observatory LISA will measure the parameters of sources like extreme-mass-ratio inspirals (EMRIs) to exquisite precision. These measurements will also be sensitive to perturbations to the vacuum, GR-consistent evolution of sources, which might be caused by astrophysical environments or deviations from general relativity (GR). Previous studi…",
+      "tags": [
+        "gr-qc"
+      ],
+      "title": "Bias-Corrected Importance Sampling for Inferring Beyond-Vacuum-GR Effects in Gravitational-Wave Sources",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2503.01120v2",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Yufeng Wang, Parivesh Priye, Lu Wei, Haibin Ling",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-09-21"
+      },
+      "native_id": "arXiv:2609.14711v2",
+      "pillar": "literature",
+      "published_date": "2026-09-13",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Bayesian quantum tomography requires efficient inference while preserving a posterior fixed by the prior and Born likelihood. Learned transport provides fast amortized samples, but reward tuning can reshape the generated distribution rather than improve exploration of this fixed target. We introduce GRPO-QPS, a target-preserving framework in which GRPO learns proposal behavior…",
+      "tags": [
+        "cs.LG",
+        "quant-ph"
+      ],
+      "title": "GRPO-QPS: Target-Preserving Reinforcement Learning for Quantum Posterior Sampling",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2609.14711v2",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Alicja Polanska, Thibeau Wouters, Peter T. H. Pang, Kaze K. W. Wong",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2024-10-31"
+      },
+      "native_id": "arXiv:2410.21076v2",
+      "pillar": "literature",
+      "published_date": "2024-10-28",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We present an accelerated pipeline, based on high-performance computing techniques and normalizing flows, for joint Bayesian parameter estimation and model selection and demonstrate its efficiency in gravitational wave astrophysics. We integrate the Jim inference toolkit, a normalizing flow-enhanced Markov chain Monte Carlo (MCMC) sampler, with the learned harmonic mean estima…",
+      "tags": [
+        "astro-ph.IM",
+        "astro-ph.HE",
+        "cs.LG",
+        "gr-qc"
+      ],
+      "title": "Accelerated Bayesian parameter estimation and model selection for gravitational waves with normalizing flows",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2410.21076v2",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Renier T. Hough, Robert Rugg, Shambel Sahlu, Amare Abebe",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-02-09"
+      },
+      "native_id": "arXiv:2602.08424v1",
+      "pillar": "literature",
+      "published_date": "2026-02-09",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We present Kosmulator, a modular and vectorised Python framework designed to accelerate the statistical testing of cosmological models. As the theoretical landscape expands beyond standard $Λ$CDM, implementing new expansion histories into traditional Einstein--Boltzmann solvers becomes a significant computational bottleneck. Kosmulator addresses this by leveraging array-native…",
+      "tags": [
+        "astro-ph.CO",
+        "gr-qc"
+      ],
+      "title": "Kosmulator: A Python framework for cosmological inference with MCMC",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2602.08424v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Lokesh Kumar Sharma, Suresh Parekh, Anil Kumar Yadav",
+      "doi": "10.1016/j.nuclphysb.2025.117007",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-11-25"
+      },
+      "native_id": "arXiv:2412.12323v3",
+      "pillar": "literature",
+      "published_date": "2024-12-16",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "This study investigates the evolution of Friedmann-Robertson-Walker (FRW) cosmological models within the $f(Q)$ gravity framework, utilizing a specific $f(Q)$ formulation and a novel Hubble parameter $H(z)$ parameterization to probe the universe's accelerating expansion. A central aspect is the application of advanced machine learning techniques for cosmological parameter esti…",
+      "tags": [
+        "gr-qc",
+        "astro-ph.CO",
+        "astro-ph.HE"
+      ],
+      "title": "Observational constraints using Bayesian statistics and Deep Learning in $f(Q)$ gravity",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2412.12323v3",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Bo Liang, Chang Liu, Hanlin Song, Tianyu Zhao",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-04-08"
+      },
+      "native_id": "arXiv:2604.04957v2",
+      "pillar": "literature",
+      "published_date": "2026-04-03",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Bayesian inference in the physical sciences faces a fundamental challenge: the imperative for high-fidelity physical modeling often clashes with the intrinsic limitations of stochastic sampling algorithms. Complex, high-dimensional parameter spaces expose the universal vulnerability of conventional methods, e.g., Markov Chain Monte Carlo (MCMC), which struggle with the prohibi…",
+      "tags": [
+        "astro-ph.IM",
+        "gr-qc",
+        "physics.data-an"
+      ],
+      "title": "FluxMC: Rapid and High-Fidelity Inference for Space-Based Gravitational-Wave Observations",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2604.04957v2",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Yong-Xin Zhang, Tian-Yang Sun, Chun-Yu Xiong, Song-Tao Liu",
+      "doi": "10.1088/1572-9494/ae8f1e",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-09-30"
+      },
+      "native_id": "arXiv:2602.01319v2",
+      "pillar": "literature",
+      "published_date": "2026-02-01",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "The direct detection of gravitational waves (GWs) by LIGO has confirmed general relativity (GR), but testing GR via GWs requires estimating parameterized post-Einsteinian (ppE) deviation parameters in waveform models. Traditional Bayesian inference methods like Markov chain Monte Carlo (MCMC) provide reliable estimates but suffer from prohibitive computational costs, failing t…",
+      "tags": [
+        "astro-ph.IM",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "title": "Factorized neural posterior estimation for rapid and reliable inference of parameterized post-Einsteinian deviation parameters in gravitational waves",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2602.01319v2",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Junrong Lai, Changhong Li",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-12-02"
+      },
+      "native_id": "arXiv:2612.03520v1",
+      "pillar": "literature",
+      "published_date": "2026-12-02",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Bayesian comparison of nanohertz stochastic gravitational-wave backgrounds (SGWBs) becomes expensive when each astrophysical or cosmological spectrum requires an independent inference calculation. Our previous pulsar-timing-array (PTA) normalizing-flow analysis accelerated model-specific inference, but its SGWB parameter block was tied to a fixed two-parameter spectral interfa…",
+      "tags": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "gr-qc"
+      ],
+      "title": "Train Once, Refit Many: Free-Spectrum Normalizing Flows for Rapid Multi-Model Inference of Stochastic Gravitational-Wave Backgrounds with Pulsar Timing Arrays",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2612.03520v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Zakhro Madraimova, Worldly Knowledge Publishing Centre",
+      "doi": "10.5281/zenodo.21897470",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-08-12",
+        "downloads": 51,
+        "views": 55
+      },
+      "native_id": "zenodo:21897470",
+      "pillar": "archives",
+      "published_date": "2026-08-12",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "This paper presents a model for finding a suitable job candidate using the 4-qubit Grover algorithm . The model uses four criteria: skill, experience, education, and language . Each criterion is represented by one qubit. First, the four qubits are put into a superposition state using Hadamard gates . Then, the oracle operator marks the state ∣1111⟩, which represents a suitable…",
+      "tags": [
+        "Grover algorithm, quantum computing, quantum al…"
+      ],
+      "title": "A QUANTUM COMPUTING MODEL FOR JOB CANDIDATE SELECTION USING A 4-QUBIT GROVER ALGORITHM",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21897470",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Hall, Matthew",
+      "doi": "10.5281/zenodo.14868045",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-02-13",
+        "downloads": 132,
+        "views": 108
+      },
+      "native_id": "zenodo:14868045",
+      "pillar": "archives",
+      "published_date": "2025-02-13",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This paper introduces the concept of gravitational resonance, a theoretical phenomenon in which certain gravitational wave frequencies may exhibit coherent amplification effects. By analyzing data from LIGO, Virgo, and KAGRA, this study explores the possibility that hidden resonance patterns exist within gravitational wave spectra. A mathematical framework integrating general…",
+      "tags": [
+        "Gravitational Resonance",
+        "Gravitational Waves",
+        "LIGO / Virgo / KAGRA",
+        "General Relativity",
+        "Black Hole Mergers",
+        "Quantum Field Theory & Gravity",
+        "Thermodynamics of Spacetime",
+        "Energy Transfer in Gravitational Systems"
+      ],
+      "title": "Gravitational Resonance Implications and Applications",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/14868045",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Topal, Selçuk",
+      "doi": "10.5281/zenodo.24941054",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-12-07",
+        "downloads": 0,
+        "views": 0
+      },
+      "native_id": "zenodo:24941054",
+      "pillar": "archives",
+      "published_date": "2026-12-07",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "Grover Araması (Grover Search) — İDÜ Lab · KuARK eğitsel bilim oyunu, İzmir Demokrasi Üniversitesi. Kuantum Programlama · genlik büyütme ve Grover yinelemeleri (Qiskit) · Quantum Programming · amplitude amplification, Grover iterations (Qiskit) Oyun: https://oyun.idu.edu.tr/?okul=u217&seviye=1 APA (TR): Topal, S. (2026). Grover Araması (Sürüm 10.80.0) [Eğitsel oyun yazılımı].…",
+      "tags": [
+        "İDÜ Lab",
+        "KuARK",
+        "Gamifying Science",
+        "eğitsel oyun",
+        "educational game",
+        "İzmir Demokrasi Üniversitesi"
+      ],
+      "title": "Grover Araması — Grover Search",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/24941054",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Deshmukh, Shivraj",
+      "doi": "10.5281/zenodo.23726284",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-10-28",
+        "downloads": 22,
+        "views": 41
+      },
+      "native_id": "zenodo:23726284",
+      "pillar": "archives",
+      "published_date": "2026-10-28",
+      "resource_type": "presentation",
+      "source": "zenodo",
+      "summary": "A comprehensive technical presentation on gravitational waves from binary compact systems, developed by the GW Group at IISER Bhopal . The slide deck reviews the theoretical foundations of linearized gravity, gauge transformations, Lorenz/TT gauges, wave equations, and transverse-traceless polarizations . It details the generation of radiation via retarded potentials and multi…",
+      "tags": [],
+      "title": "Gravitational Waves in Binaries",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/23726284",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Lee, Taekyung",
+      "doi": "10.5281/zenodo.20520672",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-nc-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-06-03",
+        "downloads": 68,
+        "views": 221
+      },
+      "native_id": "zenodo:20520672",
+      "pillar": "archives",
+      "published_date": "2026-06-03",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This paper addresses the first single-event experimental confrontation of the black-hole Record-Relay framework on GW250114. The earlier Record-Relay sequence developed the interpretation of black holes as record-and-relay stations, derived post-merger relay coordinates, and built detector-facing constraints through stacked gravitational-wave searches. But one question remaine…",
+      "tags": [
+        "black holes",
+        "gravitational waves",
+        "GW250114",
+        "record-relay framework",
+        "horizon coordinate",
+        "direct wave",
+        "frame dragging",
+        "Kerr black hole"
+      ],
+      "title": "A Record-Relay Coordinate Test on GW250114: An Externally Corroborated Horizon Coordinate and a Single-Event Bound on the Entropy-Set Delayed Burst",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/20520672",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Girgaonkar, Raghav",
+      "doi": "10.5281/zenodo.12822956",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-07-25",
+        "downloads": 173,
+        "views": 415
+      },
+      "native_id": "zenodo:12822956",
+      "pillar": "archives",
+      "published_date": "2024",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "This dataset contains a compressed folder of the data and MATLAB scripts used produce relevant figures and candidates for GRITCLEAN: A glitch veto scheme for Gravitational wave data as presented in https://arxiv.org/abs/2401.15237 The codes in this dataset include: A PSO-based matched filtering search pipeline which can be run on either the positive or the negative chirp time…",
+      "tags": [
+        "Gravitational Waves",
+        "Particle Swarm Optimization",
+        "matched-filtering",
+        "glitch"
+      ],
+      "title": "GRITCLEAN Code and Files -- Part 4",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/12822956",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Boris (Krstan) Simić",
+      "doi": "10.5281/zenodo.14253591",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-12-01",
+        "downloads": 1084,
+        "views": 500
+      },
+      "native_id": "zenodo:14253591",
+      "pillar": "archives",
+      "published_date": "2024-11-28",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This extended version of the Infinite Cube Model builds upon the foundational framework introduced in the initial publication, integrating additional insights and mathematical developments. The new contributions address critical unresolved questions in cosmology, including the Hubble tension, the dynamic nature of dark energy, and the black hole information paradox. By concept…",
+      "tags": [
+        "multiverse",
+        "infinite cube",
+        "black holes",
+        "cosmology",
+        "physics",
+        "Hubble tension",
+        "dark energy",
+        "theoretical physics"
+      ],
+      "title": "Extended Analysis of the Infinite Cube Model: Resolving the Hubble Tension, Dark Energy Dynamics, and Inter-Universal Interactions",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/14253591",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Acha, Stefalo",
+      "doi": "10.5281/zenodo.17282841",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-10-07",
+        "downloads": 83,
+        "views": 87
+      },
+      "native_id": "zenodo:17282841",
+      "pillar": "archives",
+      "published_date": "2025-10-07",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This work completes the Quantum Omni–Synthesis (QOS) framework as a testable effective field theory that organizes microphysical and cosmological phenomena into two orthogonal energy channels: implosive (inward, gravitational) and explosive (outward, kinetic and electromagnetic). The paper introduces a two-scalar, scalar–tensor action in the Jordan frame, derives the full fiel…",
+      "tags": [
+        "Quantum Omni–Synthesis",
+        "effective field theory",
+        "scalar–tensor gravity",
+        "quasi-static limits",
+        "modified gravity",
+        "gravitational-wave damping",
+        "post-Newtonian tests",
+        "cosmology"
+      ],
+      "title": "Quantum Omni–Synthesis as an Effective Field Theory: Phenomenological Completion, Cosmological Perturbations, and Constraints",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/17282841",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Vergani, Susanna, Ghirlanda, G., Levan, A.",
+      "doi": "10.5281/zenodo.21841562",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-08-07",
+        "downloads": 49,
+        "views": 90
+      },
+      "native_id": "zenodo:21841562",
+      "pillar": "archives",
+      "published_date": "2026-08-07",
+      "resource_type": "presentation",
+      "source": "zenodo",
+      "summary": "The next generation of gravitational wave detectors will search for sources across a volume 1000 times larger than possible today. They will discover millions of compact-object mergers, along with the first detections of gravitational waves from other sources, including nearby supernovae and rotating neutron stars. Multi-messenger signals will occur when gravitational waves ar…",
+      "tags": [],
+      "title": "Multi-messenger science opportunities with third generation gravitational wave detectors",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21841562",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "inquantio",
+      "doi": "10.5281/zenodo.21287604",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-07-10",
+        "downloads": 54,
+        "views": 60
+      },
+      "native_id": "zenodo:21287604",
+      "pillar": "archives",
+      "published_date": "2026-07-10",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "A study published on bioRxiv demonstrates the first hybrid quantum computing framework combining classical Hamming distance filtering with the Grover quantum search algorithm to overcome bottlenecks in massive genomic data analysis. Utilizing the IBM Qiskit 27-qubit simulator, researchers rapidly and flawlessly identified a 50-nucleotide target sequence of a Cas9-like nuclease…",
+      "tags": [
+        "quantum biology"
+      ],
+      "title": "Recombining Genes with Quantum Computing… Development of the Quantum Biological Block (BioBloQu) Algorithm",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21287604",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Lee, Sungmin",
+      "doi": "10.5281/zenodo.17608173",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-11-14",
+        "downloads": 1320,
+        "views": 1176
+      },
+      "native_id": "zenodo:17608173",
+      "pillar": "archives",
+      "published_date": "2025-11-14",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Title:Planck-Ion Feedback in Finite-Radius Black Holes: A Unified GR–Quantum Operator Approach Ver14 Under a near-infinite rate of contraction, this study presents a new theoretical model that integrates general relativity with quantum curvature effects to avoid central singularities. By providing a refined treatment of curvature–quantum interactions, the model establishes a s…",
+      "tags": [
+        "Gravitational waves, Black holes, Singularity,…"
+      ],
+      "title": "Planck-Ion Feedback in Finite-Radius Black Holes: A Unified GR–Quantum Operator Approach Ver14",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/17608173",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Rall, Werner",
+      "doi": "10.5281/zenodo.22977401",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "agpl-3.0-or-later",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-26",
+        "downloads": 40,
+        "views": 191
+      },
+      "native_id": "zenodo:22977401",
+      "pillar": "archives",
+      "published_date": "2026-09-26",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "A systematic framework for quantum algorithm development covering 20 scientific problem domains with standardized maturity gates, automated validation, resource estimation pipelines, and Azure Quantum integration. Problems are held to explicit maturity gates rather than assumed to pass them: 9 problems are at Stage C, 8 remain at Stage B, and 3 have reached Stage D. All 20 hav…",
+      "tags": [
+        "quantum computing",
+        "quantum algorithms",
+        "resource estimation",
+        "IQAE",
+        "Q#",
+        "Azure Quantum",
+        "benchmarking",
+        "VQE"
+      ],
+      "title": "Quantum Grand Challenges: Systematic Quantum Algorithm Development Across 20 Application Domains",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22977401",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Hall, Matthew",
+      "doi": "10.5281/zenodo.14868023",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-02-15",
+        "downloads": 103,
+        "views": 187
+      },
+      "native_id": "zenodo:14868023",
+      "pillar": "archives",
+      "published_date": "2025-02-13",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Understanding time reversibility in quantum systems is crucial for advancements in quantum computing, high-energy physics, and information retention. Classical thermodynamics enforces an apparent forward arrow of time, while quantum mechanics theoretically allows for time-reversible evolution. However, real-world quantum systems often exhibit irreversible behavior, primarily d…",
+      "tags": [
+        "Time Reversibility",
+        "Open Quantum Systems",
+        "Non-Markovian Dynamics",
+        "Quantum Thermodynamics",
+        "High-Energy Physics",
+        "Entropy and Time Evolution",
+        "Black Hole Information Paradox",
+        "Quantum Memory Effects"
+      ],
+      "title": "Emergent Time Reversibility and Memory Effects in Open Quantum Systems A HOPE Framework Approach",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/14868023",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Mamun, Syed Muntasir",
+      "doi": "10.5281/zenodo.22992017",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-27",
+        "downloads": 27,
+        "views": 22
+      },
+      "native_id": "zenodo:22992017",
+      "pillar": "archives",
+      "published_date": "2026",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "The pursuit of massive foundation models is hindered by the limitations of Maximum Likelihood Estimation (MLE), which struggles with uncertainty quantification and out-of-distribution generalization. The Bayesian framework resolves these deficiencies but is crippled by the \"marginalisation bottleneck\"—the computational intractability of integrating over high-dimensional parame…",
+      "tags": [
+        "AI Architectures & Machine Learning",
+        "Papers, volumes & notes",
+        "AI Architectures & Learning Systems"
+      ],
+      "title": "Quantum Computing for Bayesian Inference: Algorithms, Speedups, Challenges, and Synergies with Scalable Machine Learning (Vol-III)",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22992017",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Mamun, Syed Muntasir",
+      "doi": "10.5281/zenodo.22992864",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-27",
+        "downloads": 16,
+        "views": 20
+      },
+      "native_id": "zenodo:22992864",
+      "pillar": "archives",
+      "published_date": "2026",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This review examines the work of Corrado Botta on Bayesian logistic regression implemented via Markov Chain Monte Carlo (MCMC) from scratch, with an application to predicting market stress in financial contexts. The article posits that Bayesian approaches provide superior uncertainty quantification compared to classical maximum likelihood estimation (MLE), particularly in smal…",
+      "tags": [
+        "AI Architectures & Machine Learning",
+        "Anatomical & critical reviews",
+        "AI Architectures & Learning Systems"
+      ],
+      "title": "A Comprehensive Review of Bayesian Logistic Regression with MCMC Inference for Financial Risk Modeling",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22992864",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Zhao, Huilin",
+      "doi": "10.5281/zenodo.24857934",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-12-05",
+        "downloads": 70,
+        "views": 143
+      },
+      "native_id": "zenodo:24857934",
+      "pillar": "archives",
+      "published_date": "2026-12-05",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "内容概要: 计量经济学为社会科学贡献了从含噪数据中估计结构关系、区分信号与随机、在不可实验系统中进行因果推断的有力工具,然而其大厦建立在关系线性、观测独立、观察者外在于系统、不确定性服从经典概率演算这四个承重假设之上。在由互动参与人、高维数据与反身性市场构成的现实经济中,这些假设反复导致系统性失败。 本书是首部系统重建计量经济学推断基础的量子计量经济学专著。作者主张经济现实的形式结构具有量子 — 关系性质,并将希尔伯特空间、状态矢量、叠加、纠缠、干涉与测量坍缩的量子演算正式引入估计与推断,而非停留于物理隐喻:量子回归把最小二乘推广为态空间投影,量子似然以玻恩规则替换经典概率,干涉项能够刻画顺序效应与析取效应,纠缠度量则刻画不可分解的关联。每一个量子机制都承担真实的推断工作,并把经典结果严格保留为退相干、零相位、单本征态极限。 全书分为六部分、三十章…",
+      "tags": [
+        "量子经济学教材"
+      ],
+      "title": "量子计量经济学(Quantum Econometrics)",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/24857934",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Morales Oreamuno, Maria Fernanda",
+      "doi": "10.5281/zenodo.23394085",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "mit-license",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-10-16",
+        "downloads": 8,
+        "views": 25
+      },
+      "native_id": "zenodo:23394085",
+      "pillar": "archives",
+      "published_date": "2026-10-15",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "Python code to reproduce the results and figures of the manuscript \"How Much Can Random-Field Dimensionality Be Reduced for Surrogate-Based Bayesian Contaminant Source Identification in Heterogeneous Aquifers?\" (Morales Oreamuno et al.). It contains a fork of the BayesValidRox package (MIT, F. Mohammadi) with an added GPyTorch Gaussian process emulator, the package `mf_post_pr…",
+      "tags": [],
+      "title": "Code for: How Much Can Random-Field Dimensionality Be Reduced for Surrogate-Based Bayesian Contaminant Source Identification?",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/23394085",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Liu, Mingliang",
+      "doi": "10.5281/zenodo.17958937",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-12-17",
+        "downloads": 131,
+        "views": 208
+      },
+      "native_id": "zenodo:17958937",
+      "pillar": "archives",
+      "published_date": "2025-12-17",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "This repository contains implementations of various sampling and optimization methods for solving inverse problems, particularly focusing on Bayesian inference and uncertainty quantification. The project demonstrates different approaches ranging from classical MCMC methods to modern variational inference techniques.",
+      "tags": [],
+      "title": "Tutorials of Bayesian inversion methods",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/17958937",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Singh, Raju",
+      "doi": "10.5281/zenodo.15699721",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-06-19",
+        "downloads": 67,
+        "views": 127
+      },
+      "native_id": "zenodo:15699721",
+      "pillar": "archives",
+      "published_date": "2025",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Abstract—Purpose—This paper presents a comprehensive Bayesian statistical framework for analyzing server operating system crash probabilities based on hardware health met- rics, component failure patterns, and environmental factors. Methods—We propose hierarchical Bayesian models incorpo- rating prior domain knowledge with real-time monitoring data from diverse server environm…",
+      "tags": [
+        "Bayesian inference",
+        "server reliability",
+        "crash prediction",
+        "hardware failure analysis",
+        "hierarchical modeling",
+        "MCMC",
+        "predictive maintenance"
+      ],
+      "title": "Bayesian Statistical Analysis of Server Operating System Crash Probabilities: A Comprehensive Framework for Hardware Health and Component Failure Assessment",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15699721",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Barido-Sottani, Joëlle, Schwery, Orlando, Warnock, Rachel C. M., Zhang, Chi",
+      "doi": "10.12688/openreseurope.16679.3",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-08-06",
+        "downloads": 78,
+        "views": 56
+      },
+      "native_id": "zenodo:13234292",
+      "pillar": "archives",
+      "published_date": "2024-08-05",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Phylogenetic estimation is, and has always been, a complex endeavor. Estimating a phylogenetic tree involves evaluating many possible solutions and possible evolutionary histories that could explain a set of observed data, typically by using a model of evolution. Values for all model parameters need to be evaluated as well. Modern statistical methods involve not just the estim…",
+      "tags": [
+        "Bayesian phylogenetic inference",
+        "MCMC",
+        "troubleshooting",
+        "phylogenetic inference software",
+        "fossilized birth-death",
+        "total-evidence",
+        "BEAST2",
+        "MrBayes"
+      ],
+      "title": "Practical guidelines for Bayesian phylogenetic inference using Markov chain Monte Carlo (MCMC)",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/13234292",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Barido-Sottani, Joëlle, Schwery, Orlando, Warnock, Rachel C. M., Zhang, Chi",
+      "doi": "10.12688/openreseurope.16679.2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-06-29",
+        "downloads": 80,
+        "views": 47
+      },
+      "native_id": "zenodo:12590980",
+      "pillar": "archives",
+      "published_date": "2024-06-28",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Phylogenetic estimation is, and has always been, a complex endeavor. Estimating a phylogenetic tree involves evaluating many possible solutions and possible evolutionary histories that could explain a set of observed data, typically by using a model of evolution. Modern statistical methods involve not just the estimation of a tree, but also solutions to more complex models inv…",
+      "tags": [
+        "Bayesian phylogenetic inference",
+        "MCMC",
+        "troubleshooting",
+        "phylogenetic inference software",
+        "fossilized birth-death",
+        "total-evidence",
+        "BEAST2",
+        "MrBayes"
+      ],
+      "title": "Practical guidelines for Bayesian phylogenetic inference using Markov Chain Monte Carlo (MCMC)",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/12590980",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Seyboldt, Adrian, PyMC Developers",
+      "doi": "10.5281/zenodo.20742996",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "mit-license",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-06-18",
+        "downloads": 211,
+        "views": 1009
+      },
+      "native_id": "zenodo:20742996",
+      "pillar": "archives",
+      "published_date": "2026-06-18",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "A fast sampler for Bayesian posteriors, wrapping nuts-rs.",
+      "tags": [
+        "NUTS",
+        "Bayesian inference",
+        "MCMC"
+      ],
+      "title": "nutpie",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/20742996",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Montenegro, Mauro Alfonso",
+      "doi": "10.5281/zenodo.16820742",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-08-12",
+        "downloads": 297,
+        "views": 386
+      },
+      "native_id": "zenodo:16820742",
+      "pillar": "archives",
+      "published_date": "2025-08-13",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "Repository containing the Python code, processed data, posterior samples, and results tables used to reproduce all figures and tables in the paper “Dual Time Cosmology: A Unified Framework and Comparison with ΛCDM.” See README.md for details and instructions. Software is released under the MIT License; generated data files are provided under CC BY 4.0. The raw third‑party data…",
+      "tags": [
+        "cosmology",
+        "Bayesian Inference",
+        "MCMC",
+        "Dual Time Cosmology",
+        "Lambda CDM"
+      ],
+      "title": "Data and Code for Dual Time Cosmology: A Unified Framework and Comparison with ΛCDM",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/16820742",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Kober-Czerny, Manuel",
+      "doi": "10.5281/zenodo.14535086",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "mit-license",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-12-20",
+        "downloads": 53,
+        "views": 227
+      },
+      "native_id": "zenodo:14535086",
+      "pillar": "archives",
+      "published_date": "2024-12-20",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "Some minor bugs have been removed for release of our paper",
+      "tags": [],
+      "title": "Assessing TRPL with Bayesian Inference and MCMC",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/14535086",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/fn92b_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-18"
+      },
+      "native_id": "osf:fn92b_v1",
+      "pillar": "archives",
+      "published_date": "2026-11-18",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Since Roman antiquity, artisans have sawn marble blocks into mirror-image pairs and mounted them side by side (book-matching, opus sectile symmetricum), a costly wager that irregular symmetry makes veined stone more beautiful. The wager has never been tested. What does this imperfect symmetry do to a beholder? In two eye-tracking studies (N = 128), viewers inspected and rated…",
+      "tags": [
+        "ambient and focal viewing",
+        "amimetic perception",
+        "book-matched marble",
+        "book-matching",
+        "cognitive art history",
+        "empirical aesthetics",
+        "eye tracking",
+        "mimetic perception"
+      ],
+      "title": "Imperfect symmetry in book-matched marble prolongs mirror probing and ambient viewing but divides aesthetic judgement",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/fn92b_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/mdu9q_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-09-30"
+      },
+      "native_id": "osf:mdu9q_v1",
+      "pillar": "archives",
+      "published_date": "2026-09-30",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Youths admitted to compulsory institutional care represent a particularly vulnerable population with substantial behavioral, social, and health-related needs. However, evidence on their long-term outcomes relative to other high-risk youths, and on when adverse outcomes emerge following discharge, remains limited. We examined the characteristics of youths admitted to compulsory…",
+      "tags": [
+        "out-of-home care residential care substance use…"
+      ],
+      "title": "Adverse Outcomes Among Youths Admitted to Compulsory Institutional Care: A Swedish Matched Cohort Study",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/mdu9q_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/5cda8_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-10-02"
+      },
+      "native_id": "osf:5cda8_v1",
+      "pillar": "archives",
+      "published_date": "2026-10-02",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Purpose: Previous research on communication development in school-age children with visual impairment identified structural language as an area of relative strength and pragmatic language as an area of relative weakness. However, these studies included children who had some visual experience and predated the COVID-19 pandemic and pervasive child screen use, both of which affec…",
+      "tags": [
+        "blindness",
+        "communication development",
+        "language development",
+        "pragmatic language",
+        "spontaneous language",
+        "visual impairment"
+      ],
+      "title": "Communication Profiles in School-Age Children with Congenital Blindness: A Matched Comparison Study",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/5cda8_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/276rd_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-09-28"
+      },
+      "native_id": "osf:276rd_v1",
+      "pillar": "archives",
+      "published_date": "2026-09-28",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Validation of LLM-generated “silicon samples” has progressed from marginal distributions to multivariate structure, but aggregate diagnostics do not establish whether the estimands on which social-scientific conclusions depend are preserved. Our estimand-matched audit asks whether the same demographic regression fitted to human and silicon responses from identical Chinese Gene…",
+      "tags": [
+        "algorithmic fidelity",
+        "China",
+        "Chinese General Social Survey",
+        "computational social science",
+        "estimand-matched validation",
+        "large language models",
+        "public opinion",
+        "survey simulation"
+      ],
+      "title": "Beyond Marginal Fidelity: An Estimand-Matched Audit of LLM-Simulated Chinese Public Opinion",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/276rd_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/y65d4_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-09-09"
+      },
+      "native_id": "osf:y65d4_v2",
+      "pillar": "archives",
+      "published_date": "2026-09-09",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "People increasingly turn to LLM chatbots for emotional support, but little research compares that support with human support in the same framework. We distinguish cognitive-symbolic support (articulation, validation, reframing), which a language model can deliver, from embodied-relational support (reciprocal presence, co-regulation, being understood by a real other), which it…",
+      "tags": [
+        "attunement",
+        "behavior",
+        "chatbots",
+        "distress",
+        "emotional support",
+        "emotion regulation",
+        "LLMs",
+        "mixed methods"
+      ],
+      "title": "Recalled Emotion Regulation in Matched Human and LLM Chatbot Support Episodes",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/y65d4_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/kq54p_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-08-30"
+      },
+      "native_id": "osf:kq54p_v2",
+      "pillar": "archives",
+      "published_date": "2026-08-30",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "In networks built from questionnaire data, a pooled edge correlation — the correlation of one item pair — is an average over respondents: the same value can arise from weak coupling in everyone, strong coupling in a coherent minority, or accidental co-endorsement by scattered, mutually unrelated subsets. Pooled network pipelines cannot tell these apart. We introduce an edge-le…",
+      "tags": [
+        "carrier-weighted networks",
+        "community detection",
+        "exploratory graph analysis",
+        "network psychometrics",
+        "respondent heterogeneity"
+      ],
+      "title": "Carrier-Weighted Networks: Separating Coherent Minority Structure from Incoherent Edges with Matched Pooled Correlations",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/kq54p_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/q7byw_v3",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-07-04"
+      },
+      "native_id": "osf:q7byw_v3",
+      "pillar": "archives",
+      "published_date": "2026-07-04",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Researchers using Bayesian hypothesis testing in binomial generalized linear models (GLMs; for instance, logistic regression for accuracy data) need priors on regression coefficients, but no widely adopted default framework exists. The nonlinear link function creates a prior-link interaction: priors that appear reasonable on the coefficient scale can imply implausible distribu…",
+      "tags": [
+        "Bayes Factors",
+        "Bayesian Statistics",
+        "Generalized Linear Models",
+        "Priors"
+      ],
+      "title": "Principled Default Priors for Bayesian Hypothesis Testing in Binomial GLMs: A Matched-Prior Framework with Empirical Evaluation",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/q7byw_v3/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/q7byw_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-07-03"
+      },
+      "native_id": "osf:q7byw_v2",
+      "pillar": "archives",
+      "published_date": "2026-07-03",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Researchers using Bayesian hypothesis testing in binomial generalized linear models (GLMs; for instance, logistic regression for accuracy data) need priors on regression coefficients, but no widely adopted default framework exists. The nonlinear link function creates a prior-link interaction: priors that appear reasonable on the coefficient scale can imply implausible distribu…",
+      "tags": [
+        "Bayes Factors",
+        "Bayesian Statistics",
+        "Generalized Linear Models",
+        "Priors"
+      ],
+      "title": "Principled Default Priors for Bayesian Hypothesis Testing in Binomial GLMs: A Matched-Prior Framework with Empirical Evaluation",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/q7byw_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/xzna5_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-06-25"
+      },
+      "native_id": "osf:xzna5_v1",
+      "pillar": "archives",
+      "published_date": "2026-06-25",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Objective: Military personnel (MP) are at increased risk of mental health problems yet help-seeking remains low. Depression stigma and literacy are potential barriers to help-seeking, but comparative data between MP and the general population (GP) are limited. This study compared depression stigma and literacy between Bundeswehr MP and the GP and examined sociodemographic and…",
+      "tags": [
+        "Depression",
+        "Health Literacy",
+        "Military Personnel",
+        "Social Stigma",
+        "Sociodemographic Factors"
+      ],
+      "title": "Do depression stigma and literacy differ between military personnel and the general population? Evidence from a matched comparison of the German Armed Forces (Bundeswehr) and the general population",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/xzna5_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.35542/osf.io/f4ny3_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-06-15"
+      },
+      "native_id": "osf:f4ny3_v1",
+      "pillar": "archives",
+      "published_date": "2026-06-15",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "This study evaluates the impact of a visual instructional program (ST Math) implemented statewide under the Texas Math Supplemental Curriculum (MSC) initiative during the 2024–2025 school year (p. 1). Utilizing a quasi-experimental matched comparison design aligned with What Works Clearinghouse (WWC) Version 5.0 standards, a treatment sample of 28,310 students meeting the prog…",
+      "tags": [],
+      "title": "Impact of ST Math on Student Achievement spring 2025: Texas Statewide Quasi-Experimental Matched Comparison Study",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/edarxiv/f4ny3_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/q7byw_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-07-02"
+      },
+      "native_id": "osf:q7byw_v1",
+      "pillar": "archives",
+      "published_date": "2026-03-14",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Researchers using Bayesian hypothesis testing in binomial generalized linear models (GLMs; for instance, logistic regression for accuracy data) need priors on regression coefficients, but no widely adopted default framework exists. The nonlinear link function creates a prior-link interaction: priors that appear reasonable on the coefficient scale can imply implausible distribu…",
+      "tags": [
+        "Bayes Factors",
+        "Bayesian Statistics",
+        "Generalized Linear Models",
+        "Priors"
+      ],
+      "title": "Principled Default Priors for Bayesian Hypothesis Testing in Binomial GLMs: A Matched-Prior Framework with Empirical Evaluation",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/q7byw_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.7554/elife.108748.4",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-02-13"
+      },
+      "native_id": "osf:wdvr9_v4",
+      "pillar": "archives",
+      "published_date": "2025-11-10",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Peer reviewers judge the validity and quality of new research. These judgements would ideally be impartial, but some reviewers may give a more favourable review if they are cited in the article because the authors have recognised their work and because citations are a valuable academic currency. Reviewers sometimes request self-citations to their own work, which may be justifi…",
+      "tags": [
+        "journals",
+        "meta-research",
+        "peer review",
+        "self-citations"
+      ],
+      "title": "Peer reviewers altered their recommendation based on whether they were cited or wanted to be cited. A matched study of open peer review at four journals.",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/wdvr9_v4/",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/uv4bs_v7",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-12-05"
+      },
+      "native_id": "osf:uv4bs_v7",
+      "pillar": "archives",
+      "published_date": "2026-12-05",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Racial disparity in imprisonment can be expressed on a relative scale, as the Black/White rate ratio, or on an absolute scale, as the Black-minus-White rate gap. They do not always agree, and both come from the Black and White rates, which show how heavily each group is imprisoned. A report treating all three as interchangeable leaves readers unsure what its number measures an…",
+      "tags": [
+        "Bayesian multilevel modeling",
+        "felony disenfranchisement",
+        "inequality measurement",
+        "racial disparities in incarceration",
+        "relative and absolute disparity",
+        "state democracy"
+      ],
+      "title": "When Relative and Absolute Disparities Disagree: Joint Bayesian Estimation of Racial Imprisonment Rates",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/uv4bs_v7/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/fh5k6_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-12-01"
+      },
+      "native_id": "osf:fh5k6_v1",
+      "pillar": "archives",
+      "published_date": "2026-12-01",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "The item count technique is an important survey methodology for collecting information on sensitive topics in the social sciences. However, existing statistical models for analyzing item count technique (ICT) data are highly inefficient and/or biased under most conditions found in practice. We advance a Bayesian framework for analyzing ICT data, unifying inference for many exi…",
+      "tags": [
+        "abortion",
+        "data and methods",
+        "family planning",
+        "fertility",
+        "privacy protection",
+        "sensitive questions",
+        "social desirability bias",
+        "survey methodology"
+      ],
+      "title": "Bayesian Statistical Models for Item Count Data",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/fh5k6_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/nwg73_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-30"
+      },
+      "native_id": "osf:nwg73_v1",
+      "pillar": "archives",
+      "published_date": "2026-11-30",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Human preferences often peak at intermediate levels of novelty. Optimal arousal has been attributed to the information gained from a single observation, which is an inverted-U function of surprise when the learner allows for outliers. However, learning involves repeated observations that change the learner’s uncertainty. We examined a Bayesian learner that weights successive o…",
+      "tags": [],
+      "title": "Optimal Arousal for Sustained Learning: Critical Uncertainty and Hypothesis Switching in Outlier-Robust Bayesian Inference",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/nwg73_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/gfp47_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-27"
+      },
+      "native_id": "osf:gfp47_v1",
+      "pillar": "archives",
+      "published_date": "2026-11-27",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Context. The local (late-Universe) measurements of the Hubble constant disagree with the value inferred from the early Universe under ΛCDM. Whether the disagreement reflects new physics or an unrecognised systematic error depends on how heterogeneous and how correlated the local measurements are, questions that are routinely addressed in research synthesis outside astronomy. A…",
+      "tags": [],
+      "title": "How large must a shared systematic be to explain the Hubble tension? A hierarchical Bayesian tipping-point meta-analysis of late-Universe H0 measurements",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/gfp47_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/sywbh_v3",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-23"
+      },
+      "native_id": "osf:sywbh_v3",
+      "pillar": "archives",
+      "published_date": "2026-11-23",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "In this tutorial, we give a comprehensive, step-by-step guide for implementing the Bayesian Double Exponential Model (BDEM) in the popular Bayesian software Stan. The BDEM is a statistical tool designed to disentangle retest effects from true longitudinal cognitive change and to quantify individual differences in high-frequency repeated cognitive assessment data, typically col…",
+      "tags": [
+        "cognitive psychometrics",
+        "retest learning"
+      ],
+      "title": "Mitigating Retest Effects in High-Frequency Cognitive Assessment Data: A Tutorial on the Bayesian Double Exponential Model in Stan",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/sywbh_v3/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/ae4sv_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-20"
+      },
+      "native_id": "osf:ae4sv_v1",
+      "pillar": "archives",
+      "published_date": "2026-11-20",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Background Perception of external (exteroceptive) and internal (interoceptive) sensory information is critical for a coherent sense of self, others, and the world. Perception depends on the accuracy and precision of sensory beliefs. Predictive processing models propose that altered sensory beliefs contribute to schizophrenia-spectrum disorders (SZ). However, exteroception and…",
+      "tags": [],
+      "title": "Hierarchical Bayesian models of cardiac interoception in schizophrenia-spectrum disorders with the Heart Rate Discrimination task",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/ae4sv_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/rgcqj_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-14"
+      },
+      "native_id": "osf:rgcqj_v2",
+      "pillar": "archives",
+      "published_date": "2026-11-14",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Cognitive decline in older adulthood is a pressing global concern, prompting growing interest in scalable behavioral interventions. Exergames, which integrate physical activity and cognitively engaging tasks, have emerged as a promising approach to support cognitive health in aging. This Bayesian meta-analysis synthesizes 48 studies (181 effects; N = 2,605) on adults aged 50+,…",
+      "tags": [],
+      "title": "Impact of Exergames on Cognition in Midlife and Older Age: A Bayesian Meta-Analysis",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/rgcqj_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/u6qgc_v3",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-12"
+      },
+      "native_id": "osf:u6qgc_v3",
+      "pillar": "archives",
+      "published_date": "2026-11-12",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "A common challenge in multilevel modeling is determining which predictors should have random effects, especially in educational and psychological research where several theoretically plausible model specifications exist. Choosing a single specification ignores information from the alternatives and can lead to understated uncertainty in later inference. Popular Bayesian ensembl…",
+      "tags": [
+        "BART",
+        "Bayesian ensemble learning",
+        "large-scale assessments",
+        "random effects specification",
+        "varying coefficient models"
+      ],
+      "title": "Bayesian Predictive Ensembles for Random Effects Specification Uncertainty: Capturing Individual Heterogeneity in Large-Scale Assessments",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/u6qgc_v3/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/nxdfy_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-12"
+      },
+      "native_id": "osf:nxdfy_v2",
+      "pillar": "archives",
+      "published_date": "2026-11-12",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "A new meta-analysis (Teng, 2026) has shown that genAI has a strong impact on writing with similar effects as another recent meta-analysis (Dong, 2026). The current analysis instead shows a much weaker effect after correcting for entry errors and heterogeneity.",
+      "tags": [
+        "AI",
+        "genAI",
+        "generativeAI",
+        "literacy",
+        "meta-analysis",
+        "r",
+        "robma",
+        "robustness"
+      ],
+      "title": "Can GenAI Boost Writing Scores? Another Robust Bayesian Meta-Analysis (RoBMA) of Writing Ability",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/nxdfy_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/s6cb3_v3",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-10"
+      },
+      "native_id": "osf:s6cb3_v3",
+      "pillar": "archives",
+      "published_date": "2026-11-10",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "In large-scale educational assessment, students’ academic outcomes can evolve over time, due to various effect modifiers. For instance, parents’ education level, a common modifier, has been found to have time-varying effects on children’s test scores, leading to heterogeneous academic trajectories. To model these varying trajectories, parametric models like hierarchical linear…",
+      "tags": [],
+      "title": "Bayesian Treed Regressions for Estimating Heterogeneous Trajectories of Test Scores in Large-scale Educational Assessments",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/s6cb3_v3/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/mnw7e_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-09"
+      },
+      "native_id": "osf:mnw7e_v1",
+      "pillar": "archives",
+      "published_date": "2026-11-09",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "European debate about Russian “hybrid war” tends to collapse three different questions into one: whether Russia is conducting hostile activity below the threshold of armed conflict, whether that activity forms a centrally coordinated campaign, and whether a given incident was directed by the Russian state. This article develops and applies a Bayesian framework that keeps these…",
+      "tags": [
+        "attribution",
+        "Bayesian inference",
+        "hybrid warfare",
+        "intelligence analysis",
+        "Russia",
+        "sabotage"
+      ],
+      "title": "Separating Campaign-Level Threat from Incident-Level Attribution: A Bayesian Framework for Assessing Russian Hybrid Operations in Europe",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/mnw7e_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.1017/s0272263125100922",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-07"
+      },
+      "native_id": "osf:wzqxg_v5",
+      "pillar": "archives",
+      "published_date": "2026-11-07",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Traditional regression models typically estimate parameters for a factor F by designating one level as a reference (intercept) and calculating slopes for other levels of F. While this approach often aligns with our research question(s), it limits direct comparisons between all pairs of levels within F and requires additional procedures for generating these comparisons. Moreove…",
+      "tags": [
+        "Bayesian estimation",
+        "multiple comparisons",
+        "second language acquisition"
+      ],
+      "title": "Bayesian estimation in multiple comparisons",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/wzqxg_v5/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "QHS-Theory",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2025-07-29",
+        "forks": 0,
+        "language": "",
+        "pushed_at": "2025-07-29",
+        "stars": 1
+      },
+      "native_id": "QHS-Theory/QHS_LIGO_MatchedFiltering",
+      "pillar": "git",
+      "published_date": "2025-07-29",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "This project builds on the Quantum Harmonic Shift (QHS) theory, which models gravity as an emergent harmonic field. The matched filtering analysis uses LIGO-compatible waveform models to detect structural similarity between solitonic vortex energy and gravitational chirps.",
+      "tags": [],
+      "title": "QHS-Theory/QHS_LIGO_MatchedFiltering",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/QHS-Theory/QHS_LIGO_MatchedFiltering",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "david-f-amorim",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2024-12-03",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2025-03-18",
+        "stars": 0
+      },
+      "native_id": "david-f-amorim/quantum-matched-filtering",
+      "pillar": "git",
+      "published_date": "2025-03-18",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Quantum Matched Filtering",
+      "tags": [],
+      "title": "david-f-amorim/quantum-matched-filtering",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/david-f-amorim/quantum-matched-filtering",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "batuhanyalcin",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2026-12-06",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-12-06",
+        "stars": 0
+      },
+      "native_id": "batuhanyalcin/quantum-matched-filter-plasma-sheath",
+      "pillar": "git",
+      "published_date": "2026-12-06",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Code and data: matched filtering on quantum processors for radar detection through hypersonic plasma sheaths",
+      "tags": [],
+      "title": "batuhanyalcin/quantum-matched-filter-plasma-sheath",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/batuhanyalcin/quantum-matched-filter-plasma-sheath",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "NickJWind",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2026-12-07",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-12-07",
+        "stars": 0
+      },
+      "native_id": "NickJWind/quantum-uplink-noise-mitigation",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Adaptive gating and matched filtering for satellite quantum uplinks (UNSW honours thesis, MATLAB and Python)",
+      "tags": [
+        "matlab",
+        "python",
+        "quantum-communication",
+        "quantum-key-distribution",
+        "satellite",
+        "signal-processing",
+        "simulation"
+      ],
+      "title": "NickJWind/quantum-uplink-noise-mitigation",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/NickJWind/quantum-uplink-noise-mitigation",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "alaagg",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2025-07-05",
+        "forks": 0,
+        "language": "",
+        "pushed_at": "2025-09-01",
+        "stars": 0
+      },
+      "native_id": "alaagg/Smart-cod",
+      "pillar": "git",
+      "published_date": "2025-09-01",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Quantum readout simulation with observer-matched filter (ψ·φ·γ).",
+      "tags": [],
+      "title": "alaagg/Smart-cod",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/alaagg/Smart-cod",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "ChanchalTolani",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2025-08-07",
+        "forks": 0,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2025-08-07",
+        "stars": 0
+      },
+      "native_id": "ChanchalTolani/Quantum-Channel-BER-Simulation-using-CV-QKD",
+      "pillar": "git",
+      "published_date": "2025-08-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Simulated Continuous Variable Quantum Key Distribution (CV-QKD) system in Python using quantum channel modeling, matched filtering, and bit quantization for realistic signal processing. Achieved BER of 0.007 with secure key generation using SHA-256–based privacy amplification.",
+      "tags": [],
+      "title": "ChanchalTolani/Quantum-Channel-BER-Simulation-using-CV-QKD",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/ChanchalTolani/Quantum-Channel-BER-Simulation-using-CV-QKD",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "carpenterma7",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "NOASSERTION",
+      "metrics": {
+        "created_at": "2026-06-23",
+        "forks": 15,
+        "language": "Python",
+        "pushed_at": "2026-06-24",
+        "stars": 57
+      },
+      "native_id": "carpenterma7/lottery_easy",
+      "pillar": "git",
+      "published_date": "2026-06-24",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "历经几年 20+ 种双色球和大乐透预测系统，融合周易、太乙神数、大六壬、梅花易数、紫薇斗数、七政四余、九天玄数、奇门遁甲等、各种深度学习、量子计算、符号回归、贝叶斯推断 | 20+ lottery prediction systems integrating deep learning, quantum computing, symbolic regression, Bayesian inference, and traditional Chinese metaphysics.",
+      "tags": [],
+      "title": "carpenterma7/lottery_easy",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/carpenterma7/lottery_easy",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "himanshu5trpth",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2026-11-12",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-11-13",
+        "stars": 4
+      },
+      "native_id": "himanshu5trpth/Accounting-for-Quantum-Advantage-in-Bayesian-Network-Inference",
+      "pillar": "git",
+      "published_date": "2026-11-13",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Code on when quantum amplitude estimation beats classical likelihood weighting for Bayesian network inference, costed in queries, gates and fault-tolerant resources. Includes benchmarks, an agentic clinical reader tested with 8 local LLMs, and a pre-registered audit. No patient data; MIMIC-IV via PhysioNet.",
+      "tags": [],
+      "title": "himanshu5trpth/Accounting-for-Quantum-Advantage-in-Bayesian-Network-Inference",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/himanshu5trpth/Accounting-for-Quantum-Advantage-in-Bayesian-Network-Inference",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "conradhaupt",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2019-12-12",
+        "forks": 1,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2025-03-14",
+        "stars": 4
+      },
+      "native_id": "conradhaupt/Qiskit-Bayesian-Inference-Module-QCA19-",
+      "pillar": "git",
+      "published_date": "2025-03-14",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "This project was developed for the Qiskit Camp Africa in 2019. It shows that Bayesian Inference can be integrated into Qiskit using the QInfer toolkit. This notebook showcases a proof-of-concept for the Iterative Quantum Phase Estimation circuit where the phase of the unitary is determined through a Sequential Monte-Carlo sampling scheme over an arbitrary prior distribution. T…",
+      "tags": [],
+      "title": "conradhaupt/Qiskit-Bayesian-Inference-Module-QCA19-",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/conradhaupt/Qiskit-Bayesian-Inference-Module-QCA19-",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "docxology",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "NOASSERTION",
+      "metrics": {
+        "created_at": "2026-06-13",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-12-07",
+        "stars": 3
+      },
+      "native_id": "docxology/realizing_emptiness",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Source-grounded finite-surrogate research pipeline for QRFs, active inference, Bayesian model reduction, and bounded quantum and criticality diagnostics, with audited manuscript artifacts.",
+      "tags": [
+        "active-inference",
+        "bayesian-model-reduction",
+        "buddhism",
+        "consciousness",
+        "criticality",
+        "free-energy-principle",
+        "pymdp",
+        "python"
+      ],
+      "title": "docxology/realizing_emptiness",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/docxology/realizing_emptiness",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "danielriverolosa",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2026-09-05",
+        "forks": 0,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2026-09-07",
+        "stars": 1
+      },
+      "native_id": "danielriverolosa/quantum-bayesian-inference-astrobiology",
+      "pillar": "git",
+      "published_date": "2026-09-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Quantum Bayesian Networks (QBN) & QAE in Qiskit for exoplanetary biosignature and technosignature inference on K2-18b (JWST). Quadratic speedup & NISQ ZNE mitigation.",
+      "tags": [
+        "astrobiology",
+        "bayesian-inference",
+        "bayesian-networks",
+        "exoplanets",
+        "jwst",
+        "k2-18b",
+        "master-thesis",
+        "mitiq"
+      ],
+      "title": "danielriverolosa/quantum-bayesian-inference-astrobiology",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/danielriverolosa/quantum-bayesian-inference-astrobiology",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Kikols17",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2025-12-16",
+        "forks": 0,
+        "language": "",
+        "pushed_at": "2026-06-16",
+        "stars": 1
+      },
+      "native_id": "Kikols17/Bayesian_Circuit_Qompiler",
+      "pillar": "git",
+      "published_date": "2026-06-16",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Tool to Encode BNs in Quantum Circuits, and perform inference",
+      "tags": [],
+      "title": "Kikols17/Bayesian_Circuit_Qompiler",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/Kikols17/Bayesian_Circuit_Qompiler",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "AVON257",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "AGPL-3.0",
+      "metrics": {
+        "created_at": "2022-02-17",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2025-04-25",
+        "stars": 1
+      },
+      "native_id": "AVON257/Complex-Valued-Quantum-Neural-Networks",
+      "pillar": "git",
+      "published_date": "2025-04-25",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Attempt at making Complex Valued Neural Networks using Bayesian Inference and Quantum Computing technology",
+      "tags": [],
+      "title": "AVON257/Complex-Valued-Quantum-Neural-Networks",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/AVON257/Complex-Valued-Quantum-Neural-Networks",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Molecular-Electronics-Liverpool",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2026-11-16",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-12-07",
+        "stars": 1
+      },
+      "native_id": "Molecular-Electronics-Liverpool/bayesnegf",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Bayesian inference on single-molecule electronics data for quantum transport. Uses dynamic nested sampling (dynesty) and non-equilibrium Green's functions (NEGF) to parameterise transport models and extract transmission spectra.",
+      "tags": [
+        "bayesian-inference",
+        "current-voltage",
+        "dynamic-nested-sampling",
+        "dynesty",
+        "hamiltonian-learning",
+        "molecular-electronics",
+        "negf",
+        "quantum-transport"
+      ],
+      "title": "Molecular-Electronics-Liverpool/bayesnegf",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/Molecular-Electronics-Liverpool/bayesnegf",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "ShivaPokhrel",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2026-04-24",
+        "forks": 0,
+        "language": "",
+        "pushed_at": "2026-04-24",
+        "stars": 0
+      },
+      "native_id": "ShivaPokhrel/Federated-Quantum-Bayesian-Inference",
+      "pillar": "git",
+      "published_date": "2026-04-24",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "",
+      "tags": [],
+      "title": "ShivaPokhrel/Federated-Quantum-Bayesian-Inference",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/ShivaPokhrel/Federated-Quantum-Bayesian-Inference",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "azimuthadv",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2025-03-05",
+        "forks": 0,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2025-06-03",
+        "stars": 0
+      },
+      "native_id": "azimuthadv/Quantum-Bayesian-inference-for-cybersecurity",
+      "pillar": "git",
+      "published_date": "2025-06-03",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "",
+      "tags": [],
+      "title": "azimuthadv/Quantum-Bayesian-inference-for-cybersecurity",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/azimuthadv/Quantum-Bayesian-inference-for-cybersecurity",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "walidfathallah",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2024-08-26",
+        "forks": 0,
+        "language": "",
+        "pushed_at": "2024-08-26",
+        "stars": 0
+      },
+      "native_id": "walidfathallah/Approximate-Inference-on-Optimized-Quantum-Bayesian-Networks",
+      "pillar": "git",
+      "published_date": "2024-08-26",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "",
+      "tags": [],
+      "title": "walidfathallah/Approximate-Inference-on-Optimized-Quantum-Bayesian-Networks",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/walidfathallah/Approximate-Inference-on-Optimized-Quantum-Bayesian-Networks",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "davidalabintei",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2026-03-13",
+        "forks": 0,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2026-10-13",
+        "stars": 0
+      },
+      "native_id": "davidalabintei/quantum-bayesian-networks-pipeline",
+      "pillar": "git",
+      "published_date": "2026-10-13",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Quantum Bayesian Network Inference for Pipeline SCADA Threat Detection on NISQ Hardware",
+      "tags": [],
+      "title": "davidalabintei/quantum-bayesian-networks-pipeline",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/davidalabintei/quantum-bayesian-networks-pipeline",
+      "year": 2026
+    }
+  ],
+  "items_by_pillar": {
+    "archives": 48,
+    "git": 18,
+    "literature": 36
+  },
+  "offline_mode": false,
+  "query_terms": [
+    "quantum matched filtering amplitude estimation Grover search gravitational waves astronomy",
+    "quantum Bayesian inference MCMC non-Markovian time series QROM"
+  ],
+  "round_id": "gaia_dr4_quantum_algos_20261208",
+  "schema": "ddra.round_scout_packet.v1",
+  "scout_status": "ok",
+  "scouted_at_utc": "2026-12-08T05:44:18.733050Z",
+  "source_statuses": {
+    "arxiv": {
+      "elapsed_s": 1.933,
+      "error": "",
+      "items_count": 24,
+      "pillar": "literature",
+      "query_urls": [
+        "https://export.arxiv.org/api/query?search_query=all%3Aquantum+AND+all%3Amatched+AND+all%3Afiltering+AND+all%3Aamplitude+AND+all%3Aestimation+AND+all%3AGrover+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3Aquantum+AND+all%3Amatched+AND+all%3Afiltering+AND+all%3Aamplitude+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3Aquantum+AND+all%3ABayesian+AND+all%3Ainference+AND+all%3AMCMC+AND+all%3Anon-Markovian+AND+all%3Atime+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3Aquantum+AND+all%3ABayesian+AND+all%3Ainference+AND+all%3AMCMC+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending"
+      ],
+      "status": "ok",
+      "unique_items_count": 24
+    },
+    "github": {
+      "elapsed_s": 2.849,
+      "error": "",
+      "items_count": 18,
+      "pillar": "git",
+      "query_urls": [
+        "https://api.github.com/search/repositories?q=quantum+matched+filtering+amplitude+estimation+Grover+search+gravitational+waves+astronomy+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=quantum+matched+filtering+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=quantum+Bayesian+inference+MCMC+non-Markovian+time+series+QROM+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=quantum+Bayesian+inference+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20"
+      ],
+      "status": "ok",
+      "unique_items_count": 18
+    },
+    "openalex": {
+      "elapsed_s": 2.145,
+      "error": "",
+      "items_count": 12,
+      "pillar": "literature",
+      "query_urls": [
+        "https://api.openalex.org/works?search=quantum+matched+filtering+amplitude+estimation+Grover+search+gravitational+waves+astronomy&per-page=24&sort=relevance_score%3Adesc&filter=publication_year%3A2024-2026",
+        "https://api.openalex.org/works?search=quantum+Bayesian+inference+MCMC+non-Markovian+time+series+QROM&per-page=24&sort=relevance_score%3Adesc&filter=publication_year%3A2024-2026"
+      ],
+      "status": "ok",
+      "unique_items_count": 12
+    },
+    "osf": {
+      "elapsed_s": 6.685,
+      "error": "",
+      "items_count": 24,
+      "pillar": "archives",
+      "query_urls": [
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=quantum+matched+filtering+amplitude+estimation+Grover+search+gravitational+waves+astronomy&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=quantum+matched&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=matched&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=quantum+Bayesian+inference+MCMC+non-Markovian+time+series+QROM&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=quantum+Bayesian&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=Bayesian&page%5Bsize%5D=20"
+      ],
+      "status": "ok",
+      "unique_items_count": 24
+    },
+    "zenodo": {
+      "elapsed_s": 1.961,
+      "error": "",
+      "items_count": 24,
+      "pillar": "archives",
+      "query_urls": [
+        "https://zenodo.org/api/records?q=quantum+matched+filtering+amplitude+estimation+Grover+search+gravitational+waves+astronomy&size=25&sort=bestmatch",
+        "https://zenodo.org/api/records?q=quantum+Bayesian+inference+MCMC+non-Markovian+time+series+QROM&size=25&sort=bestmatch"
+      ],
+      "status": "ok",
+      "unique_items_count": 24
+    }
+  },
+  "sources_queried": [
+    "openalex",
+    "arxiv",
+    "zenodo",
+    "osf",
+    "github"
+  ],
+  "temporal_filter": {
+    "before_date": null,
+    "max_year": 2026,
+    "min_year": 2024,
+    "scope": "publication_and_revision_dates_only_current_citations_snapshot"
+  },
+  "topic": "quantum matched filtering amplitude estimation Grover search gravitational waves astronomy",
+  "total_raw_items": 102,
+  "total_unique_items": 102
+}

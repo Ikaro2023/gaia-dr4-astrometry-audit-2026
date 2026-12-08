@@ -1,0 +1,11 @@
+{
+  "n_total_new_dark": 48,
+  "n_in_20_200d": 27,
+  "n_strict_alias_in_band": 14,
+  "alias_spike_binom_p": 4.6952551862156484e-05,
+  "bh_conf1_alias_rate": "1/26",
+  "n_nonalias_long_period_gems": 20,
+  "n_ms_gems": 11,
+  "n_lmg_gems": 3,
+  "n_ns_gems": 17
+}

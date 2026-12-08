@@ -1,0 +1,22 @@
+# Large raw archive caches (re-downloadable from ESA Gaia DR4 CDN/archive)
+*.parquet
+*.fits
+*.fits.gz
+*.gz
+*.zip
+*.tar
+*.tar.gz
+cdn_cache/
+
+# Build / runtime noise
+__pycache__/
+*.pyc
+*.log
+*.err.log
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "n_real": 41,
+  "n_pad": 64,
+  "q_bits": 4,
+  "n_negative_residuals": 29,
+  "alpha_measured": 5.144029710609542,
+  "max_block_encoding_err": 1.501645899886786e-14,
+  "pass_G13_tol_1e-8": true,
+  "max_err_if_signs_omitted": 0.8056676777266598
+}

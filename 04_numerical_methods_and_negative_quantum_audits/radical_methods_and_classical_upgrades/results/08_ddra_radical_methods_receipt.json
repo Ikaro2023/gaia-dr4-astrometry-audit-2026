@@ -1,0 +1,32 @@
+{
+  "run_utc": "2026-12-08T07:34:16Z",
+  "bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_radical_methods_20261208\\council\\RADICAL_METHODS_DUAL_AUDIT_AND_REMEDIATION_BUNDLE_20261208.md",
+  "bundle_sha256": "902333d3980de0d0d3bb106b054ff26fcb66106bf7ed130c4de2859a35ca6093",
+  "prev_ledger_seq": 143,
+  "prev_ledger_head": "71097108d7671b7d597259c5fc3542b3f6137abed8720bb6b36a75a7221a21c6",
+  "new_ledger_seq": 150,
+  "new_ledger_head": "6b6df22c2bc63bb9eb0c1b294c2607ab35fe248ed00c872932b8fff5cd44dc6d",
+  "entries_added_seq": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150
+  ],
+  "entries_committed": [
+    "seq 144-145: gaia_dr4_exact_schur_nufft_1d_astrometric_periodogram (PROVISIONAL classical)",
+    "seq 146-147: gaia_dr4_hodge_l1_calibration_graph_audit (PROVISIONAL classical diagnostic)",
+    "seq 148: dead_gaia_dr4_quantum_phase_compiled_lcu_qsp_astrometry (DEAD-END)",
+    "seq 149: dead_gaia_dr4_ac_sqd_magnetic_wd_advantage (DEAD-END)",
+    "seq 150: dead_gaia_dr4_apxp_110d_qtda_speedup (DEAD-END literature-based)"
+  ],
+  "verify": {
+    "passed": true,
+    "exists": true,
+    "entries": 150,
+    "chain_head": "6b6df22c2bc63bb9eb0c1b294c2607ab35fe248ed00c872932b8fff5cd44dc6d",
+    "issues": []
+  }
+}

@@ -1,0 +1,7 @@
+# Exclude large cached Gaia DR4 binary parquets & temporary logs while tracking ALL code, pre-registrations, JSON results, & audit dossiers!
+data/*.parquet
+data/riess2021_src/
+__pycache__/
+scripts/__pycache__/
+council/*.err.log
+*.tmp

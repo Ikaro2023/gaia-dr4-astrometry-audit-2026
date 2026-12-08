@@ -1,0 +1,39 @@
+{
+  "note": "PURE READ-ONLY POST-HOC DIAGNOSTIC \u2014 DOES NOT MODIFY PRE-REGISTERED GATE P2-D CLAUSE 3 RESULT (9/295 = 3.05%, FAIL)",
+  "n_total": 295,
+  "prereg_raw_det": 9,
+  "prereg_raw_fpr": 0.030508474576271188,
+  "prereg_raw_wilson95": [
+    0.0161320846083013,
+    0.05695497777369117
+  ],
+  "triggered_ipd_ha_min_med_max": [
+    0.17479607,
+    0.39997482,
+    1.4707409
+  ],
+  "nontriggered_ipd_ha_med_q90_q95": [
+    0.07617925,
+    0.25837885,
+    0.4068718025
+  ],
+  "posthoc_diag_in_scope_10_400": {
+    "k": 7,
+    "N": 295,
+    "fpr": 0.023728813559322035,
+    "w95": [
+      0.011540788884147814,
+      0.04816124912790954
+    ]
+  },
+  "posthoc_diag_ipd_clean_lt0p15_mp_le2": {
+    "k": 0,
+    "N": 229,
+    "retained_frac": 0.7762711864406779,
+    "fpr": 0.0,
+    "w95": [
+      0.0,
+      0.01649810767696531
+    ]
+  }
+}

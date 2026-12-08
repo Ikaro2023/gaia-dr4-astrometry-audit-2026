@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "run_utc": "2026-12-07T21:49:54Z",
+    "method_id": "gaia_dr4_bright_red_zp_chain_v3"
+  },
+  "lmc_nonwd_ms_bridge": {
+    "n_fields_antipodal": 6,
+    "lmc_mid_14_16p5": {
+      "N": 9470,
+      "wmean": 23.043419891179983,
+      "se_formal": 0.1899377557834986,
+      "se_emp": 0.19968297973627125,
+      "med": 23.097106263034547,
+      "chi2_dof": 1.1052473770614653
+    },
+    "lmc_faint_blue_0p15_1p15": {
+      "N": 5537,
+      "wmean": 24.097199640505917,
+      "se_formal": 1.401783353264816,
+      "se_emp": 1.4971661177183357,
+      "med": 24.514060937760103,
+      "chi2_dof": 1.1407177085429507
+    },
+    "lmc_faint_blue_G18_19p5": {
+      "N": 5390,
+      "wmean": 24.120942537169622,
+      "se_formal": 1.4795992198159342,
+      "se_emp": 1.5852662205606862,
+      "med": 24.224454185090103,
+      "chi2_dof": 1.1479321623063452
+    },
+    "dplx_lmc_ms_uas": [
+      -1.0537797493259333,
+      1.5104236744834707
+    ],
+    "dplx_lmc_ms_G18_uas": [
+      -1.0775226459896388,
+      1.5977929410430873
+    ],
+    "field_by_field_antipodal": [
+      {
+        "field": "N",
+        "N_mid": 1794,
+        "plx_mid": 25.553258378149895,
+        "se_mid": 0.43600591007823275,
+        "N_fb": 942,
+        "plx_fb": 22.5529994279988,
+        "se_fb": 3.507065946236049,
+        "dplx_mid_minus_fb": 3.000258950151096,
+        "se_diff": 3.534064615265502
+      },
+      {
+        "field": "S",
+        "N_mid": 1795,
+        "plx_mid": 23.02654434119991,
+        "se_mid": 0.5184622491559155,
+        "N_fb": 896,
+        "plx_fb": 27.058958339955925,
+        "se_fb": 3.8884021024245565,
+        "dplx_mid_minus_fb": -4.032413998756017,
+        "se_diff": 3.922814552580777
+      },
+      {
+        "field": "E",
+        "N_mid": 669,
+        "plx_mid": 24.613425473174477,
+        "se_mid": 0.8517581583328329,
+        "N_fb": 1188,
+        "plx_fb": 28.01709651252987,
+        "se_fb": 3.3398650673031,
+        "dplx_mid_minus_fb": -3.4036710393553946,
+        "se_diff": 3.4467652412193788
+      },
+      {
+        "field": "W",
+        "N_mid": 1655,
+        "plx_mid": 21.324806779282838,
+        "se_mid": 0.4264292110539047,
+        "N_fb": 606,
+        "plx_fb": 27.807013144642855,
+        "se_fb": 5.050795069199867,
+        "dplx_mid_minus_fb": -6.4822063653600175,
+        "se_diff": 5.068764415821054
+      },
+      {
+        "field": "NE",
+        "N_mid": 1790,
+        "plx_mid": 22.882081293210856,
+        "se_mid": 0.4218961924975532,
+        "N_fb": 980,
+        "plx_fb": 22.46887401434415,
+        "se_fb": 3.28887250604654,
+        "dplx_mid_minus_fb": 0.4132072788667074,
+        "se_diff": 3.3158224859411245
+      },
+      {
+        "field": "SW",
+        "N_mid": 1768,
+        "plx_mid": 21.785853501174845,
+        "se_mid": 0.5092502944464405,
+        "N_fb": 926,
+        "plx_fb": 18.75605469528733,
+        "se_fb": 3.598340104167012,
+        "dplx_mid_minus_fb": 3.0297988058875163,
+        "se_diff": 3.6341969357274038
+      }
+    ],
+    "lmc_faint_chromatic_6bins": [
+      {
+        "col_lo": -0.3,
+        "col_hi": 0.2,
+        "col_med": 0.0186433795,
+        "N": 3079,
+        "plx_corr_uas": 19.78340336433134,
+        "se_emp": 1.6391828057440947,
+        "dplx_mid_minus_bin": 3.260016526848645,
+        "se_diff": 1.651300567141984
+      },
+      {
+        "col_lo": 0.2,
+        "col_hi": 0.6,
+        "col_med": 0.29282188,
+        "N": 623,
+        "plx_corr_uas": 37.065431905432966,
+        "se_emp": 5.20247581917333,
+        "dplx_mid_minus_bin": -14.022012014252983,
+        "se_diff": 5.206306554696868
+      },
+      {
+        "col_lo": 0.6,
+        "col_hi": 1.0,
+        "col_med": 0.939440735,
+        "N": 704,
+        "plx_corr_uas": 19.568718295389083,
+        "se_emp": 4.373254666309583,
+        "dplx_mid_minus_bin": 3.4747015957909007,
+        "se_diff": 4.3778110590562145
+      },
+      {
+        "col_lo": 1.0,
+        "col_hi": 1.4,
+        "col_med": 1.1743908,
+        "N": 9896,
+        "plx_corr_uas": 23.609027039641965,
+        "se_emp": 1.010012928284207,
+        "dplx_mid_minus_bin": -0.5656071484619822,
+        "se_diff": 1.0295627264511835
+      },
+      {
+        "col_lo": 1.4,
+        "col_hi": 1.8,
+        "col_med": 1.4466686,
+        "N": 511,
+        "plx_corr_uas": 20.089014032462153,
+        "se_emp": 2.6511883144660833,
+        "dplx_mid_minus_bin": 2.9544058587178306,
+        "se_diff": 2.658697570457736
+      },
+      {
+        "col_lo": 1.8,
+        "col_hi": 2.5,
+        "col_med": 2.0082836,
+        "N": 7,
+        "plx_corr_uas": 40.11187049582296,
+        "se_emp": 53.731517970309376,
+        "dplx_mid_minus_bin": -17.06845060464298,
+        "se_diff": 53.73188901095955
+      }
+    ],
+    "pietrzynski19_abs_check": {
+      "true_plx_uas": 20.16,
+      "diff_uas": 2.883419891179983,
+      "se_tot_with_spat": 5.857539866906273,
+      "z": 0.4922578346364537
+    }
+  },
+  "dr4_astrometric_params_and_dnu_audit": {
+    "allsky_blue_wb_astrometric_params": {
+      "95": 2378
+    },
+    "lmc_nonwd_astrometric_params": {
+      "95": 24440
+    },
+    "note": "In Gaia DR4, astrometric_params == 95 (5p + pseudocolour) is universal across 100% of full-astrometry sources.",
+    "med_delta_nu_eff_wb_qwin": 0.019892649999999956,
+    "med_delta_nu_eff_lmc_qwin": 0.01083545000000008,
+    "slope_dplx_vs_dnu_wb": {
+      "N": 1243,
+      "intercept": -4.201534968247999,
+      "se_int": 3.226342326493085,
+      "slope": 106.49485814156655,
+      "se_slope": 114.05535878896008,
+      "z_slope": 0.9337120085573275,
+      "chi2_dof": 1.0017781205131588
+    },
+    "slope_plx_vs_dnu_lmc": {
+      "N": 5537,
+      "intercept": 24.32872711600641,
+      "se_int": 1.4942801511326738,
+      "slope": 233.0891292491883,
+      "se_slope": 44.61373567679211,
+      "z_slope": 5.224604613651314,
+      "chi2_dof": 1.135324814493821
+    }
+  },
+  "wd_vs_nonwd_ms_equivalence": {
+    "allsky_blue_wb_uas": [
+      -4.769669996900806,
+      3.1682824860013503
+    ],
+    "lmc_pure_ms_uas": [
+      -1.0537797493259333,
+      1.5104236744834707
+    ],
+    "diff_wb_minus_lmcms_uas": -3.7158902475748725,
+    "se_diff_uas": 3.5098993700023717,
+    "z_diff": -1.058688542279308,
+    "diff_G18_sub_uas": [
+      -3.692147350911167,
+      3.548373739271276,
+      -1.0405181703518687
+    ]
+  },
+  "zp_v3_predictions_and_h0_sensitivity": {
+    "allsky_blue_wb_primary": {
+      "zp_off_uas": 13.058041495086455,
+      "se_meas": 5.861658861806269,
+      "se_tot": 8.281397503573412,
+      "h0_sens": {
+        "H0_mw": 75.9908301028246,
+        "H0_mw_se": 1.3970160401911318,
+        "H0_full_se": 1.6618224383342854
+      },
+      "z_vs_stassun16_eb": 0.7468619899238894,
+      "z_vs_groenewegen21_vlbi": -0.04070925515875782
+    },
+    "lmc_pure_ms_0pct_wd": {
+      "zp_off_uas": 9.342151247511582,
+      "se_meas": 5.157752454076215,
+      "se_tot": 7.7990326565240915,
+      "h0_sens": {
+        "H0_mw": 75.40942223509644,
+        "H0_mw_se": 1.3026174857593997,
+        "H0_full_se": 1.5832916074451162
+      },
+      "z_vs_stassun16_eb": 0.465282841657734
+    },
+    "joint_wd_plus_lmcms": {
+      "bridge_uas": [
+        -1.7419107381167684,
+        1.3634148361081222
+      ],
+      "zp_off_uas": 10.030282236302417,
+      "se_meas": 5.116632751762511,
+      "se_tot": 7.771900071180071,
+      "h0_sens": {
+        "H0_mw": 75.51654993680786,
+        "H0_mw_se": 1.303197844407221,
+        "H0_full_se": 1.5837691188009784
+      }
+    }
+  },
+  "gates_Z1_Z4": {
+    "Z1_lmc_ms_precision_and_params_audit": true,
+    "Z2_wd_vs_nonwd_ms_equivalence_le4p5u": true,
+    "Z3_sky_and_lmc_pietrzynski_consistency": true,
+    "Z4_external_stassun16_eb_and_vlbi": true,
+    "ALL_4_GATES_PASS": true
+  }
+}

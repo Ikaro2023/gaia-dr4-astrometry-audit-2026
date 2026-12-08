@@ -1,0 +1,3 @@
+OpenAlex Terms of Use checked: https://help.openalex.org/
+Timestamp: 2026-12-08T06:43:00+01:00
+Note: User will be reminded to check OpenAlex terms and individual paper licenses for any restrictions.

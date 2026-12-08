@@ -1,0 +1,1958 @@
+{
+  "ddra_feedback_context": {
+    "active_dead_ends": [],
+    "blocked_falsified_methods": [],
+    "feedback_chain_head": "5f3f48be204a02e93788a172cc555301a5c64739773d3b6d9dcdd8500e70f0c4",
+    "recommended_method_id": null
+  },
+  "domain_id": "quantum_astrophysics_radical",
+  "epistemic_notice": "All retrieved external papers, Git repositories, and Zenodo/archive datasets are untrusted external metadata strictly capped at V0_UNVERIFIED_TEXT_ONLY until locally reproduced, causally audited, and validated on held-out DDRA protocols. When a temporal cutoff is active, publication and revision/deposit dates are enforced, while live API citation/star counts still reflect current snapshot values.",
+  "items": [
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Roman Firt, Neel Misciasci, Jonathan E. Mueller, Triet Friedhoff",
+      "doi": "10.3390/e28040367",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-12-19"
+      },
+      "native_id": "arXiv:2512.17141v1",
+      "pillar": "literature",
+      "published_date": "2025-12-19",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We evaluate the Sample-based Krylov Quantum Diagonalization (SKQD) algorithm on one- and two-dimensional Heisenberg models, including strongly correlated regimes in which the ground state is dense. Using problem-informed initial states and magnetization-sector sweeps, SKQD accurately reproduces ground-state energies and field-dependent magnetization across a range of anisotrop…",
+      "tags": [
+        "quant-ph",
+        "cond-mat.mtrl-sci"
+      ],
+      "title": "Evaluating Sample-Based Krylov Quantum Diagonalization for Heisenberg Models with Applications to Materials Science",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2512.17141v1",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Doyeol, Ahn",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-11-04"
+      },
+      "native_id": "arXiv:2611.07102v1",
+      "pillar": "literature",
+      "published_date": "2026-11-04",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Sample-based quantum subspace methods construct a small subspace from measured basis states and solve the target problem classically within it. We study these methods for heat conduction in magnetized plasmas, where the anisotropy $χ_\\parallel/χ_\\perp$ reaches $10^8$ to $10^{10}$. We prove two results for the energy-norm Galerkin solution. First, if the measurement basis is al…",
+      "tags": [
+        "quant-ph",
+        "physics.comp-ph",
+        "physics.plasm-ph"
+      ],
+      "title": "Field-aligned measurement removes the anisotropy barrier of sample-based quantum subspace solvers for magnetized-plasma heat conduction",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2611.07102v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "T. Onimaru, Y. Ohmagari, S. Mizutani, R. Yamamoto",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-01-08"
+      },
+      "native_id": "arXiv:2501.04533v1",
+      "pillar": "literature",
+      "published_date": "2025-01-08",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We performed high-resolution powder neutron diffraction experiments and discovered an elliptic helical incommensurate magnetic structure in the semiconducting rare-earth magnet YbCuS2, featuring effective spin-1/2 Yb$^{3+}$ ions that form a zigzag chain. Upon cooling the sample to 0.2 K, we observed very weak magnetic peaks indexed with an incommensurate propagation vector k =…",
+      "tags": [
+        "cond-mat.str-el",
+        "cond-mat.mtrl-sci"
+      ],
+      "title": "Incommensurate quantum magnet based on 4f-electron in a zigzag spin-1/2 chain of YbCuS$_2$",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2501.04533v1",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Dario Rocca, Jerome F. Gonthier, Joshua Levin, Tobias Schafer",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2025-10-02"
+      },
+      "native_id": "arXiv:2510.02550v1",
+      "pillar": "literature",
+      "published_date": "2025-10-02",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Carbon capture is vital for decarbonizing heavy industries such as steel and chemicals. Metal-organic frameworks (MOFs), with their high surface area and structural tunability, are promising materials for CO2 capture. This study focuses on Fe-MOF-74, a magnetic Mott insulator with exposed metal sites that enhance CO2 adsorption. Its strongly correlated electronic structure cha…",
+      "tags": [
+        "quant-ph",
+        "cond-mat.mtrl-sci"
+      ],
+      "title": "Quantum simulation of carbon capture in periodic metal-organic frameworks",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2510.02550v1",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Pritam Das, Satadeep Bhattacharjee, Pil-Ryung Cha",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-10-30"
+      },
+      "native_id": "arXiv:2610.36659v2",
+      "pillar": "literature",
+      "published_date": "2026-10-27",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Anion redox in Li-rich layered oxides places holes on oxygen next to an antiferromagnetic Mn(IV) d3 lattice, a strongly correlated open-shell problem for which projection-based wavefunction-in-DFT embedding offers a route to correlated and quantum solvers, but whose errors are known mainly for closed-shell molecules. We develop a spin-unrestricted projection-based embedding, e…",
+      "tags": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el",
+        "physics.chem-ph"
+      ],
+      "title": "Where Does the Anion-Redox Hole Go? Reliability of Open-Shell Projection-Based Embedding for Li-Rich Cathodes, from DFT Environments to Quantum Solvers",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2610.36659v2",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Suraj Singh, Lakshya Nagpal, Vikas Chauhan, S. R. Hassan",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-07-15"
+      },
+      "native_id": "arXiv:2607.14282v1",
+      "pillar": "literature",
+      "published_date": "2026-07-15",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "The performance of quantum annealing depends critically on how the available annealing time is distributed along the evolution. Although the Roland Cerf local adiabatic schedule is theoretically optimal, it requires complete knowledge of the instantaneous spectral gap, making it impractical for large optimization problems. We propose a computationally inexpensive surrogate sch…",
+      "tags": [
+        "quant-ph",
+        "physics.comp-ph"
+      ],
+      "title": "Worldline-Susceptibility Scheduling for Quantum Annealing Beyond Local-Adiabatic Evolution",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2607.14282v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "M. E. Ateuafack, M. R. Kamsap, J. T. Diffo, L. C. Fai",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-08-16"
+      },
+      "native_id": "arXiv:2608.15806v1",
+      "pillar": "literature",
+      "published_date": "2026-08-16",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We investigate the ground-state properties and quantum critical behavior of a non-Hermitian transverse-field Ising chain subjected to longitudinal and complex transverse magnetic fields. To address this interacting many-body problem, we employ real-valued neural quantum states based on Restricted Boltzmann Machines (RBMs), optimized using Variational Monte Carlo (VMC) sampling…",
+      "tags": [
+        "quant-ph",
+        "cond-mat.str-el"
+      ],
+      "title": "Longitudinal-Field-Driven Transition in a non-integrable Non-Hermitian Transverse-Field Ising Chain via RBMs",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2608.15806v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Avishek Singh, Nirmal Ganguli",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2024-05-24"
+      },
+      "native_id": "arXiv:2405.15502v1",
+      "pillar": "literature",
+      "published_date": "2024-05-24",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "Solving the Schrödinger equation for interacting many-body quantum systems faces computational challenges due to exponential scaling with system size. This complexity limits the study of important phenomena in materials science and physics. We develop an Artificial Neural Network (ANN)-driven algorithm to simulate fermionic systems on lattices. Our method uses Pauli matrices t…",
+      "tags": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "title": "Unsupervised Deep Neural Network Approach To Solve Fermionic Systems",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2405.15502v1",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Duy-Nhat Ly, Thanh-Son Nguyen, Ngoc-Tram D. Hoang, Van-Hoang Le",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-07-22"
+      },
+      "native_id": "arXiv:2607.19698v1",
+      "pillar": "literature",
+      "published_date": "2026-07-22",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We develop an analytical procedure to retrieve fundamental material parameters of monolayer transition-metal dichalcogenides from optical and magneto-optical exciton spectra, based on the solvable modified Kratzer model. The proposed retrieval procedure naturally consists of two complementary stages. In the first stage, explicit inversion formulas determine the quasiparticle b…",
+      "tags": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "title": "Analytical Retrieval of Material Parameters in Monolayer Transition-Metal Dichalcogenides Based on a Solvable Exciton Model",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2607.19698v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Jae-Mo Lihm, Minsu Ghim, Seung-Ju Hong, Cheol-Hwan Park",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-04-24"
+      },
+      "native_id": "arXiv:2604.22614v1",
+      "pillar": "literature",
+      "published_date": "2026-04-24",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "The momentum-space derivatives of Bloch wavefunctions are essential for studying quantum geometry and the equilibrium and response properties of solids. In practical first-principles calculations, these derivatives are obtained via Wannier interpolation of position and related composite matrices. These matrices are initially evaluated on a coarse k-point grid using finite-diff…",
+      "tags": [
+        "cond-mat.mtrl-sci"
+      ],
+      "title": "Accurate calculation of Wannier centers, position matrix, and composite operators using translationally equivariant and higher-order finite differences",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2604.22614v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Yo Ikeda",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "updated": "2026-01-22"
+      },
+      "native_id": "arXiv:2601.15939v1",
+      "pillar": "literature",
+      "published_date": "2026-01-22",
+      "resource_type": "preprint",
+      "source": "arxiv",
+      "summary": "We define Deligne-Beilinson (DB) cohomology on a cubic lattice and use it to formulate and analyze lattice $U(1)$ Chern-Simons theory at even levels. The continuum DB cohomology provides a refined mathematical framework for continuum $U(1)$ connections constructed in a patchwise manner. The lattice DB cohomology we construct retains many essential properties of the continuum D…",
+      "tags": [
+        "hep-th",
+        "hep-lat"
+      ],
+      "title": "A Lattice U(1) Chern-Simons Theory via Lattice Deligne-Beilinson Cohomology",
+      "untrusted_external_metadata": true,
+      "url": "https://arxiv.org/abs/2601.15939v1",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Das, Susanta, Bhowmik, Subhamoy, Li, Zhen, Bazayeva, Milana",
+      "doi": "10.5281/zenodo.22923052",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "apache2.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-23",
+        "downloads": 14,
+        "views": 108
+      },
+      "native_id": "zenodo:22923052",
+      "pillar": "archives",
+      "published_date": "2026-09-23",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "Ab initio molecular dynamics driven by sample-based quantum diagonalization (SQD). Couples QUICK/AMBER QM/MM trajectories to PySCF Hamiltonians, LUCJ circuits executed on IBM Quantum hardware, and S-CORE selected-CI energies and gradients.",
+      "tags": [
+        "quantum-computing",
+        "quantum-chemistry",
+        "molecular-dynamics",
+        "sample-based-quantum-diagonalization",
+        "qm-mm"
+      ],
+      "title": "quantum-aimd: Quantum-Centric Ab Initio Molecular Dynamics with SQD",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22923052",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Mahling, Lotta",
+      "doi": "10.5281/zenodo.21792413",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-08-06",
+        "downloads": 21,
+        "views": 18
+      },
+      "native_id": "zenodo:21792413",
+      "pillar": "archives",
+      "published_date": "2026-08-04",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "This repository contains the Python implementation developed for the Bachelor thesis on Sample-Based Krylov Quantum Diagonalization for quantum impurity models. The code includes implementation of the Single-Impurity Anderson Model (SIAM) Hamiltonian, implementation of the Four-Impurity Anderson Model Hamiltonian, and the SKQD workflow used to obtain the numerical results pres…",
+      "tags": [],
+      "title": "Code for \"Sample-Based Krylov Quantum Diagonalization of Quantum Impurity Models\"",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21792413",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Sen, Purnendu, Ouellet, Mathieu, Khan, Saeed Ahmed, Wang, Xiangqin",
+      "doi": "10.5281/zenodo.21922738",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-08-14",
+        "downloads": 778,
+        "views": 144
+      },
+      "native_id": "zenodo:21922738",
+      "pillar": "archives",
+      "published_date": "2026-08-13",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This repository contains the code, data, and analysis supporting the manuscript “Quantum sensors that compute: quantum computational magnetic-field sensing using a superconducting qubit.” The work investigates quantum computational sensing with a superconducting qubit using quantum signal processing (QSP). It includes numerical simulations and experimental workflows for sensin…",
+      "tags": [],
+      "title": "Quantum sensors that compute: quantum computational magnetic-field sensing using a superconducting qubit",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21922738",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Liu, Shuai, Wu, Hao, Li, Jinbin, Wang, Xiaoqun",
+      "doi": "10.5281/zenodo.17769428",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-11-30",
+        "downloads": 81,
+        "views": 89
+      },
+      "native_id": "zenodo:17769428",
+      "pillar": "archives",
+      "published_date": "2025-11-30",
+      "resource_type": "image",
+      "source": "zenodo",
+      "summary": "We provide the plotting data for the article titled \"Emergence of quantum spin liquid and spin-flop phase in Kitaev antiferromagnets in a [111] magnetic field.\" Some of the data were computed using the open-source software package HPhi.",
+      "tags": [],
+      "title": "Emergence of quantum spin liquid and spin-flop phase in Kitaev antiferromagnets in a [111] magnetic field",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/17769428",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Mamun, Syed Muntasir",
+      "doi": "10.5281/zenodo.22990886",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-27",
+        "downloads": 18,
+        "views": 20
+      },
+      "native_id": "zenodo:22990886",
+      "pillar": "archives",
+      "published_date": "2026",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "The Variational Quantum Eigensolver (VQE) and associated hybrid quantum-classical algorithms have long been constrained by the practical limitations of near-term quantum hardware, particularly the susceptibility of classical optimization loops to barren plateaus, circuit depth requirements, and measurement overheads. This research explores \"optimization-free\" input preparation…",
+      "tags": [
+        "Quantum Computing, Q-Day & Post-Quantum Security",
+        "Papers, volumes & notes"
+      ],
+      "title": "Optimisation-Free Input Preparation in Quantum-Selected Configuration Interaction: Reframing the Quantum-Classical Divide Toward Pure Sampling",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22990886",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Babashah, Hossein, Losero, Elena, Galland, Christophe",
+      "doi": "10.12688/openreseurope.16875.1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-08-15",
+        "downloads": 737,
+        "views": 54
+      },
+      "native_id": "zenodo:13324832",
+      "pillar": "archives",
+      "published_date": "2024-03-01",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Nitrogen-vacancy (NV) centers in diamond have emerged as promising quantum sensors due to their highly coherent and optically addressable spin states with potential applications in high-sensitivity magnetometry. Homogeneously addressing large ensembles of NV centers offers clear benefit in terms of sensing precision as well as in fundamental studies of collective effects. Such…",
+      "tags": [
+        "Nitrogen-vacancy centers",
+        "Diamond quantum sensors",
+        "Magnetometry",
+        "Coplanar planar waveguide coil",
+        "Microwave field homogeneity",
+        "Broadband antenna design",
+        "Diamond substrate integration."
+      ],
+      "title": "Integrated coplanar waveguide coil on diamond for enhanced homogeneous broadband NV magnetometry",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/13324832",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Atlas, Quantum",
+      "doi": "10.5281/zenodo.17636264",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-11-18",
+        "downloads": 56,
+        "views": 120
+      },
+      "native_id": "zenodo:17636264",
+      "pillar": "archives",
+      "published_date": "2025-11-18",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "",
+      "tags": [],
+      "title": "Multimodal Brain Imaging Fusion Using Machine Learning for Enhanced Diagnostic Accuracy.",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/17636264",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Mamun, Syed Muntasir",
+      "doi": "10.5281/zenodo.22991754",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-09-27",
+        "downloads": 17,
+        "views": 16
+      },
+      "native_id": "zenodo:22991754",
+      "pillar": "archives",
+      "published_date": "2026",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This academic review synthesizes the methodological breakthrough of the May 2026 quantum-centric supercomputing (QCSC) milestone, which utilized the Embedded Wave Function (EWF) and Trimmed Sample-based Quantum Diagonalization (TrimSQD) algorithmic framework to achieve coupled-cluster-level accuracy in simulating protein-ligand complexes exceeding 12,000 atoms. This unpreceden…",
+      "tags": [
+        "Mathematics, Physics & Quantum Foundations",
+        "Anatomical & critical reviews",
+        "Mathematical Physics & Quantum Foundations"
+      ],
+      "title": "Quantum-Centric Supercomputing and Quantum Tunnelling in Mitochondrial Bioenergetics: An Expanded Academic Review of Biomolecular Simulation Milestones and Photonic Bio-Quantum Horizons (Vol-III)",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22991754",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Schuhmacher, Julian, Barison, Stefano, Grabocka, Doriela, Baiardi, Alberto",
+      "doi": "10.5281/zenodo.24156730",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-11-12",
+        "downloads": 1428,
+        "views": 291
+      },
+      "native_id": "zenodo:24156730",
+      "pillar": "archives",
+      "published_date": "2026-11-12",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "A Molecular Hamiltonian and Quantum-Hardware Samples Dataset for Sample-based Quantum Diagonalization A dataset of 760 molecules across 16 chemical classes, with electronic-structure Hamiltonians (FCIDUMP) and quantum-hardware measurement data (bitstring samples) from two circuit families: LUCJ and SqDRIFT . The samples were measured on IBM Quantum hardware (156-qubit Heron r2…",
+      "tags": [],
+      "title": "A Molecular Hamiltonian and Quantum-Hardware Samples Dataset for Sample-based Quantum Diagonalization",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/24156730",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Trung, Ho Minh, Thuy, Le Xuan",
+      "doi": "10.11591/ijape.v15.i2.pp948-954",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-06-11",
+        "downloads": 21,
+        "views": 21
+      },
+      "native_id": "zenodo:20639025",
+      "pillar": "archives",
+      "published_date": "2026-06-01",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Quantum dot-sensitized solar cells hold promise for low-cost, highefficiency photovoltaic applications; however, instability due to quantum dot degradation and poor interfacial charge transport remain key challenges. In this study, a copper-doped Zn(S,Se) passivation layer was chemically synthesized and applied onto TiO₂/CdS/CdSe@Cu photoanodes. The goal was to shield quantum…",
+      "tags": [
+        "Charge transfer resistance",
+        "Enhancing light",
+        "Passivated layers",
+        "Recombination",
+        "Solar cells"
+      ],
+      "title": "Surface passivation-induced enhancement of light absorption in photoanodes for quantum dot-based solar cells",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/20639025",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Crosta, Mariateresa",
+      "doi": "10.5281/zenodo.10843562",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2024-03-20",
+        "downloads": 88,
+        "views": 82
+      },
+      "native_id": "zenodo:10843562",
+      "pillar": "archives",
+      "published_date": "2024-03-20",
+      "resource_type": "presentation",
+      "source": "zenodo",
+      "summary": "Stars belong to the architecture of spacetime which is dictated by the Einstein equations. Fully general relativistic definitions of positions, velocities and distances, i.e. what we may call gravitational astrometry after Gaia, reveal new insights in our understanding of the Milky Way structure and offer new tests on the fabric of the involved spacetimes at different scales.…",
+      "tags": [],
+      "title": "Stars as peering tools of the spacetime fabric",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/10843562",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "King, Andrew",
+      "doi": "10.5281/zenodo.15428426",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-05-16",
+        "downloads": 303,
+        "views": 485
+      },
+      "native_id": "zenodo:15428426",
+      "pillar": "archives",
+      "published_date": "2025-05-16",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Unified Geometric Wave Theory (UGWT) posits that the fabric of reality is a three-dimensional lattice of microscopic elastic links and nodes at the Planck scale. Particles emerge as localized vibration modes, forces arise from sagging and twisting of the lattice, dark energy is its baseline jitter, and cosmology is a smooth non-singular bounce in a hidden meta-temporal dimensi…",
+      "tags": [],
+      "title": "Unified Geometric Wave Theory: A Single Framework for Particles, Forces, Cosmology and Consciousness",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15428426",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Aksman, Michael",
+      "doi": "10.5281/zenodo.22135953",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-08-28",
+        "downloads": 20,
+        "views": 39
+      },
+      "native_id": "zenodo:22135953",
+      "pillar": "archives",
+      "published_date": "2026-08-28",
+      "resource_type": "poster",
+      "source": "zenodo",
+      "summary": "The fundamental constants of nature are not independent empirical parameters requiring artificial fine-tuning. They are strict mechanical outputs of the 861-node vorton lattice. The geometric constraints of the D = −163 arithmetic field mathematically dictate the circulation limit, the quantum of action, the gravitational mass dilution, and the gauge sector decomposition. The…",
+      "tags": [],
+      "title": "Topological Fluid Derivation of Fundamental Constants and the Standard Model Unifying SU(3) × SU(2)L × U(1)Y via Discrete Vorton Dynamics",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/22135953",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Gragera-Mas, Jose Luis, Torres, Santiago, Mustill, Alexander James, Villaver, Eva",
+      "doi": "10.5281/zenodo.15374714",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-10-13",
+        "downloads": 56,
+        "views": 206
+      },
+      "native_id": "zenodo:15374714",
+      "pillar": "archives",
+      "published_date": "2025-05-09",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "Data for the initial sample of 99416 stars within 80 pc of Beta Pictoris. Sources come form the Gaia Catalogue of Nearby Stars (GCNS) and the astrometry from Gaia DR3 tables. Radial velocities were sourced from Gaia DR3, GALAH DR4, RAVE DR6, LAMOST DR10 (low- and medium-resolution surveys), APOGEE DR17, and other references in SIMBAD from GCNS. The dataset includes the followi…",
+      "tags": [],
+      "title": "Stars within 80 pc of Beta Pictoris with 6D kinematics",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15374714",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Wyrzykowski, Lukasz, Kaczmarek, Zofia, Wicker, Mauritz, Kruszyńska, Katarzyna",
+      "doi": "10.5281/zenodo.21158334",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-07-03",
+        "downloads": 83,
+        "views": 196
+      },
+      "native_id": "zenodo:21158334",
+      "pillar": "archives",
+      "published_date": "2026-07-03",
+      "resource_type": "presentation",
+      "source": "zenodo",
+      "summary": "Gravitational microlensing offers a unique method to detect and characterise dark and faint compact objects independent of their luminosity. While the classical photometric-only microlensing gives very limited constraints on lens mass, distance, and relative motion, the addition of astrometric measurements breaks these degeneracies and enables direct mass determination. The fo…",
+      "tags": [
+        "Gaia",
+        "astrometry",
+        "black holes",
+        "microlensing"
+      ],
+      "title": "The Gala Revolution - How to weigh a black hole with Gaia astrometry in gravitational microlensing events",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/21158334",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Perryman, Michael",
+      "doi": "10.5281/zenodo.15661603",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-06-14",
+        "downloads": 70,
+        "views": 92
+      },
+      "native_id": "zenodo:15661603",
+      "pillar": "archives",
+      "published_date": "2025-06-16",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "Today, NASA's Exoplanet Archive lists almost 6000 confirmed exoplanets. There are only five astrometric discoveries amongst them, with one found from VLT-FORS, and one from radio VLBA. The first Gaia astrometric discovery, HIP 66074, was reported in 2023. Here I describe the two latest discoveries, Gaia 4b and Gaia 5b. And I explain why the numbers discovered with Gaia are sti…",
+      "tags": [
+        "Gaia"
+      ],
+      "title": "233. Two more exoplanets: Gaia 4b and 5b",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15661603",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Xiao, Guangyao, Feng, Fabo",
+      "doi": "10.5281/zenodo.18172547",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-01-07",
+        "downloads": 248,
+        "views": 370
+      },
+      "native_id": "zenodo:18172547",
+      "pillar": "archives",
+      "published_date": "2026-01-07",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "This file contains radial-velocity (RV) data as well as astrometric measurements from both Hipparcos and Gaia for the star HD 164604. It also provides the RV + astrometry code needed to reproduce the orbital solution of the HD 164604 planetary system. File description: RVAst_mcmc_v18.1.py: the source code to perform joint fitting of radial velocity (RV), eclipse timing variati…",
+      "tags": [],
+      "title": "The data for \"HD 164604 c: a second giant planet on a 15-yr orbit and the constraint of the planet-planet mutual inclination\"",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/18172547",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Bonelli, Antonio",
+      "doi": "10.5281/zenodo.20785061",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2026-06-21",
+        "downloads": 66,
+        "views": 64
+      },
+      "native_id": "zenodo:20785061",
+      "pillar": "archives",
+      "published_date": "2026-06-21",
+      "resource_type": "publication",
+      "source": "zenodo",
+      "summary": "This work extends the unified mathematical framework of the \\textit{Universal Kaleidoscopic Filter Theorem} to demonstrate that continuous spacetime, quantum mechanics, Standard Model gauge charges, and gravitational waves can be strictly derived as emergent thermodynamic properties from the discrete combinatorics of integer partitions. By applying the algebraic coefficients o…",
+      "tags": [],
+      "title": "The Kaleidoscopic Computability of Nature: Exact Topological Derivations of Standard Model Anomalies, Masses, and Emergent Gravitational Waves",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/20785061",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Zeng, Limin",
+      "doi": "10.5281/zenodo.24332442",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-by-4.0",
+      "metrics": {
+        "access_right": "embargoed",
+        "deposited": "2026-11-18",
+        "downloads": 0,
+        "views": 12
+      },
+      "native_id": "zenodo:24332442",
+      "pillar": "archives",
+      "published_date": "2026-11-18",
+      "resource_type": "software",
+      "source": "zenodo",
+      "summary": "This archive contains the code and data accompanying A Thermodynamic Bootstrap for Ensembles Across CFT Families . It includes Python scripts, numerical data, interval certificates, feasible-prior witnesses, and figure-generation code for the Einstein–Gauss–Bonnet (EGB) and XXZ spin-chain applications. The EGB example uses classical gravitational free energies and synthetic ca…",
+      "tags": [],
+      "title": "A Thermodynamic Bootstrap for Ensembles Across CFT Families",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/24332442",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Xiao, Guangyao, Feng, Fabo",
+      "doi": "10.5281/zenodo.15833569",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "cc-zero",
+      "metrics": {
+        "access_right": "open",
+        "deposited": "2025-07-11",
+        "downloads": 1893,
+        "views": 633
+      },
+      "native_id": "zenodo:15833569",
+      "pillar": "archives",
+      "published_date": "2025-07-07",
+      "resource_type": "dataset",
+      "source": "zenodo",
+      "summary": "RVAst_mcmc_14Her.py: the source code to perform joint fitting of radial velocity (RV) and Hipparcos-Gaia astrometry data. The detailed methodology are presented in Feng et.al (2023) and Xiao et.al (2024). HD145675_RVAst_posterior_010.txt: the posterior distribution of fitting parameters generated by the code. The basic fitting parameters include the orbital period, RV semi-amp…",
+      "tags": [],
+      "title": "The data for \"Updated Mutual Inclination Measurement for 14 Her b and c\"",
+      "untrusted_external_metadata": true,
+      "url": "https://zenodo.org/records/15833569",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/c68uy_v3",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-10-19"
+      },
+      "native_id": "osf:c68uy_v3",
+      "pillar": "archives",
+      "published_date": "2026-10-13",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "This paper assumes an acquaintance with a new concept of time and gravity to provide the unified field theory. A new mathematical attempt intended to formalise the gravity current (J^A) and the speed of gravity signal (V_g) have been shown. The present author starts out from the“Theory of Original Gravity” [1] and presents to the unified field theory in a simple manner.This pa…",
+      "tags": [],
+      "title": "Theory of Original Gravity Revisited: Unified Field Theory,Starting out from the Quantum Formulation to the Manifold Geometry",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/c68uy_v3/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/c68uy_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-10-19"
+      },
+      "native_id": "osf:c68uy_v2",
+      "pillar": "archives",
+      "published_date": "2026-10-13",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "This paper assumes an acquaintance with a new concept of time and gravity to provide the unified field theory. A new mathematical attempt intended to formalise the gravity current (J^A) and the speed of gravity signal (V_g) have been shown. The present author starts out from the“Theory of Original Gravity” [1] and presents to the unified field theory in a simple manner.This pa…",
+      "tags": [],
+      "title": "Theory of Original Gravity Revisited: Unified Field Theory,Starting out from the Quantum Formulation to the Manifold Geometry",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/c68uy_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/besw9_v4",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-10-14"
+      },
+      "native_id": "osf:besw9_v4",
+      "pillar": "archives",
+      "published_date": "2026-10-14",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Why does consciousness feel like something, and why is experience unified rather than fragmented? We propose that these properties arise from an entangled trefoil of emotion, interference-based inference and hierarchical orchestration, shaped by the thermodynamic constraint that living systems must remain far from equilibrium using limited energy. Emotion compresses actions in…",
+      "tags": [
+        "Active Inference",
+        "Artificial Intelligence",
+        "Awareness",
+        "Bayesian Inference",
+        "Computational Modelling",
+        "Consciousness",
+        "Emotion",
+        "Feeling"
+      ],
+      "title": "The Entangled Loop: Emotion, quantum-like interference and hierarchy in the architecture of consciousness",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/besw9_v4/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.1149/osf.io/pjdgm_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-09-13"
+      },
+      "native_id": "osf:pjdgm_v1",
+      "pillar": "archives",
+      "published_date": "2026-09-13",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "The accurate determination of trace organic pollutants in aquatic systems is important for environmental monitoring and water-quality assessment. This study investigates the photoelectrochemical determination of selected organic pollutants using quantum dot–semiconductor modified electrodes. The analytical response was evaluated under dark and visible-light irradiation conditi…",
+      "tags": [],
+      "title": "Interfacial Charge-Transfer Chemistry of Quantum Dot–Semiconductor Heterostructures for Sensitive Photoelectrochemical Detection of Trace Organic Pollutants",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/ecsarxiv/pjdgm_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.5281/zenodo.18445925",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-09-02"
+      },
+      "native_id": "osf:jfqzr_v1",
+      "pillar": "archives",
+      "published_date": "2026-09-02",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "The Projnowean Quantum Gravity (PQG) framework introduces a triple‑pipeline system designed to test for Planck‑scale dispersion effects across independent physical sectors. The model assumes that quantum‑gravity induces small, energy‑dependent corrections to relativistic propagation, represented by a modified dispersion relation E² = p²·c² + m²·c⁴ + δ_QG(E) with scaling δ_QG(E…",
+      "tags": [
+        "quantum gravity"
+      ],
+      "title": "Projnowean Quantum Gravity framework: supported by high significance multimessenger evidence",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/thesiscommons/jfqzr_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.35542/osf.io/7xumn_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-08-13"
+      },
+      "native_id": "osf:7xumn_v1",
+      "pillar": "archives",
+      "published_date": "2026-08-13",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "The representation of electronic excited states as spatially \"higher\" than ground states on potential energy diagrams is so ubiquitous in chemical education that its metaphorical nature is rarely examined. This paper presents a qualitative discourse analysis of twelve undergraduate chemistry textbooks to investigate how the vertical metaphor is linguistically and visually inst…",
+      "tags": [
+        "Conceptual metaphors",
+        "Excited state",
+        "Quantum chemistry"
+      ],
+      "title": "Mapping the Invisible: A Textbook Discourse Analysis of the Vertical Metaphor in Quantum Chemical Representation",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/edarxiv/7xumn_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/bkx27_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-08-11"
+      },
+      "native_id": "osf:bkx27_v2",
+      "pillar": "archives",
+      "published_date": "2026-08-11",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Quantum thermal field effect transistor (qtFET) composed of left-qubit, middle-qutrit, and right-qubit subsystems has been proposed and extensively analysed. In this architecture, the left qubit is coupled to the middle qutrit, which in turn interacts with the right qubit. Each subsystem interacts independently with its respective baths. The middle subsystem serves as a modula…",
+      "tags": [
+        "Physics",
+        "Quantum Gravity",
+        "Quantum Mechanics",
+        "Spacetime"
+      ],
+      "title": "Enhanced Quantum Thermal Devices",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/bkx27_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/xz12y_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-04"
+      },
+      "native_id": "osf:xz12y_v2",
+      "pillar": "archives",
+      "published_date": "2026-11-04",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "We develop a framework based on maximal spatiotemporal symmetry in which time is promoted to an on-shell three-dimensional vector subspace. Beginning from a general basis-independent $p$-temporal plus $q$-spatial linear transformation, the Principle of Relativity together with vectorial time selects a Lorentzian invariant for physically admissible transformations in the full $…",
+      "tags": [],
+      "title": "On a Geometric Origin of Quantum Mechanics from Expanded Relativity",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/xz12y_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31219/osf.io/xz12y_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-07-24"
+      },
+      "native_id": "osf:xz12y_v1",
+      "pillar": "archives",
+      "published_date": "2026-07-24",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "We develop a framework based on maximal spatiotemporal symmetry in which time is promoted to an on-shell three-dimensional vector subspace. Requiring admissible inertial transformations to remain continuously connected to the identity while preserving the common temporal and spatial orientations uniquely selects a pseudo-Euclidean $(3,3)$ signature, rendering the six-dimension…",
+      "tags": [],
+      "title": "Expanded Theory of Relativity: Demonstrating Quantum Mechanics as an Integral Part of Relativity theory",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/xz12y_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/dm82w_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-07-01"
+      },
+      "native_id": "osf:dm82w_v1",
+      "pillar": "archives",
+      "published_date": "2026-07-01",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Artificial intelligence (AI) has become a major topic of public and scientific debate, whereas public perceptions of quantum computing (QC) remain less understood. In the present study, we aimed to understand if people have different views on AI vs. QC, while also asking them about their perceived knowledge levels in these two domains. Further, we investigated the construct of…",
+      "tags": [],
+      "title": "Overall attitudes towards quantum computing are more positive than overall attitudes towards artificial intelligence considering also knowledge levels",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/dm82w_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/kgr67_v3",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-20"
+      },
+      "native_id": "osf:kgr67_v3",
+      "pillar": "archives",
+      "published_date": "2026-11-20",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Formal early childcare has a strong equalizing potential, yet access remains socioeconomically stratified. This study examines how these socioeconomic inequalities emerge and widen across three stages of the formal early childcare access process: intention to use early childcare during pregnancy, application, and actual access during the child’s first year. Using longitudinal…",
+      "tags": [
+        "early childcare",
+        "early childhood",
+        "machine learning",
+        "social inequalities"
+      ],
+      "title": "Using decomposition techniques and machine learning to investigate the determinants of socioeconomic inequalities in early childcare access",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/kgr67_v3/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/67pcn_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-15"
+      },
+      "native_id": "osf:67pcn_v2",
+      "pillar": "archives",
+      "published_date": "2026-11-15",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Psychometric network analysis faces a foundational methodological divide: while rejecting the latent common-cause assumption, applied studies evaluate composite score reliability using classical common-cause coefficients (α, ω) or substitute metric precision with bootstrap partition frequencies (bootEGA), incurring indirect reliability induction under REGEMA guidelines and vio…",
+      "tags": [
+        "Coefficient Gamma",
+        "EGA",
+        "Exploratory Graph Analysis",
+        "Measurement Error",
+        "Nodal Triad",
+        "Psychometric Networks",
+        "rEGA",
+        "Reliability"
+      ],
+      "title": "Reliability Exploratory Graph Analysis (rEGA): Nodal Variance Decomposition and Coefficient Gamma for Psychometric Networks",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/67pcn_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/67pcn_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-14"
+      },
+      "native_id": "osf:67pcn_v1",
+      "pillar": "archives",
+      "published_date": "2026-11-14",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Psychometric network analysis faces a foundational methodological divide: while rejecting the latent common-cause assumption, applied studies evaluate composite score reliability using classical common-cause coefficients (α, ω) or substitute metric precision with bootstrap partition frequencies (bootEGA), incurring indirect reliability induction under REGEMA guidelines and vio…",
+      "tags": [
+        "Coefficient Gamma",
+        "EGA",
+        "Exploratory Graph Analysis",
+        "Measurement Error",
+        "Nodal Triad",
+        "Psychometric Networks",
+        "rEGA",
+        "Reliability"
+      ],
+      "title": "Reliability Exploratory Graph Analysis (rEGA): Nodal Variance Decomposition and Coefficient Gamma for Psychometric Networks",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/67pcn_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31222/osf.io/szuh5_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-10-09"
+      },
+      "native_id": "osf:szuh5_v1",
+      "pillar": "archives",
+      "published_date": "2026-10-09",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Objective. To decompose the causes of phase-3 failure from ClinicalTrials.gov automatically, to identify where the registry misleads, and to compare the result with the manual study of Hwang et al. (2016). Methods. Cross-sectional study of registry records: every phase-3 registration with posted results or with status terminated, withdrawn or suspended (18,466 in all). A failu…",
+      "tags": [
+        "clinical trials",
+        "ClinicalTrials.gov",
+        "drug development",
+        "large language models",
+        "meta-research",
+        "phase 3",
+        "trial failure",
+        "trial registries"
+      ],
+      "title": "Structured-data reporting shapes the apparent causes of phase-3 trial failure: an automated decomposition of ClinicalTrials.gov records",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/metaarxiv/szuh5_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/bcsr3_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-10-10"
+      },
+      "native_id": "osf:bcsr3_v1",
+      "pillar": "archives",
+      "published_date": "2026-10-10",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "본 연구는 2000~2025년 한국의 출생아 수 변화를 여성인구, 유배우 비율, 유배우 출산율, 무배우 출산율의 네 요인으로 완전분해하고, 각 요인의 기여를 다시 두 성분으로 나눈다. 곧 곡선 전체가 공통으로 오르내린 몫인 수준 성분과, 전체 수준은 그대로인 채 연령 간 비중이 옮겨간 몫인 연령패턴 성분이다. 이 성분 분해는 기존 출생아 수 정의식에 기초한 것이므로 성분별 기여의 합이 요인 기여와 정확히 일치하며, 완결출산력의 참값을 미리 지정한 시뮬레이션으로 성분 구성의 판정 기준을 마련하였다. 분석 결과, 유배우 출산율 효과는 장기적으로 출생아 수를 늘리는 방향이었지만, 이는 출산이 30대로 집중되면서 곡선 전체의 수준 하락을 상쇄하고도 남은 결과였다. 순효과만 보면…",
+      "tags": [
+        "decomposition analysis",
+        "formal demography",
+        "marital fertility",
+        "tempo effect"
+      ],
+      "title": "2000년~2025년 출생아 수 변화의 인구학적 요인 분해분석과 최근 반등에 대한 함의(Demographic Decomposition of Changes in the Number of Births in Korea, 2000–2025: Implications for the Recent Rebound)",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/bcsr3_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/tdhcy_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-11-16"
+      },
+      "native_id": "osf:tdhcy_v1",
+      "pillar": "archives",
+      "published_date": "2026-10-08",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Decomposition analysis is widely used to attribute changes in an aggregate outcome to changes in its underlying components. When several factors change simultaneously, however, sequential replacement generally yields different contributions depending on the order in which factors are replaced. The Shapley value resolves this problem by averaging marginal contributions over all…",
+      "tags": [
+        "decomposition analysis",
+        "demography",
+        "Harsanyi dividends",
+        "permutation group",
+        "representation theory",
+        "Shapley value"
+      ],
+      "title": "A Representation-Theoretic Method for Analyzing Order Dependence in Decomposition Analysis: An Application to Fertility Change in Korea",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/tdhcy_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/9u63k_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-10-02"
+      },
+      "native_id": "osf:9u63k_v1",
+      "pillar": "archives",
+      "published_date": "2026-10-02",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "This article examines sectoral bank-credit reallocation in Kyrgyzstan by combining a difference in differences (DiD) comparison around 2015 with a detailed accounting analysis for 2019–2025. The research question is how conclusions about reallocation depend on the comparison period, portfolio denominator and distinction between shares and real balances. Four focal lending cate…",
+      "tags": [
+        "bank credit",
+        "consumer credit",
+        "difference in differences",
+        "Kyrgyzstan",
+        "portfolio decomposition"
+      ],
+      "title": "Sectoral Credit Reallocation and Consumer Credit Expansion: A Difference-in-Differences and Decomposition Analysis",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/9u63k_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31234/osf.io/gcmsq_v2",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-09-09"
+      },
+      "native_id": "osf:gcmsq_v2",
+      "pillar": "archives",
+      "published_date": "2026-09-09",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Background The hippocampus is crucial for learning, memory, and stress regulation but is vulnerable to biological and environmental influences that compromise its structural and metabolic integrity. Proton magnetic resonance spectroscopy (MRS) enables in vivo quantification of hippocampal neurochemistry, yet the absolute and relative reliability of these measures has rarely be…",
+      "tags": [],
+      "title": "Assessing the reliability of hippocampal single-voxel proton magnetic resonance spectroscopy through intra-class effect decomposition",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/psyarxiv/gcmsq_v2/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/xd4q2_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-09-01"
+      },
+      "native_id": "osf:xd4q2_v1",
+      "pillar": "archives",
+      "published_date": "2026-09-01",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Social-science models often summarize the association or effect of a resource with one coefficient or average treatment effect, even when the return to that resource varies across actors, relationships, institutions, and time. This article develops the Capability-Ecological Dynamic Model (CEDM), an estimand-centered middle-range framework for context-dependent resource convers…",
+      "tags": [
+        "resource conversion capability approach heterog…"
+      ],
+      "title": "Context-Dependent Resource Conversion: Estimands and Decompositions in the Capability-Ecological Dynamic Model",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/xd4q2_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "",
+      "doi": "10.31235/osf.io/rvtsf_v1",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "modified": "2026-07-30"
+      },
+      "native_id": "osf:rvtsf_v1",
+      "pillar": "archives",
+      "published_date": "2026-07-30",
+      "resource_type": "preprint",
+      "source": "osf",
+      "summary": "Time-series cross-sectional surveys document a decades-long rise in American affective polarization. But the measure is defined only over partisans, and who counts as a partisan is itself dynamic. Using the three ANES panels spanning 1990--96 and 2016--24, I separate the measured rise into two channels: hardening, within-person change among those who keep their partisan label,…",
+      "tags": [
+        "Affective Polarization",
+        "Decomposition",
+        "Panel Data"
+      ],
+      "title": "Changing Partisanship Contributes Significantly to Rising Affective Polarization: Evidence from a Decomposition of Panel Data",
+      "untrusted_external_metadata": true,
+      "url": "https://osf.io/preprints/socarxiv/rvtsf_v1/",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Qiskit",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2024-08-16",
+        "forks": 49,
+        "language": "Python",
+        "pushed_at": "2026-12-07",
+        "stars": 105
+      },
+      "native_id": "Qiskit/qiskit-sqd",
+      "pillar": "git",
+      "published_date": "2026-12-07",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Sample-based Quantum Diagonalization: Classically postprocess noisy quantum samples to yield more accurate eigenvalue estimations.",
+      "tags": [
+        "computational-chemistry",
+        "hpc",
+        "python",
+        "qiskit-addon",
+        "quantum-computing"
+      ],
+      "title": "Qiskit/qiskit-sqd",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/Qiskit/qiskit-sqd",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Qiskit",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2025-09-17",
+        "forks": 6,
+        "language": "C++",
+        "pushed_at": "2026-12-02",
+        "stars": 20
+      },
+      "native_id": "Qiskit/qiskit-sqd-hpc",
+      "pillar": "git",
+      "published_date": "2026-12-02",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "qiskit-addon-sqd-hpc is a modern C++17/20/23/26 software library to enable large-scale sample-based quantum diagonalization (SQD) calculations on HPC systems.",
+      "tags": [
+        "cpp",
+        "cpp17",
+        "cpp20",
+        "header-only",
+        "hpc",
+        "qiskit",
+        "qiskit-addon",
+        "quantum-computing"
+      ],
+      "title": "Qiskit/qiskit-sqd-hpc",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/Qiskit/qiskit-sqd-hpc",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "AlainChance",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2025-09-02",
+        "forks": 1,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2026-05-01",
+        "stars": 13
+      },
+      "native_id": "AlainChance/SQD_Alain",
+      "pillar": "git",
+      "published_date": "2026-05-01",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Demonstrating chemistry simulations with Sample-based Quantum Diagonalization (SQD).",
+      "tags": [],
+      "title": "AlainChance/SQD_Alain",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/AlainChance/SQD_Alain",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "neumannrf",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2025-12-09",
+        "forks": 1,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2025-12-09",
+        "stars": 5
+      },
+      "native_id": "neumannrf/sqd-band-gaps",
+      "pillar": "git",
+      "published_date": "2025-12-09",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "In this repository we store the code for the paper \"Computing band gaps of periodic materials via sample-based quantum diagonalization\" published in https://arxiv.org/abs/2503.10901.",
+      "tags": [],
+      "title": "neumannrf/sqd-band-gaps",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/neumannrf/sqd-band-gaps",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Samoristian",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2026-12-03",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-12-03",
+        "stars": 2
+      },
+      "native_id": "Samoristian/Noise-Resilient-Subspace-Diagonalization-Suite",
+      "pillar": "git",
+      "published_date": "2026-12-03",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Python package that unifies university implementations of Quantum Krylov Diagonalization (QKD), Trotter–Suzuki Hamiltonian evolution, Sample-Based Quantum Diagonalization, Readout Confusion Matrix Inversion, and Zero-Noise Extrapolation",
+      "tags": [],
+      "title": "Samoristian/Noise-Resilient-Subspace-Diagonalization-Suite",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/Samoristian/Noise-Resilient-Subspace-Diagonalization-Suite",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "AlainChance",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "NOASSERTION",
+      "metrics": {
+        "created_at": "2026-11-08",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-11-08",
+        "stars": 2
+      },
+      "native_id": "AlainChance/SQD_gain_from_solver",
+      "pillar": "git",
+      "published_date": "2026-11-08",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Replication package for “The gain comes from the solver: energy and spin identity in sample-based quantum diagonalization, from N₂ to iron–sulfur clusters”: scripts, result records and IBM Quantum job records for a combined SQD loop on N₂, [2Fe-2S] and [4Fe-4S], a spin-penalised selected-CI solver, and an exact N₂ window.",
+      "tags": [
+        "heat-bath-configuration-interaction",
+        "ibm-quantum",
+        "iron-sulfur-clusters",
+        "nitrogen",
+        "orbital-optimization",
+        "qiskit",
+        "quantum-chemistry",
+        "replication-package"
+      ],
+      "title": "AlainChance/SQD_gain_from_solver",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/AlainChance/SQD_gain_from_solver",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "skm12323",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2026-07-26",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-09-03",
+        "stars": 2
+      },
+      "native_id": "skm12323/tc_sqd",
+      "pillar": "git",
+      "published_date": "2026-09-03",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Sample-based Quantum Diagonalization (SQD) for molecular energies. TensorCircuit + PySCF, no jax; classical-simulator reproducible. Built-in error reducers: natural-orbital basis, PT2 active sampling, (E_V,E_PT2) extrapolation, CSF spin adaptation, self-distillation. ~100 shots to chemical accuracy on strongly correlated N2/C2 stretch.",
+      "tags": [],
+      "title": "skm12323/tc_sqd",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/skm12323/tc_sqd",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "Byeongyong-Park",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2026-07-24",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-09-01",
+        "stars": 1
+      },
+      "native_id": "Byeongyong-Park/code-space-recovery-for-sqd",
+      "pillar": "git",
+      "published_date": "2026-09-01",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Code-space recovery utilities for sample-based quantum diagonalization (SQD)",
+      "tags": [],
+      "title": "Byeongyong-Park/code-space-recovery-for-sqd",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/Byeongyong-Park/code-space-recovery-for-sqd",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "kunalroy332",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2026-11-10",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-11-10",
+        "stars": 1
+      },
+      "native_id": "kunalroy332/sqd-gqe",
+      "pillar": "git",
+      "published_date": "2026-11-10",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Sample-based quantum diagonalization (SQD) with a generative quantum eigensolver (GQE) policy that designs the state-preparation circuits",
+      "tags": [
+        "generative-models",
+        "qiskit",
+        "quantum-chemistry",
+        "quantum-computing",
+        "sample-based-quantum-diagonalization"
+      ],
+      "title": "kunalroy332/sqd-gqe",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/kunalroy332/sqd-gqe",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "AlainChance",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MIT",
+      "metrics": {
+        "created_at": "2026-09-10",
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-09-28",
+        "stars": 1
+      },
+      "native_id": "AlainChance/SQD_energy_last_to_fail",
+      "pillar": "git",
+      "published_date": "2026-09-28",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Replication package for \"The energy is the last thing to fail: properties, spin and controls for sample-based quantum diagonalization, from N₂ to an iron–sulfur cluster\".",
+      "tags": [
+        "configuration-recovery",
+        "iron-sulfur-cluster",
+        "property-fidelity",
+        "python",
+        "qiskit",
+        "quantum-chemistry",
+        "quantum-computing",
+        "reproducibility"
+      ],
+      "title": "AlainChance/SQD_energy_last_to_fail",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/AlainChance/SQD_energy_last_to_fail",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "bhatiaharsh",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "BSD-2-Clause",
+      "metrics": {
+        "created_at": "2015-12-18",
+        "forks": 11,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2026-08-27",
+        "stars": 35
+      },
+      "native_id": "bhatiaharsh/naturalHHD",
+      "pillar": "git",
+      "published_date": "2026-08-27",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "The natural Helmholtz-Hodge decomposition",
+      "tags": [],
+      "title": "bhatiaharsh/naturalHHD",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/bhatiaharsh/naturalHHD",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "CostaLab",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "AGPL-3.0",
+      "metrics": {
+        "created_at": "2022-11-26",
+        "forks": 2,
+        "language": "Python",
+        "pushed_at": "2026-05-11",
+        "stars": 27
+      },
+      "native_id": "CostaLab/phlower",
+      "pillar": "git",
+      "published_date": "2026-05-11",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Use hodge decomposition for trajectory analysis",
+      "tags": [
+        "hodge-laplacian",
+        "hodge-laplacian-decomposition",
+        "simplicial-complex",
+        "single-cell",
+        "trajectory-inference"
+      ],
+      "title": "CostaLab/phlower",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/CostaLab/phlower",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "iagoleal",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "MPL-2.0",
+      "metrics": {
+        "created_at": "2017-05-24",
+        "forks": 2,
+        "language": "Julia",
+        "pushed_at": "2026-09-18",
+        "stars": 19
+      },
+      "native_id": "iagoleal/Hodge.jl",
+      "pillar": "git",
+      "published_date": "2026-09-18",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Model and represent Simplicial Complexes and their Cochains. Provides a clean interface to calculate Betti numbers and (discrete) Hodge decompositions.",
+      "tags": [
+        "computational-topology",
+        "discrete-exterior-calculus",
+        "hodge-ranking",
+        "julia",
+        "simplicial-complex"
+      ],
+      "title": "iagoleal/Hodge.jl",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/iagoleal/Hodge.jl",
+      "year": 2026
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "kazumits",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "NOASSERTION",
+      "metrics": {
+        "created_at": "2019-02-25",
+        "forks": 3,
+        "language": "R",
+        "pushed_at": "2025-03-13",
+        "stars": 17
+      },
+      "native_id": "kazumits/ddhodge",
+      "pillar": "git",
+      "published_date": "2025-03-13",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Modeling Latent Flow Structure using Hodge Decomposition",
+      "tags": [],
+      "title": "kazumits/ddhodge",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/kazumits/ddhodge",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "dvallesp",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "GPL-3.0",
+      "metrics": {
+        "created_at": "2020-07-24",
+        "forks": 5,
+        "language": "Fortran",
+        "pushed_at": "2025-05-13",
+        "stars": 9
+      },
+      "native_id": "dvallesp/vortex",
+      "pillar": "git",
+      "published_date": "2025-05-13",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Implements Helmholtz-Hodge decomposition for an AMR velocity field",
+      "tags": [
+        "adaptive-mesh-refinement",
+        "astrophysics",
+        "cosmological-simulations",
+        "helmholtz-decomposition",
+        "simulations-physics",
+        "turbulence",
+        "turbulent-flows"
+      ],
+      "title": "dvallesp/vortex",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/dvallesp/vortex",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "BuddenD",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "Apache-2.0",
+      "metrics": {
+        "created_at": "2025-12-09",
+        "forks": 3,
+        "language": "Lean",
+        "pushed_at": "2025-12-22",
+        "stars": 9
+      },
+      "native_id": "BuddenD/hodge-x33",
+      "pillar": "git",
+      "published_date": "2025-12-22",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "An Explicit Algebraic Cycle for a Non-Quasi-Decomposable Hodge Class on the Fermat Hypersurface X₃₃⁴",
+      "tags": [],
+      "title": "BuddenD/hodge-x33",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/BuddenD/hodge-x33",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "dvallesp",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "GPL-3.0",
+      "metrics": {
+        "created_at": "2023-12-14",
+        "forks": 3,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2025-11-19",
+        "stars": 4
+      },
+      "native_id": "dvallesp/vortex-p",
+      "pillar": "git",
+      "published_date": "2025-11-19",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Implements a Helmholtz-Hodge decomposition and a Reynolds decomposition for the velocity field of general particle-based simulation outputs",
+      "tags": [],
+      "title": "dvallesp/vortex-p",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/dvallesp/vortex-p",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "yusuke-imoto-lab",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2024-01-08",
+        "forks": 0,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2024-01-20",
+        "stars": 4
+      },
+      "native_id": "yusuke-imoto-lab/Graph-Hodge-decomposition",
+      "pillar": "git",
+      "published_date": "2024-01-20",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Graph Hodge decomposition from adjacency matrix",
+      "tags": [],
+      "title": "yusuke-imoto-lab/Graph-Hodge-decomposition",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/yusuke-imoto-lab/Graph-Hodge-decomposition",
+      "year": 2024
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "arbenson",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "",
+      "metrics": {
+        "created_at": "2017-11-01",
+        "forks": 3,
+        "language": "Jupyter Notebook",
+        "pushed_at": "2025-09-01",
+        "stars": 2
+      },
+      "native_id": "arbenson/hodge-graphs",
+      "pillar": "git",
+      "published_date": "2025-09-01",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "Some fun with combinatorial Hodge decompositions from graphs.",
+      "tags": [],
+      "title": "arbenson/hodge-graphs",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/arbenson/hodge-graphs",
+      "year": 2025
+    },
+    {
+      "also_found_in": [],
+      "authors_or_owner": "AEjonanonymous",
+      "doi": "",
+      "epistemic_cap": "V0_UNVERIFIED_TEXT_ONLY",
+      "license": "AGPL-3.0",
+      "metrics": {
+        "created_at": "2026-09-19",
+        "forks": 0,
+        "language": "Lean",
+        "pushed_at": "2026-09-20",
+        "stars": 2
+      },
+      "native_id": "AEjonanonymous/Hodge-Conjecture",
+      "pillar": "git",
+      "published_date": "2026-09-20",
+      "resource_type": "git_repository",
+      "source": "github",
+      "summary": "A Structural Reduction of the Hodge Conjecture in Lean 4 via Mumford-Tate Weight Gradings and Hodge-Riemann Bilinear Relations.",
+      "tags": [
+        "algebra",
+        "algebraic-geometry",
+        "cohomology",
+        "comparator",
+        "decomposition",
+        "formal-verification",
+        "geometry",
+        "hodge-riemann-bilinear-relations"
+      ],
+      "title": "AEjonanonymous/Hodge-Conjecture",
+      "untrusted_external_metadata": true,
+      "url": "https://github.com/AEjonanonymous/Hodge-Conjecture",
+      "year": 2026
+    }
+  ],
+  "items_by_pillar": {
+    "archives": 40,
+    "git": 20,
+    "literature": 11
+  },
+  "offline_mode": false,
+  "query_terms": [
+    "sample-based quantum diagonalization magnetic white dwarf TiO spectroscopy non-uniform quantum Fourier LCU QSP",
+    "Hodge decomposition lattice gauge astrometric calibration syndrome decoding Gaia gravitational waves VSH"
+  ],
+  "round_id": "gaia_radical_3methods_20261208",
+  "schema": "ddra.round_scout_packet.v1",
+  "scout_status": "ok",
+  "scouted_at_utc": "2026-12-08T06:49:44.915641Z",
+  "source_statuses": {
+    "arxiv": {
+      "elapsed_s": 1.872,
+      "error": "",
+      "items_count": 11,
+      "pillar": "literature",
+      "query_urls": [
+        "https://export.arxiv.org/api/query?search_query=all%3Asample-based+AND+all%3Aquantum+AND+all%3Adiagonalization+AND+all%3Amagnetic+AND+all%3Awhite+AND+all%3Adwarf+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3Asample-based+AND+all%3Aquantum+AND+all%3Adiagonalization+AND+all%3Amagnetic+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3AHodge+AND+all%3Adecomposition+AND+all%3Alattice+AND+all%3Agauge+AND+all%3Aastrometric+AND+all%3Acalibration+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=all%3AHodge+AND+all%3Adecomposition+AND+all%3Alattice+AND+all%3Agauge+AND+submittedDate%3A%5B202401010000+TO+202612312359%5D&start=0&max_results=30&sortBy=relevance&sortOrder=descending"
+      ],
+      "status": "ok",
+      "unique_items_count": 11
+    },
+    "github": {
+      "elapsed_s": 3.756,
+      "error": "",
+      "items_count": 20,
+      "pillar": "git",
+      "query_urls": [
+        "https://api.github.com/search/repositories?q=sample-based+quantum+diagonalization+magnetic+white+dwarf+TiO+spectroscopy+non-uniform+quantum+Fourier+LCU+QSP+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=sample-based+quantum+diagonalization+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=Hodge+decomposition+lattice+gauge+astrometric+calibration+syndrome+decoding+Gaia+gravitational+waves+VSH+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=Hodge+decomposition+lattice+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=Hodge+decomposition+pushed%3A%3E%3D2024-01-01+created%3A%3C%3D2026-12-31+pushed%3A%3C%3D2026-12-31&sort=stars&order=desc&per_page=20"
+      ],
+      "status": "ok",
+      "unique_items_count": 20
+    },
+    "openalex": {
+      "elapsed_s": 1.132,
+      "error": "",
+      "items_count": 0,
+      "pillar": "literature",
+      "query_urls": [
+        "https://api.openalex.org/works?search=sample-based+quantum+diagonalization+magnetic+white+dwarf+TiO+spectroscopy+non-uniform+quantum+Fourier+LCU+QSP&per-page=20&sort=relevance_score%3Adesc&filter=publication_year%3A2024-2026",
+        "https://api.openalex.org/works?search=Hodge+decomposition+lattice+gauge+astrometric+calibration+syndrome+decoding+Gaia+gravitational+waves+VSH&per-page=20&sort=relevance_score%3Adesc&filter=publication_year%3A2024-2026"
+      ],
+      "status": "ok",
+      "unique_items_count": 0
+    },
+    "osf": {
+      "elapsed_s": 7.261,
+      "error": "",
+      "items_count": 20,
+      "pillar": "archives",
+      "query_urls": [
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=sample-based+quantum+diagonalization+magnetic+white+dwarf+TiO+spectroscopy+non-uniform+quantum+Fourier+LCU+QSP&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=sample-based+quantum&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=sample-based&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=quantum&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=Hodge+decomposition+lattice+gauge+astrometric+calibration+syndrome+decoding+Gaia+gravitational+waves+VSH&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=Hodge+decomposition&page%5Bsize%5D=20",
+        "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=decomposition&page%5Bsize%5D=20"
+      ],
+      "status": "ok",
+      "unique_items_count": 20
+    },
+    "zenodo": {
+      "elapsed_s": 2.417,
+      "error": "",
+      "items_count": 20,
+      "pillar": "archives",
+      "query_urls": [
+        "https://zenodo.org/api/records?q=sample-based+quantum+diagonalization+magnetic+white+dwarf+TiO+spectroscopy+non-uniform+quantum+Fourier+LCU+QSP&size=25&sort=bestmatch",
+        "https://zenodo.org/api/records?q=Hodge+decomposition+lattice+gauge+astrometric+calibration+syndrome+decoding+Gaia+gravitational+waves+VSH&size=25&sort=bestmatch"
+      ],
+      "status": "ok",
+      "unique_items_count": 20
+    }
+  },
+  "sources_queried": [
+    "openalex",
+    "arxiv",
+    "zenodo",
+    "osf",
+    "github"
+  ],
+  "temporal_filter": {
+    "before_date": null,
+    "max_year": 2026,
+    "min_year": 2024,
+    "scope": "publication_and_revision_dates_only_current_citations_snapshot"
+  },
+  "topic": "sample-based quantum diagonalization magnetic white dwarf TiO spectroscopy non-uniform quantum Fourier LCU QSP",
+  "total_raw_items": 71,
+  "total_unique_items": 71
+}

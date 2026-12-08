@@ -1,0 +1,28 @@
+{
+  "run_utc": "2026-12-07T22:18:34Z",
+  "standalone_lock_commit": "2058e872ed0789f209e77d5557c97c11ca5cab83",
+  "git_archive_commit": "0e7f82da3f2a8f8752ce17b35801539e0a161800",
+  "manifest_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\pre_registration\\MANIFEST_P7.sha256",
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\council\\PHASE7_DUAL_AUDIT_BUNDLE_20261207.md",
+  "audit_bundle_sha256": "7a6d7045f247a305154972d5904fc4ccc3a9ab2a46703639b94412974d2b339c",
+  "prev_ledger_seq": 121,
+  "prev_ledger_head": "da775aed9afa300f8d67621dcdea101ca754db6b102267604bae530045e390ad",
+  "new_ledger_seq": 125,
+  "new_ledger_head": "098870a1ddb2398347ac80a7fea92a55711ad4ffde75356002d20ed7bbd9817e",
+  "total_entries": 125,
+  "entries_added_seq": [
+    122,
+    123,
+    124,
+    125
+  ],
+  "methods_promoted_qualified_V4": [
+    "gaia_dr4_aenfree_eccentric_epoch_search_v4"
+  ],
+  "v4_earned_tier": "V4_INDEPENDENT_REPLICATED",
+  "v4_earned_status": "PROMOTED_CONFIRMED",
+  "methods_registered_provisional": [
+    "gaia_dr4_bright_red_zp_chain_v3"
+  ],
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 125,\n  \"chain_head\": \"098870a1ddb2398347ac80a7fea92a55711ad4ffde75356002d20ed7bbd9817e\",\n  \"issues\": []\n}"
+}

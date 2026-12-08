@@ -1,0 +1,45 @@
+{
+  "gr_da_spy_only": {
+    "N": 4,
+    "beta": 1.3113753410467355,
+    "beta_se": 0.28009186378463863,
+    "z_vs_GR1": 1.1116900606800582,
+    "chi2_0": 36.626837592351606,
+    "sig_vs_0": 6.0520110370315425,
+    "chi2_GR1": 15.693143089662984,
+    "p_GR1": 0.0034598101653164903
+  },
+  "gr_da_plus_van_maanen2": {
+    "N": 5,
+    "beta": 1.1690002803972277,
+    "beta_se": 0.11754372566077426,
+    "z_vs_GR1": 1.4377652184086342,
+    "chi2_0": 130.45757296714197,
+    "sig_vs_0": 11.421802527059464,
+    "chi2_GR1": 16.949277157690293,
+    "p_GR1": 0.004597005627484774
+  },
+  "gr_excl_cd32": {
+    "N": 4,
+    "beta": 1.2226606208441362,
+    "beta_se": 0.12204349316438878,
+    "z_vs_GR1": 1.8244366419782763,
+    "chi2_0": 130.29231223932186,
+    "sig_vs_0": 11.4145657928509,
+    "chi2_GR1": 12.851829157412011,
+    "p_GR1": 0.012022940738417587
+  },
+  "wd_exo_total_union": 16,
+  "wd_exo_true_hrd_wds": 15,
+  "wd_exo_verdicts": {
+    "GENUINE_POST_AGB_CANDIDATE": 6,
+    "SCAN_LAW_ALIAS_126d": 2,
+    "HIGH_GOF_POOR_FIT": 2,
+    "NOT_WD_MISCLASS_MS": 1,
+    "EXTREME_SHORT_P_ENGULFED_CHECK": 1,
+    "REFUTED_RAW_EPOCH_6p_WINS+AGB_VIOLATION": 1,
+    "CONTAM_WIDE_BINARY(3.9as)": 1,
+    "FLAGGED_SPURIOUS_DR3": 1,
+    "AGB_ENGULF_TIDAL_VIOLATION": 1
+  }
+}

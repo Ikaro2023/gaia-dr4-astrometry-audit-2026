@@ -1,0 +1,26 @@
+{
+  "run_utc": "2026-12-07T21:24:14Z",
+  "git_lock_commit": "6d0e67079f2d841165ac28bd9fb7be7aecea9618",
+  "manifest_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\pre_registration\\MANIFEST_P6.sha256",
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\council\\PHASE6_DUAL_AUDIT_BUNDLE_20261207.md",
+  "audit_bundle_sha256": "d71ad02941e136bd53a9dce35119aaa9e3b8319970d6d62bf63eae6cb2f4bbe7",
+  "prev_ledger_seq": 115,
+  "prev_ledger_head": "e6c507e4e0795e5084a4296a216d57390fed0992f415114f3669c850044c2a16",
+  "new_ledger_seq": 118,
+  "new_ledger_head": "eef73e12039e1b678f3bf6fc2b629ef95f32f385f97efdfc6d0d337837ffb45c",
+  "total_entries": 118,
+  "entries_added_seq": [
+    116,
+    117,
+    118
+  ],
+  "methods_registered_provisional": [
+    "gaia_dr4_bright_red_zp_chain_v2"
+  ],
+  "methods_updated_provisional_with_5of5_techpass": [
+    "gaia_dr4_aenfree_eccentric_epoch_search_v3"
+  ],
+  "methods_promoted_qualified": [],
+  "governance_note": "Zero overrides across all 6 phases: v3 passed 5/5 technically (Claude YES, Codex technical PASS + 1,242/1,242 bit-exact replay) but stayed PROVISIONAL under Codex's literal enforcement of the joint lock wording in PHASE6_PREREGISTRATION_LOCK.json.",
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 118,\n  \"chain_head\": \"eef73e12039e1b678f3bf6fc2b629ef95f32f385f97efdfc6d0d337837ffb45c\",\n  \"issues\": []\n}"
+}

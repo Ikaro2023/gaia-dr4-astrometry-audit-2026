@@ -1,0 +1,19 @@
+{
+  "run_utc": "2026-12-07T23:26:38Z",
+  "method_id": "gaia_dr4_bright_red_zp_chain_v5",
+  "disposition": "PROVISIONAL",
+  "auditors_verdict": {
+    "claude_opus": "PROVISIONAL",
+    "openai_codex": "PROVISIONAL"
+  },
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\gaia_dr4_frontiers_20261207\\council\\PHASE9_DUAL_AUDIT_BUNDLE_20261207.md",
+  "audit_bundle_sha256": "77e7ddf5f3dddf895a3e5c59637fef35b8267b313c22c9c1e7574a869ccfaa5e",
+  "prev_ledger_seq": 133,
+  "new_ledger_seq": 135,
+  "new_ledger_head": "f5b9528f7ac8f92976c99b1c1135c12a2841102f830f4fc631ccaf9e8102a834",
+  "entries_added_seq": [
+    134,
+    135
+  ],
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 135,\n  \"chain_head\": \"f5b9528f7ac8f92976c99b1c1135c12a2841102f830f4fc631ccaf9e8102a834\",\n  \"issues\": []\n}"
+}

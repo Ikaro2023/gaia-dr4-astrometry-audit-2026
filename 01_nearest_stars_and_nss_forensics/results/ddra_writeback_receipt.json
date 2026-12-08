@@ -1,0 +1,47 @@
+{
+  "audit_bundle_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\kervella_gaia_dr4_ddra_20261206\\council\\R2_INDEPENDENT_AUDIT_BUNDLE_20261206.md",
+  "audit_bundle_sha256": "399b154ef6215eacf3cef1d4c4ac377dabbf378d3e61f1deb3824d6844d79210",
+  "prev_ledger_head": "94c9eb049a8730a2ce596fe0661d60e26df58cb3d7bc07a016577afbc6d01c28",
+  "new_ledger_head": "30036fe4d5fb0c58e60e47592ecca248bc4c98c98bcb94c15110506e7eafda8b",
+  "new_ledger_seq": 42,
+  "total_entries": 42,
+  "entries_added": [
+    {
+      "seq": 37,
+      "kind": "METHOD_PROPOSAL",
+      "id": "gaia_dr4_kepler_closure_and_epoch_veto_v1",
+      "entry_sha": "f102de89d02edb2952f5023ed56efe9da1a2b4c7ae932422d99b424d76b6f173"
+    },
+    {
+      "seq": 38,
+      "kind": "EMPIRICAL_FEEDBACK",
+      "id": "gaia_dr4_kepler_closure_and_epoch_veto_v1",
+      "entry_sha": "2472442abee9ad1c72eda58d8648ae259917d2306526ef8fd0cb58d4f15b5732"
+    },
+    {
+      "seq": 39,
+      "kind": "DEAD_END_WRITEBACK",
+      "id": "DEAD-22",
+      "entry_sha": "a27b8a22abf00b5a009aca758cd9783d4f6bd6fcc505e19d5f7f50fd50296833"
+    },
+    {
+      "seq": 40,
+      "kind": "DEAD_END_WRITEBACK",
+      "id": "DEAD-23",
+      "entry_sha": "e11366d4fbf69c886e2baa7e2e38bb010eea9cf78420d98646c13a8df814606d"
+    },
+    {
+      "seq": 41,
+      "kind": "DEAD_END_WRITEBACK",
+      "id": "DEAD-24",
+      "entry_sha": "e2f73c8b54e6a0d546be8e84f4ce72012273c1b14af1b74db054756f76cb42d3"
+    },
+    {
+      "seq": 42,
+      "kind": "DEAD_END_WRITEBACK",
+      "id": "DEAD-25",
+      "entry_sha": "30036fe4d5fb0c58e60e47592ecca248bc4c98c98bcb94c15110506e7eafda8b"
+    }
+  ],
+  "verify_output": "{\n  \"passed\": true,\n  \"exists\": true,\n  \"entries\": 42,\n  \"chain_head\": \"30036fe4d5fb0c58e60e47592ecca248bc4c98c98bcb94c15110506e7eafda8b\",\n  \"issues\": []\n}"
+}

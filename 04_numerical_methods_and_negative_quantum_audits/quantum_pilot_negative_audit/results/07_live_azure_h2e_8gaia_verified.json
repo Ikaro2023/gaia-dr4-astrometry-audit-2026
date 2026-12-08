@@ -1,0 +1,409 @@
+{
+  "gate_G2_disclosure": "PREPAID-QROM + IN-CIRCUIT 3-BIT INTEGER COMPARATOR BENCHMARK on Official Quantinuum H2-1E Trapped-Ion Physical Noise Emulator (EMULATOR, NOT real QPU; NOT end-to-end Gaia speedup!).",
+  "budget_disclosure": "Actual billed free eHQCs = 42.75 (11.53 + 15.90 + 15.32; $0.00 USD from 1,000 free starter credits, 384.83 remaining), exceeding the soft 40.0 eHQC planning target by +2.75 eHQCs (+6.9%) due to Quantinuum native ZZ transpilation overhead.",
+  "target": "quantinuum.sim.h2-1e",
+  "ehqc_before": 572.42,
+  "ehqc_after": 615.17,
+  "ehqc_spent": 42.75,
+  "cost_usd": 0.0,
+  "jobs": [
+    {
+      "name": "gaia_h2e_b1_14q_2stars",
+      "job_id": "c7843ff4-f2d1-11f1-bed7-e8bfb8e4a9d9",
+      "n_qubits": 14,
+      "shots": 24,
+      "status": "JobStatus.SUCCEEDED",
+      "ehqc_billed": 11.53,
+      "cost_usd": 0.0,
+      "raw_shots": [
+        "010110",
+        "010110",
+        "011011",
+        "001110",
+        "010001",
+        "010110",
+        "011110",
+        "011100",
+        "001110",
+        "001110",
+        "011110",
+        "010110",
+        "011110",
+        "001110",
+        "010110",
+        "010110",
+        "001111",
+        "010100",
+        "010001",
+        "001110",
+        "011110",
+        "001110",
+        "001000",
+        "011011"
+      ]
+    },
+    {
+      "name": "gaia_h2e_b2_21q_3stars",
+      "job_id": "7df3c53d-f2d2-11f1-a1b5-e8bfb8e4a9d9",
+      "n_qubits": 21,
+      "shots": 24,
+      "status": "JobStatus.SUCCEEDED",
+      "ehqc_billed": 15.9,
+      "cost_usd": 0.0,
+      "raw_shots": [
+        "000000011",
+        "111110111",
+        "111111111",
+        "111000011",
+        "000000010",
+        "111011111",
+        "000000111",
+        "111000001",
+        "111110100",
+        "111100000",
+        "000000111",
+        "011000011",
+        "000000100",
+        "111000010",
+        "000000001",
+        "000000011",
+        "000000000",
+        "111000110",
+        "111000011",
+        "111000001",
+        "000000011",
+        "111000100",
+        "000000000",
+        "111000011"
+      ]
+    },
+    {
+      "name": "gaia_h2e_b3_21q_3stars",
+      "job_id": "7e823c5f-f2d2-11f1-b0dd-e8bfb8e4a9d9",
+      "n_qubits": 21,
+      "shots": 24,
+      "status": "JobStatus.SUCCEEDED",
+      "ehqc_billed": 15.32,
+      "cost_usd": 0.0,
+      "raw_shots": [
+        "000010001",
+        "010101001",
+        "000000100",
+        "000101000",
+        "000000000",
+        "001100000",
+        "000001110",
+        "000010001",
+        "000001000",
+        "001000000",
+        "000100001",
+        "100100001",
+        "000010001",
+        "100010000",
+        "000010000",
+        "000001000",
+        "000001000",
+        "000011001",
+        "100000001",
+        "000100001",
+        "000010001",
+        "000100001",
+        "000001001",
+        "010001000"
+      ]
+    }
+  ],
+  "per_instance": [
+    {
+      "id": "I1_BD13_103_SB",
+      "source_id": 2375361182363766912,
+      "role": "blind_SB_discovery",
+      "run_mode": "long1_exact",
+      "K": 6,
+      "marked": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "n_cx": 53,
+      "shots": 24,
+      "hits": 23,
+      "p_uniform": 0.75,
+      "p_ideal_exact": 1.0,
+      "p_aer_h2_model": 0.9767,
+      "p_h2e_observed": 0.9583,
+      "wilson95": [
+        0.7976,
+        0.9926
+      ],
+      "gain_over_uniform": 0.2083,
+      "positive_gain": true,
+      "counts_0to7": [
+        3,
+        3,
+        2,
+        7,
+        3,
+        0,
+        1,
+        5
+      ]
+    },
+    {
+      "id": "I2_TYC2694_Alias",
+      "source_id": 1864437232967357824,
+      "role": "scan_law_alias_180d",
+      "run_mode": "grover1",
+      "K": 1,
+      "marked": [
+        0
+      ],
+      "n_cx": 69,
+      "shots": 24,
+      "hits": 19,
+      "p_uniform": 0.125,
+      "p_ideal_exact": 0.78125,
+      "p_aer_h2_model": 0.7203,
+      "p_h2e_observed": 0.7917,
+      "wilson95": [
+        0.5953,
+        0.9076
+      ],
+      "gain_over_uniform": 0.6667,
+      "positive_gain": true,
+      "counts_0to7": [
+        19,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "I3_DL_Del_Mira",
+      "source_id": 1812616008691319680,
+      "role": "mira_convection_trigger",
+      "run_mode": "grover1",
+      "K": 2,
+      "marked": [
+        0,
+        7
+      ],
+      "n_cx": 47,
+      "shots": 24,
+      "hits": 23,
+      "p_uniform": 0.25,
+      "p_ideal_exact": 1.0,
+      "p_aer_h2_model": 0.9462,
+      "p_h2e_observed": 0.9583,
+      "wilson95": [
+        0.7976,
+        0.9926
+      ],
+      "gain_over_uniform": 0.7083,
+      "positive_gain": true,
+      "counts_0to7": [
+        10,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        13
+      ]
+    },
+    {
+      "id": "I4_P6_NSS_0",
+      "source_id": 44000329336904704,
+      "role": "known_nss_orbit_dev",
+      "run_mode": "grover1",
+      "K": 2,
+      "marked": [
+        0,
+        1
+      ],
+      "n_cx": 55,
+      "shots": 24,
+      "hits": 22,
+      "p_uniform": 0.25,
+      "p_ideal_exact": 1.0,
+      "p_aer_h2_model": 0.9372,
+      "p_h2e_observed": 0.9167,
+      "wilson95": [
+        0.7415,
+        0.9768
+      ],
+      "gain_over_uniform": 0.6667,
+      "positive_gain": true,
+      "counts_0to7": [
+        10,
+        12,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "I5_P7_NSS_0",
+      "source_id": 278909408063452544,
+      "role": "known_nss_orbit_holdout",
+      "run_mode": "long1_exact",
+      "K": 4,
+      "marked": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "n_cx": 45,
+      "shots": 24,
+      "hits": 21,
+      "p_uniform": 0.5,
+      "p_ideal_exact": 1.0,
+      "p_aer_h2_model": 0.9624,
+      "p_h2e_observed": 0.875,
+      "wilson95": [
+        0.69,
+        0.9566
+      ],
+      "gain_over_uniform": 0.375,
+      "positive_gain": true,
+      "counts_0to7": [
+        4,
+        6,
+        6,
+        1,
+        5,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "I6_P7_NSS_1",
+      "source_id": 420986788782498176,
+      "role": "known_nss_orbit_holdout",
+      "run_mode": "grover1",
+      "K": 1,
+      "marked": [
+        0
+      ],
+      "n_cx": 59,
+      "shots": 24,
+      "hits": 17,
+      "p_uniform": 0.125,
+      "p_ideal_exact": 0.78125,
+      "p_aer_h2_model": 0.7278,
+      "p_h2e_observed": 0.7083,
+      "wilson95": [
+        0.5083,
+        0.8509
+      ],
+      "gain_over_uniform": 0.5833,
+      "positive_gain": true,
+      "counts_0to7": [
+        17,
+        2,
+        2,
+        0,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "I7_P7_Null_0",
+      "source_id": 278867626621537408,
+      "role": "clean_blind_null_holdout",
+      "run_mode": "grover1",
+      "K": 1,
+      "marked": [
+        6
+      ],
+      "n_cx": 41,
+      "shots": 24,
+      "hits": 16,
+      "p_uniform": 0.125,
+      "p_ideal_exact": 0.78125,
+      "p_aer_h2_model": 0.7335,
+      "p_h2e_observed": 0.6667,
+      "wilson95": [
+        0.4671,
+        0.8203
+      ],
+      "gain_over_uniform": 0.5417,
+      "positive_gain": true,
+      "counts_0to7": [
+        1,
+        2,
+        0,
+        2,
+        2,
+        0,
+        16,
+        1
+      ]
+    },
+    {
+      "id": "I8_P7_Null_1",
+      "source_id": 278867660981266688,
+      "role": "clean_blind_null_holdout",
+      "run_mode": "long1_exact",
+      "K": 3,
+      "marked": [
+        1,
+        2,
+        3
+      ],
+      "n_cx": 59,
+      "shots": 24,
+      "hits": 24,
+      "p_uniform": 0.375,
+      "p_ideal_exact": 1.0,
+      "p_aer_h2_model": 0.9461,
+      "p_h2e_observed": 1.0,
+      "wilson95": [
+        0.862,
+        1.0
+      ],
+      "gain_over_uniform": 0.625,
+      "positive_gain": true,
+      "counts_0to7": [
+        0,
+        8,
+        9,
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_star_trials": 192,
+    "total_hits": 165,
+    "p_uniform_avg": 0.3125,
+    "p_ideal_avg": 0.918,
+    "p_aer_avg": 0.8688,
+    "p_h2e_observed": 0.8594,
+    "gain_over_uniform": 0.5469,
+    "gain_95ci": [
+      0.4906,
+      0.589
+    ],
+    "n_positive_gain_instances": 8,
+    "pass_gate_G5_h2e": true
+  }
+}

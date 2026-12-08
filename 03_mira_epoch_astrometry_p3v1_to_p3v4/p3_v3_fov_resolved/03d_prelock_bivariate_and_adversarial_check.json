@@ -1,0 +1,118 @@
+{
+  "vif_2mass_full": {
+    "log10_thetaR": 17.078,
+    "med_G_ep": 7.777,
+    "med_bprp_ep": 5.615,
+    "col_span_95_5": 3.299,
+    "G_span_95_5": 2.611,
+    "logP": 3.433
+  },
+  "vif_midir_full": {
+    "log10_thetaR_midir": 16.426,
+    "med_G_ep": 5.782,
+    "med_bprp_ep": 5.855,
+    "col_span_95_5": 3.867,
+    "G_span_95_5": 3.915,
+    "logP": 3.221
+  },
+  "vif_2mass_prim": {
+    "log10_thetaR": 4.337,
+    "log_sig_al_pred": 1.545,
+    "col_span_95_5": 2.666,
+    "G_span_95_5": 2.269,
+    "logP": 2.549
+  },
+  "vif_midir_prim": {
+    "log10_thetaR_midir": 5.537,
+    "log_sig_al_pred": 1.53,
+    "col_span_95_5": 3.184,
+    "G_span_95_5": 3.159,
+    "logP": 2.513
+  },
+  "dev_bivariate_calibration": {
+    "DEV_RED_CEPHEID": {
+      "N": 61,
+      "cf_dropped": 0,
+      "valid_cv_5of5": 61,
+      "med_sig2d": 0.0001,
+      "med_jit": 0.019,
+      "med_sfov": 0.026,
+      "med_svcom": 0.0,
+      "p05_cnt": 2,
+      "emp_Z": -0.88,
+      "emp_p_z": 0.8099,
+      "cv_med": -0.194,
+      "cv_p": 0.0014
+    },
+    "DEV_NEAR_MIRA_ge2": {
+      "N": 37,
+      "cf_dropped": 0,
+      "valid_cv_5of5": 37,
+      "med_sig2d": 0.4687,
+      "med_jit": 0.127,
+      "med_sfov": 0.114,
+      "med_svcom": 0.0,
+      "p05_cnt": 10,
+      "emp_Z": 6.99,
+      "emp_p_z": 0.0001,
+      "cv_med": 0.903,
+      "cv_p": 0.0023
+    }
+  },
+  "adversarial_synthetic_suite": {
+    "A_PURE_BIVAR_NULL_c0": {
+      "N": 65,
+      "c_true": 0.0,
+      "adversarial_instrumentals": false,
+      "frac_lrt_eq_0": 0.354,
+      "emp_Z": 0.2234,
+      "emp_p_z": 0.41305869413058693,
+      "emp_p_lrt": 0.521047895210479,
+      "med_sig2d": 0.0861,
+      "med_sig_over_th": 0.0244,
+      "cv_med": -0.6068,
+      "cv_hl": -1.1524,
+      "cv_med_ci95": [
+        -1.6828,
+        -0.1689
+      ],
+      "G1_WOULD_PASS": false
+    },
+    "B_ADVERSARIAL_INSTR_ONLY_NULL_c0": {
+      "N": 65,
+      "c_true": 0.0,
+      "adversarial_instrumentals": true,
+      "frac_lrt_eq_0": 0.354,
+      "emp_Z": -0.4774,
+      "emp_p_z": 0.6817318268173183,
+      "emp_p_lrt": 0.7451254874512548,
+      "med_sig2d": 0.1046,
+      "med_sig_over_th": 0.0402,
+      "cv_med": -1.0214,
+      "cv_hl": -1.4652,
+      "cv_med_ci95": [
+        -2.0207,
+        -0.7666
+      ],
+      "G1_WOULD_PASS": false
+    },
+    "C_ADVERSARIAL_CHIAVASSA_c0p10": {
+      "N": 65,
+      "c_true": 0.1,
+      "adversarial_instrumentals": true,
+      "frac_lrt_eq_0": 0.2,
+      "emp_Z": 4.9742,
+      "emp_p_z": 9.999000099990002e-05,
+      "emp_p_lrt": 9.999000099990002e-05,
+      "med_sig2d": 0.2345,
+      "med_sig_over_th": 0.0924,
+      "cv_med": -0.5905,
+      "cv_hl": -0.6541,
+      "cv_med_ci95": [
+        -1.9317,
+        0.3536
+      ],
+      "G1_WOULD_PASS": false
+    }
+  }
+}

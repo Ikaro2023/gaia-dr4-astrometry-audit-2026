@@ -1,0 +1,42 @@
+{
+  "lock_id": "PHASE9_ZPV5_STANDALONE_LOCK_20261207",
+  "locked_utc": "2026-12-07T23:07:37Z",
+  "method_id": "gaia_dr4_bright_red_zp_chain_v5",
+  "standalone_governance": "Standalone single-method lock governing ONLY `gaia_dr4_bright_red_zp_chain_v5`. ZERO coupling to any other method; ZERO reads of prior Phase-4/6/7/8 JSON result files. Tests 100% BRAND-NEW DISJOINT blind sky regions (0 source_id overlap asserted against all Phase-7 & Phase-8 cloud/GC Parquets) with explicit extinction-aware CMD population classification, 12/12 HEALPix balanced Gaia DR4 QSOs, FLOOR-FREE local-patch Magellanic QSO vs geometric EB closure, and Mid-tier MW foreground ablation. Promotion to QUALIFIED (V4_INDEPENDENT_REPLICATED) requires ALL 5 locked gates (Z1-Z5)==True, 0-byte post-lock diff, 100% git-tracked LF-portable manifest, bit-exact offline replay, AND unanimous YES from strictly blind dual audit (Opus + Codex).",
+  "phase8_audit_resolutions": [
+    "Codex #1 (SMC metal-poor red clump at med BP-RP=0.854, M_G=+0.16): Explicit extinction-aware CMD audit (LMC E(B-V)=0.075, SMC E(B-V)=0.037, Harris 2010 per GC). LMC & SMC pure blue upper MS restricted strictly to dereddened (BP-RP)_0 in [0.05, 0.55] (blueward of both LMC & SMC red clumps); SMC evolved RC/RGB [0.65, 1.05]_0 explicitly separated and labeled as evolved candidate stratum; 8 brand-new GCs restricted strictly to M_{G,0} > +3.8 dwarf MS and CMD RGB/HB Mid.",
+    "Opus #1 (reused Phase-7 LMC centres): 100% BRAND-NEW DISJOINT sky fields across ALL 3 bridges \u2014 8 new GCs (M92, M71, M12, M10, M22, M55, NGC3201, NGC6541), 6 new rotated outer-LMC fields (r_ring=4.8 deg), 4 new rotated outer-SMC fields (r_ring=2.3 deg), with machine-asserted 0 source_id overlap against all 110k+ prior P7/P8 stars.",
+    "Opus #6 (7.4-9.7 uas QSO+bridge vs Magellanic EB gap & Mid-tier foreground): Pre-registers FLOOR-FREE local-patch Magellanic QSO closure (|(z_QSO_local + dplx_bridge) - (plx_mid - plx_EB)| < 2.5 sigma with ZERO 5.85 floor!) on both LMC and SMC, adds 12/12 HEALPix balanced All-Sky Gaia DR4 QSOs (eliminating Phase-4 Milliquas Northern skew), and enforces Mid-tier tight-PM foreground ablation (<1.5 uas shift on all 3 blind systems).",
+    "Opus #2 (Phase-7<->8 LMC [0.2,0.6) shift): Explicitly computed & documented from committed Parquets inside script 60.",
+    "Opus #3 & Codex #2-#6 (technical remediations): Pre-filter raw-table hygiene audit (honestly labeled hygiene, not non-trivial gate); excludes the 3 unreliable Blue WBs; half-open [lo, hi) bright-WB 2D cells; IVW g_eff; weighted-centroid separations reported per field; approximate 6p covariance wording toned down honestly; strict LF (\\n) writes for 100% OS-portable Git blob == working-tree hashes."
+  ],
+  "frozen_hashes_sha256": {
+    "scripts/60_p9_zp_v5_blind_replication_qualified.py": "0153f58aeb98e33b5ce3169a67590e0694661b20c9bd7b57c4409f956f5bc95c",
+    "scripts/dr4_lib.py": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+    "data/p4_gate_p1c_milliquas_spec_qso_dr4.parquet": "b27fc114743a5b81c3cb8881b45fd57816f88c07b10ba26d126893aeff71740e",
+    "data/p3_gate1_wb_bright_red_fullsky_dr4.parquet": "b47e4c671980e46e1a18e5645a9980ace3898637e85321b2160bcdae751fae1d",
+    "data/p8_blue_bridge_dr4_full_cov_audited.parquet": "de5d22a1ec91065099d66231bfc4ce5b4420b6c4f42ef9baf88a7b0e009eb029",
+    "data/step6b_shoes74_remediated_v2.parquet": "1c1879b0fc3d224edc77af3b3191a1afd9c91ee88540ab374273228fb54c168e",
+    "data/p6_stassun16_eb_dr4.parquet": "c474c0cad68e435e2f7c0fabc19e2b7e1bd88f28f918710760c8cf1a950c9846",
+    "data/p4_gate_p1c_vlbi_external_truth_dr4.parquet": "e8eb2740c69201633820a156eb3f4cf0c27b7123e5ca447601e97564a4a91c38",
+    "data/p7_lmc_6fields_nonwd_dr4.parquet": "a379f22209011dc6e5fad402cacf29f200e1f554c364c36b88b680a41d088059",
+    "data/p8_7gc_outerhalo_nonwd_dr4.parquet": "d29a3986d0b2b59909b10f0e0274cce9cc95f95822868d00ebab74d26835f111",
+    "data/p8_lmc_6fields_blue_dr4.parquet": "e4c02ee2221fa04128cd0bf37ba8dd078b16dbe931b89482de0290fe0e9e7aaa",
+    "data/p8_smc_4fields_blue_dr4.parquet": "ec1dba5199013c84e50b7a83618183d9405bd4247015ca5f222509c4da811565"
+  },
+  "exact_gates_Z1_Z5": {
+    "Z1_blind_zero_overlap_pure_ms_and_12pix_qso": "0 source_id overlap vs all P7/P8 Parquets & 0 inter-dataset overlap & 0 pre-filter raw hygiene violations; 8-New-GC dwarf MS (M_G0>+3.8): N_fnt>=8000, N_mid>=500, se<=3.0 uas; 6-New-LMC pureBlueMS (BP-RP)0 in [0.05,0.55]: N_fnt>=8000, N_mid>=4000, se<=2.5 uas; 4-New-SMC pureBlueMS (BP-RP)0 in [0.05,0.55]: N_fnt>=600, N_mid>=1500, se<=6.0 uas; 12/12 All-Sky Balanced DR4 QSOs: 12/12 pixels >=200/pix, se_12pix_ivw_emp<=2.5 uas.",
+    "Z2_redclump_free_compatibility_le4p5u": "|WB_clean[0.15,0.90] - 8NewGC| < 2.5s (se<=4.5); |WB_clean[0.15,0.90] - LMC_New| < 2.5s (se<=4.5); |LMC_New - SMC_New_PureBlueMS| < 2.5s; |8NewGC - LMC_New| < 2.5s (se<=3.5).",
+    "Z3_fresh_hemisphere_crowding_and_mid_fg_ablation": "|4-North-NewGC - 4-South-NewGC| < 2.5s; |NewGC_inner - NewGC_outer| < 2.5s; Mid-tier tight-PM foreground shift |plx_mid(tight) - plx_mid(base)| < 1.5 uas on ALL 3 blind systems.",
+    "Z4_floor_free_local_qso_vs_geometric_eb_closure": "LMC-New floor-free local QSO closure |(z_QSO_local_LMC + dplx_LMC_New) - (plx_mid - 20.16)| < 2.5s (ZERO 5.85 floor!); SMC-New floor-free local QSO closure |(z_QSO_local_SMC + dplx_SMC_New) - (plx_mid - 16.02)| < 2.5s (ZERO 5.85 floor!); plus LMC vs 20.16, SMC vs 16.02, and (LMC-SMC) vs +4.14 all < 2.5s with 5.85 regional floor.",
+    "Z5_external_stassun16_and_vlbi_all_chains": "Primary 12/12 Balanced DR4-QSO + Blind Pure-MS chain, Milliquas-QSO + Blind Pure-MS chain, AND 12/12 DR4-QSO + Clean Blue-WB chain ALL consistent within < 2.5s of Stassun+2016 EBs (both 3.5-MAD N=45 and unclipped N=54) AND Groenewegen+2021 high-precision clean VLBI (e_vlbi<0.10, N=8)."
+  },
+  "mandatory_claim_boundaries": [
+    "All SH0ES H0 numbers are fixed-ZP sensitivity figures only, never standalone H0 measurements.",
+    "Quoted absolute ZP uncertainties remain conditional on the adopted 5.85 uas ESA DR4 spatial covariance floor.",
+    "Matched apertures cancel field-constant systematics but do not guarantee exact cancellation of sub-degree spatial gradients across non-zero Mid-vs-Faint weighted centroid offsets (explicitly reported per field).",
+    "Stassun+2016 comparison remains conditional on detached-EB bolometric calibration (with unclipped and MAD-clipped sensitivity reported side-by-side).",
+    "Z2 establishes statistical compatibility under stated tolerances, not a formal sub-2 uas equivalence bound for white dwarfs (note residual WB delta_nu_eff excess +2.50s from Phase 8).",
+    "Adaptive development history (ZP-v1 -> ZP-v2 -> ZP-v3 -> ZP-v4 -> ZP-v5) remains explicitly disclosed."
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schema": "gaia_dr4_quantum_pilot_prereg_lock.v1",
+  "locked_at_utc": "2026-12-08T06:02:41.742655+00:00",
+  "council_basis": [
+    "council/r1_consult_claude_opus.md",
+    "council/r1_consult_chatgpt_gpt61.md"
+  ],
+  "epistemic_rules": {
+    "zero_hype_policy": "NEVER label classical methods (SDP-DRO, GP/SHO, AMS, oversampling) as quantum-enhanced or quantum-inspired.",
+    "anti_lookup_oracle_rule_G2": "Prepaid-QROM + in-circuit threshold-comparator hardware runs MUST explicitly disclose classical precomputation of scores and are BARRED from claiming end-to-end Gaia speedup.",
+    "extreme_tail_ceiling": "No empirical real-Gaia p_FAP <= 1e-7 claim from simulator tails; simulator AMS timing is strictly separated from empirical noise-model validity.",
+    "azure_ehqc_cap": 40.0,
+    "cost_cap_usd": 0.0
+  },
+  "cohorts": {
+    "dev_shards": [
+      "p5_v3_consumed_transits.parquet",
+      "p5_v3rep_consumed_transits.parquet",
+      "p6_v3_7th_consumed_transits.parquet"
+    ],
+    "dev_unique_stars": 1586,
+    "heldout_confirmatory_shard": "p7_v4_8th_consumed_transits.parquet",
+    "heldout_unique_stars": 628,
+    "dev_vs_heldout_overlap": 0,
+    "p3_epoch_photometry_stars": 30,
+    "hardware_8_instances": [
+      {
+        "id": "I1_BD13_103_SB",
+        "source_id": 2375361182363766912,
+        "file": "p6_v3_7th_consumed_transits.parquet",
+        "role": "blind_SB_discovery"
+      },
+      {
+        "id": "I2_TYC2694_Alias",
+        "source_id": 1864437232967357824,
+        "file": "p6_v3_7th_consumed_transits.parquet",
+        "role": "scan_law_alias_180d"
+      },
+      {
+        "id": "I3_DL_Del_Mira",
+        "source_id": 1812616008691319680,
+        "file": "p5_v3rep_consumed_transits.parquet",
+        "role": "mira_convection_trigger"
+      },
+      {
+        "id": "I4_P6_NSS_0",
+        "source_id": 44000329336904704,
+        "file": "p6_v3_7th_consumed_transits.parquet",
+        "role": "known_nss_orbit_dev"
+      },
+      {
+        "id": "I5_P7_NSS_0",
+        "source_id": 278909408063452544,
+        "file": "p7_v4_8th_consumed_transits.parquet",
+        "role": "known_nss_orbit_holdout"
+      },
+      {
+        "id": "I6_P7_NSS_1",
+        "source_id": 420986788782498176,
+        "file": "p7_v4_8th_consumed_transits.parquet",
+        "role": "known_nss_orbit_holdout"
+      },
+      {
+        "id": "I7_P7_Null_0",
+        "source_id": 278867626621537408,
+        "file": "p7_v4_8th_consumed_transits.parquet",
+        "role": "clean_blind_null_holdout"
+      },
+      {
+        "id": "I8_P7_Null_1",
+        "source_id": 278867660981266688,
+        "file": "p7_v4_8th_consumed_transits.parquet",
+        "role": "clean_blind_null_holdout"
+      }
+    ],
+    "quantization_audit_4_stars": [
+      {
+        "id": "I1_BD13_103_SB",
+        "source_id": 2375361182363766912,
+        "file": "p6_v3_7th_consumed_transits.parquet",
+        "role": "blind_SB_discovery"
+      },
+      {
+        "id": "I2_TYC2694_Alias",
+        "source_id": 1864437232967357824,
+        "file": "p6_v3_7th_consumed_transits.parquet",
+        "role": "scan_law_alias_180d"
+      },
+      {
+        "id": "I3_DL_Del_Mira",
+        "source_id": 1812616008691319680,
+        "file": "p5_v3rep_consumed_transits.parquet",
+        "role": "mira_convection_trigger"
+      },
+      {
+        "id": "I7_P7_Null_0",
+        "source_id": 278867626621537408,
+        "file": "p7_v4_8th_consumed_transits.parquet",
+        "role": "clean_blind_null_holdout"
+      }
+    ]
+  },
+  "input_sha256": {
+    "p5_v3_consumed_transits.parquet": "308ae493bc2d23cafa3105e779dd54c9604c69a878c7f9f3fb67b2cc27ec2ba3",
+    "p5_v3rep_consumed_transits.parquet": "145c27f5b1791e974ebfed763e67637706ff7e1f7c8082a4a21597eacd80657d",
+    "p6_v3_7th_consumed_transits.parquet": "b19ec14f833b362ee0a9f0e934a05a2ebedae56a79038b5d6cb2bd8e0cfdbbed",
+    "p7_v4_8th_consumed_transits.parquet": "4aa5c71b4370b4c578f4156427b39ba922f874a44eaab28ebf1f11c02a8b1599",
+    "p6_v3_7th_star_catalog.parquet": "7578d7abb1f794460532696acb68e341f7bf1d11010014a3efe0d0711a9a82e0",
+    "p7_v4_8th_star_catalog.parquet": "fffb9cf36267124a9187fe931ee64249ed1e1cc1e2d202fbce6acce5ee67d64c",
+    "p6_v3_all_triggers_external_vetting.parquet": "dc86285ab18e4632e0fa5dc282dcca296a8d5f4348baca8382caa9fa00b75d5f",
+    "prog3_ep_ast_raw.parquet": "a78b968be187e017410abd2c1490534ae8e8da2e109fb1eac29cf5319cd5f13d",
+    "prog3_ep_pho_raw.parquet": "b58732ad684ed794b9f71fc24646fe9a609c2de0830fbdb005fed160913e4323",
+    "prog3_mira_raw_epoch_chromatic_vs_convection.parquet": "359ad6cc8f18930c8f907131b87b49b605f39a6106789435aa6d25dae3c8787a"
+  },
+  "preregistered_gates": {
+    "G1_oracle_quantization_and_correctness": {
+      "kepler_ref_residual_max_rad": 1e-12,
+      "score_quantization_tol_dchi2": 0.01,
+      "threshold_disagreements_outside_tol": 0,
+      "bit_widths_swept": [
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ]
+    },
+    "G2_anti_lookup_oracle_disclosure": {
+      "required": true,
+      "rule": "Explicitly separate prepaid-QROM circuit cost from full reversible Kepler+WLS arithmetic oracle cost."
+    },
+    "G3_p2_grover_ftqc_crossover": {
+      "required_speedup_for_advantage": 10.0,
+      "adverse_perturbation_factor": 10.0,
+      "ftqc_toffoli_rates_hz": [
+        10000.0,
+        1000000.0,
+        100000000.0
+      ],
+      "physical_M_ceiling": 1000000000000.0,
+      "dead_end_condition": "If robust 10x speedup fails for all M <= 1e12 at 1e6 Toffoli/s, record DEAD-END (Grover/Durr-Hoyer Gaia DR4 Orbit Search)."
+    },
+    "G4_p2_qae_vs_ams_crossover": {
+      "target_tail_probs": [
+        1e-07,
+        1e-09
+      ],
+      "target_rel_error": 0.2,
+      "classical_competitor": "Measured Adaptive Multilevel Splitting (AMS) on real Gaia DR4 scan schedules down to p=1e-7.",
+      "dead_end_condition": "If QAE FTQC wall-clock exceeds measured classical AMS by > 10^3x, record DEAD-END (QAE Extreme-Tail FAP)."
+    },
+    "G5_hardware_qrom_comparator_amplification": {
+      "n_instances": 8,
+      "n_templates_per_instance": 16,
+      "ideal_vs_exact_tol": 1e-08,
+      "min_positive_gain_instances": 6,
+      "require_aggregate_95ci_gt_0": true,
+      "platforms": [
+        "quantinuum.sim.h2-1e (Azure Quantum noisy hardware emulator, cap <= 40 eHQCs)",
+        "QuTech Delft Tuna-9 (REAL 9Q superconducting QPU, minimal-CZ/RCCX diagnostic)"
+      ]
+    },
+    "G6_classical_gaia_dr4_upgrades": {
+      "p2_midpoint_injections_n": 1000,
+      "p2_high_e_injections_n": 1000,
+      "p2_high_e_range": [
+        0.7,
+        0.95
+      ],
+      "p2_min_recall_gain_pp": 5.0,
+      "p2_require_paired_95ci_gt_0": true,
+      "p3_chromatic_gp_dlpd_threshold": 5.0,
+      "p3_min_mira_fraction_beating_kepler": 0.5,
+      "p3_max_compact_control_fp_rate": 0.1,
+      "p1_sdp_dro_classical_only": true
+    }
+  }
+}

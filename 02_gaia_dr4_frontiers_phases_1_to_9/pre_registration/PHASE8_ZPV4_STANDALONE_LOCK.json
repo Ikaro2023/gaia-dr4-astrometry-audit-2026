@@ -1,0 +1,36 @@
+{
+  "lock_id": "PHASE8_ZPV4_STANDALONE_LOCK_20261207",
+  "locked_utc": "2026-12-07T22:41:16Z",
+  "method_id": "gaia_dr4_bright_red_zp_chain_v4",
+  "standalone_governance": "This lock governs ONLY `gaia_dr4_bright_red_zp_chain_v4`. ZERO coupling to any other method. Zero reads of prior Phase-4/6/7 JSON result files: 100% self-contained recomputation from git-committed raw Parquet tables plus 3 freshly queried multi-hemisphere Gaia DR4 WD-free datasets (7-GC outer halo, 6 matched-aperture LMC pure-blue fields, 4 matched-aperture SMC pure-blue fields). Promotion to QUALIFIED (V4_INDEPENDENT_REPLICATED) requires ALL 5 locked gates (Z1-Z5) == True, 0-byte post-lock diff on frozen scripts and input Parquets, 100% git-committed output Parquets, offline replay verification, AND unanimous YES from strictly blind dual audit (Claude Opus + OpenAI Codex).",
+  "phase7_audit_resolutions": [
+    "100% excludes LMC [0.90, 1.15] red-clump/RGB stars that held 82.7% of Phase-7 weight: LMC & SMC restricted strictly to BP-RP in [0.15, 0.90], plus 7 multi-hemisphere Galactic Globular Clusters (4 North + 3 South) pure F/G MS turnoff in exact Milliquas QSO core colour BP-RP in [0.40, 0.95].",
+    "Exact matched spatial apertures for Mid & Faint inside every field/cluster, ZERO TOP truncation, and field-by-field/cluster-by-cluster differential estimator cancelling disk tilt and spatial covariance without unequal field weights.",
+    "ZERO parallax membership cut (100% pure local kinematic PM membership), eliminating Phase-7's 20.16-centered cut circularity; honest inter-field scatter SE + 5.85 uas floor for absolute LMC/SMC checks plus LMC-SMC differential geometric EB check.",
+    "First-principles Gaia DR4 astrometric_params==95 (strict 100% 0-violation assertion), unreliable_astrometry==False (100%), and exact parallax_pseudocolour_corr noise-covariance slope test on all 4 bridges.",
+    "Fresh Phase-8 sky stability (4-North-GC vs 3-South-GC, LMC vs SMC, and GC inner-half vs outer-half crowding null test) with zero Phase-6 sky-stability reuse; external validation of BOTH All-Sky Blue-WB and 100% WD-Free All-MS chains against Stassun+2016 (both 3.5-MAD and unclipped N=54) and Groenewegen+2021 high-precision clean VLBI (e_vlbi<0.10) + bright G<13 VLBI."
+  ],
+  "frozen_hashes_sha256": {
+    "scripts/56_p8_zp_v4_multihemisphere_qualified.py": "8e854403a73c8187130ff6f0f0bd7270a891999d0315b0b6208f8071a53043d3",
+    "scripts/dr4_lib.py": "2bc02a7a7677b1d0a122dacf4dbe05623fa776a6449af5688732b33900481803",
+    "data/p4_gate_p1c_milliquas_spec_qso_dr4.parquet": "b27fc114743a5b81c3cb8881b45fd57816f88c07b10ba26d126893aeff71740e",
+    "data/p3_gate1_wb_bright_red_fullsky_dr4.parquet": "b47e4c671980e46e1a18e5645a9980ace3898637e85321b2160bcdae751fae1d",
+    "data/p7_blue_bridge_dr4_params_audited.parquet": "fb7d72fc4b3edffae68bb1387e396b7fd22d75ccc55f3e9fe621ad08debcc1e6",
+    "data/step6b_shoes74_remediated_v2.parquet": "1c1879b0fc3d224edc77af3b3191a1afd9c91ee88540ab374273228fb54c168e",
+    "data/p6_stassun16_eb_dr4.parquet": "c474c0cad68e435e2f7c0fabc19e2b7e1bd88f28f918710760c8cf1a950c9846",
+    "data/p4_gate_p1c_vlbi_external_truth_dr4.parquet": "e8eb2740c69201633820a156eb3f4cf0c27b7123e5ca447601e97564a4a91c38"
+  },
+  "exact_gates_Z1_Z5": {
+    "Z1_schema_100pct_and_3bridge_precision": "100% astrometric_params==95 (0 nulls, 0 non-95) AND 100% unreliable_astrometry==False across ALL 3 newly queried datasets; 7-GC [0.40,0.95] N_faint>=10000, N_mid>=1000, se_ivw_emp<=2.5 uas; LMC [0.15,0.90] N_faint>=4000, N_mid>=3000, se_ivw_emp<=3.0 uas; SMC [0.15,0.90] N_faint>=4000, N_mid>=3000, se_ivw_emp<=3.0 uas.",
+    "Z2_redclump_free_colour_matched_wd_vs_ms_le4p5u": "|WB[0.15,0.90] - 7GC[0.40,0.95]| < 2.5 sigma AND se_diff <= 4.5 uas; |WB[0.15,0.90] - LMC[0.15,0.90]| < 2.5 sigma AND se_diff <= 4.5 uas; |WB[0.15,0.90] - SMC[0.15,0.90]| < 2.5 sigma AND se_diff <= 4.5 uas; |WB[0.40,0.95] - 7GC[0.40,0.95]| < 2.5 sigma.",
+    "Z3_fresh_hemisphere_galaxy_and_crowding_stability": "|4-North-GC - 3-South-GC| < 2.5 sigma; |LMC[0.15,0.90] - SMC[0.15,0.90]| < 2.5 sigma; |GC_inner_half - GC_outer_half| < 2.5 sigma (crowding-gradient null test).",
+    "Z4_non_circular_lmc_smc_geometric_eb": "LMC antipodal Mid vs Pietrzynski+2019 (20.16 +- 0.22) < 2.5 sigma (inter-field SE + 5.85 spat floor); SMC antipodal Mid vs Graczyk+2020 (16.02 +- 0.12) < 2.5 sigma (inter-field SE + 5.85 spat floor); (LMC - SMC) vs +4.14 +- 0.25 < 2.5 sigma (inter-field SEs + sqrt(2)*5.85 two-patch floor).",
+    "Z5_external_stassun16_and_vlbi_both_chains": "BOTH All-Sky Blue-WB primary chain AND 100% WD-Free All-MS (7-GC+LMC+SMC) chain consistent within < 2.5 sigma of Stassun+2016 EBs (BOTH 3.5-MAD N=45 AND unclipped N=54) AND Groenewegen+2021 high-precision clean VLBI (e_vlbi<0.10, N=8) & bright G<13 VLBI."
+  },
+  "mandatory_claim_boundaries": [
+    "All SH0ES H0 numbers are fixed-ZP sensitivity figures only, never standalone H0 measurements.",
+    "Quoted absolute ZP uncertainties remain conditional on the adopted 5.85 uas ESA DR4 spatial covariance floor.",
+    "Stassun+2016 comparison remains conditional on detached-EB bolometric calibration (with unclipped and MAD-clipped sensitivity reported side-by-side).",
+    "Adaptive development history (ZP-v1 -> ZP-v2 -> ZP-v3 -> ZP-v4) remains explicitly disclosed."
+  ]
+}
